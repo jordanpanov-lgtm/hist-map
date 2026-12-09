@@ -112,3 +112,47 @@ node modules/validate.js
 ```
 Must show 0 errors before committing. Warnings are informational (currently 0 in the corpus — keep it
 that way; if a check starts producing noise, fix the check or the data, don't let it accumulate).
+
+---
+
+## Source library (NOT in this repo — set up separately on any machine)
+
+The books and papers mined for Fats & Oils, Sugar, and other subject-folio entries live in
+`C:\Users\josol\Downloads\02. area studies\Global\Food History` (~9 GB of PDFs/epubs: Pankhurst,
+Goody, Coe, Moody's eulachon thesis, Patton et al., White's Maya diet volume, Walshaw, Phillipson,
+etc.). This folder is **never** committed here — it's far too large and much of it is
+copyrighted library material, not something to put on GitHub. On a new machine, recreate the folder
+at the same relative path (or wherever's convenient) and transfer it directly (external drive, cloud
+sync) — it does not travel with `git clone`.
+
+**Extracting text for lookup** (PyMuPDF for PDFs, zipfile+regex for epubs) is a five-minute script to
+rewrite from scratch each session — do not go looking for a missing extraction tool. The pattern used
+throughout the Fats & Oils and Africa passes:
+```python
+import fitz  # PyMuPDF
+doc = fitz.open(path)
+text = "\n".join(f"[[PDFPAGE {i+1}]]\n" + pg.get_text() for i, pg in enumerate(doc))
+```
+For epub: `zipfile.ZipFile(path)`, read every `*.html`/`*.xhtml` entry, strip tags with a regex, join
+with an `[[EPUBFILE name]]` marker per file. Write extracted text to the session scratchpad, grep/find
+passages there, cite the printed book with its own page numbers (not the PDF page index) in each
+entry's `note` field.
+
+**Before adding an entry about a primary source likely cited elsewhere** (the Periplus, Ibn Battuta,
+any widely-translated traveller's account), `grep` the target generator/JSON for the source's name
+first — this corpus has already produced two near-duplicate entries this way (same Periplus §14
+passage added twice, once via the Sugar program's own citation, once freshly via a new source), both
+caught only at render-check and fixed by cross-referencing instead of duplicating.
+
+## Note on the old per-folio generator-script convenience layer
+
+Several 2026-10 sessions used a scratch convenience layer — per-folio `g<N>-<name>.js` files sharing
+a `lib-folio.js` (`add()` / `buildFolio` / `buildNexus`) and a `patch()` helper for appending new
+`add()` calls into an existing generator file without hand-editing JSON — to make large batches of new
+entries faster to write. **This layer lived only in the session scratchpad, was never committed, and
+has since been cleaned up by the OS; it no longer exists anywhere.** This is not a problem: every
+entry it ever produced was built into the committed `modules/*.json` files, which are the actual
+source of truth and are fully intact and pushed. It only means that editing an *existing* folio today
+means hand-editing its `modules/<folio>.json` directly (perfectly fine — it's just JSON) rather than
+re-running a generator script. Don't go looking for `lib-folio.js` or any `gN-*.js` file; they're gone
+and were never meant to be permanent.
