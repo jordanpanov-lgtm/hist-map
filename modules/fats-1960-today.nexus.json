@@ -360,6 +360,30 @@
       "label": "Xylella in Italy",
       "full": "Xylella fastidiosa found in Apulia in 2013; a 2020 model projects billions in lost olive oil.",
       "src": "Schneider et al. PNAS 2020"
+    },
+    {
+      "id": "ec20",
+      "lane": "economy",
+      "year": 1996,
+      "label": "Argentine soy",
+      "full": "Roundup Ready soy approved 1996; Argentina the biggest exporter of soy oil and meal.",
+      "src": "Leguizamón; Goldfarb & van der Haar"
+    },
+    {
+      "id": "ec21",
+      "lane": "economy",
+      "year": 1991,
+      "label": "Paraguay’s soy",
+      "full": "Soy land up 350 per cent, 1991–2008, and concentrated on large farms.",
+      "src": "Elgert"
+    },
+    {
+      "id": "ec22",
+      "lane": "economy",
+      "year": 1990,
+      "label": "Bolivia’s soy",
+      "full": "Santa Cruz soy output up eightfold, 1990–2010; Brazilians held 40.3% of the area in 2006–07.",
+      "src": "McKay & Colque"
     }
   ],
   "edges": [
@@ -668,6 +692,42 @@
       "w2",
       "loose",
       "Spain’s toxic oil syndrome and Italy’s olive disease are both European olive-oil crises, one of adulteration and one of plant health."
+    ],
+    [
+      "ec20",
+      "ec18",
+      "strong",
+      "Argentina is part of the South American soy complex whose 54 per cent of world soy ec18 records."
+    ],
+    [
+      "ec20",
+      "ec17",
+      "loose",
+      "The soy that Argentina exports as beans, meal and oil is the supply that China’s imports pull."
+    ],
+    [
+      "ec21",
+      "ec18",
+      "loose",
+      "Paraguay’s soy belongs to the same Southern Cone complex as Brazil’s and Argentina’s."
+    ],
+    [
+      "ec20",
+      "ec21",
+      "loose",
+      "Elgert notes that Brazilian soy farmers migrated to Paraguay, tying its soy to the Argentine and Brazilian complex."
+    ],
+    [
+      "ec22",
+      "ec18",
+      "loose",
+      "Bolivia’s soy frontier is another strand of the South American complex in ec18."
+    ],
+    [
+      "ec21",
+      "ec22",
+      "loose",
+      "Both are small producers on a frontier that Brazilian capital reached, with land concentrating on the largest farms."
     ]
   ]
 }

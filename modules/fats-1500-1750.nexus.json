@@ -313,6 +313,14 @@
       "label": "Akbar’s ghee",
       "full": "The Ain-i-Akbari lists ghee from Hissar for the emperor’s kitchen.",
       "src": "Achaya, Akbar’s kitchen"
+    },
+    {
+      "id": "ec24",
+      "lane": "economy",
+      "year": 1590,
+      "label": "Mughal ghi prices",
+      "full": "Ghi costs 8.75 times wheat in the Ain, against 13.9 in 1910–12; oilseeds and village telis.",
+      "src": "Habib pp.41, 54, 59"
     }
   ],
   "edges": [
@@ -525,6 +533,18 @@
       "ec16",
       "loose",
       "Bengal’s butter shipped by sea and Akbar’s ghee carried from Hissar show the two scales of the Indian ghee trade, the coastal and the court."
+    ],
+    [
+      "ec24",
+      "ec23",
+      "loose",
+      "Habib’s prices show the ghee that Akbar’s kitchen used was cheap by later standards."
+    ],
+    [
+      "ec24",
+      "ec16",
+      "loose",
+      "Bernier’s Bengal butter, plentiful enough to export, is the same plenty that Habib reads from the prices."
     ]
   ]
 }
