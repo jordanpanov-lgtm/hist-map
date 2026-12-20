@@ -384,6 +384,30 @@
       "label": "Bolivia’s soy",
       "full": "Santa Cruz soy output up eightfold, 1990–2010; Brazilians held 40.3% of the area in 2006–07.",
       "src": "McKay & Colque"
+    },
+    {
+      "id": "ec23",
+      "lane": "economy",
+      "year": 2000,
+      "label": "Ukraine’s sunflower oil",
+      "full": "Sunflower oil leads Ukraine’s exports and makes it the world’s largest exporter; the war stops about 34 plants.",
+      "src": "Chekhova 2026"
+    },
+    {
+      "id": "ec24",
+      "lane": "economy",
+      "year": 2005,
+      "label": "West African palm",
+      "full": "Nigeria’s village groves and Cameroon’s two palm systems meet Wilmar and Herakles Farms.",
+      "src": "Potter 2015"
+    },
+    {
+      "id": "ec25",
+      "lane": "economy",
+      "year": 2005,
+      "label": "Palm in Latin America",
+      "full": "Colombia expands on pasture, Peru clears forest and Brazil is held to cleared land.",
+      "src": "Potter 2015"
     }
   ],
   "edges": [
@@ -728,6 +752,42 @@
       "ec22",
       "loose",
       "Both are small producers on a frontier that Brazilian capital reached, with land concentrating on the largest farms."
+    ],
+    [
+      "ec23",
+      "ec3",
+      "loose",
+      "Chekhova names India as a market where Ukraine competed with Russia, Argentina, Bulgaria and Turkey to be first among the oil suppliers; ec3 follows India as the biggest buyer of palm oil."
+    ],
+    [
+      "ec23",
+      "ec1",
+      "loose",
+      "Chekhova adds that soybeans are Ukraine’s fastest-growing oilseed, the same crop that makes soybean oil the world’s most used."
+    ],
+    [
+      "ec24",
+      "x1",
+      "loose",
+      "Wilmar is the firm in both: the trader of about 40 percent of the world’s palm oil, and the operator of Cross River plantations."
+    ],
+    [
+      "ec24",
+      "l1",
+      "loose",
+      "Cameroon appears in both, as a country where plantation and traditional palm sit side by side."
+    ],
+    [
+      "ec25",
+      "o7",
+      "loose",
+      "Colombia, Peru and Brazil all promote palm oil as a biodiesel feedstock, the same fuel mandates that o7 follows in the United States and the EU."
+    ],
+    [
+      "ec25",
+      "w1",
+      "loose",
+      "Both ask where the palm frontier goes: into forest in Sumatra and Borneo, in Colombia largely onto pasture."
     ]
   ]
 }

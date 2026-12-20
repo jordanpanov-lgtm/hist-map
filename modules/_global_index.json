@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "total_entries": 11139,
+    "total_entries": 11147,
     "folio_count": 234,
-    "xlink_pairs": 3282,
-    "keyword_terms": 16936,
+    "xlink_pairs": 3293,
+    "keyword_terms": 16957,
     "folios": [
       {
         "id": "achaemenid-550bc-330bc",
@@ -378,7 +378,7 @@
       {
         "id": "fats-1500-1750",
         "title": "Fats & Oils",
-        "entries": 42
+        "entries": 45
       },
       {
         "id": "fats-1750-1850",
@@ -388,17 +388,17 @@
       {
         "id": "fats-1850-1900",
         "title": "Fats & Oils",
-        "entries": 27
+        "entries": 28
       },
       {
         "id": "fats-1900-1960",
         "title": "Fats & Oils",
-        "entries": 41
+        "entries": 42
       },
       {
         "id": "fats-1960-today",
         "title": "Fats & Oils",
-        "entries": 51
+        "entries": 54
       },
       {
         "id": "fats-300bc-600ad",
@@ -4991,6 +4991,7 @@
     "fats-1500-1750::o3": "England protects its whale oil: the Navigation Act and the 1672 duties",
     "fats-1500-1750::b1": "Luther rails at the Lenten oil and the sale of butter",
     "fats-1500-1750::b2": "Everything “swims with butter”: Ethiopia’s own Lenten fast runs the opposite way to Rome’s",
+    "fats-1500-1750::b3": "Fucha cuisine: a Chinese Zen abbot brings vegetarian cooking built on oil and frying to Japan",
     "fats-1500-1750::e1": "The war of Carnival and Lent: butter against olive oil",
     "fats-1500-1750::e3": "Tempura arrives from Portuguese cooking, a stall food by the 1700s",
     "fats-1500-1750::e2": "Twenty-four thousand lights for the park of Versailles",
@@ -5021,6 +5022,8 @@
     "fats-1500-1750::ec22": "Dendê: the African oil palm takes root in Brazil, from Palmares to Bahia",
     "fats-1500-1750::ec23": "Akbar’s kitchen: ghee from Hissar, and meat cooked with ghee in the third class of dishes",
     "fats-1500-1750::ec24": "Ghee is cheap in Mughal India: 8.75 times the price of wheat, against about 14 times in 1910–12",
+    "fats-1500-1750::ec25": "Ryukyu fries its tofu in lard: Okinawa’s Chinese-style pork cooking beside mainland Japan’s oil-poor table",
+    "fats-1500-1750::ec26": "Sunflower oil in eastern North America: Champlain sees the crop in 1615, and the Six Nations press oil for the hair",
     "fats-1500-1750::te1": "The Ming wedge press: roast, roll, steam, press twice",
     "fats-1500-1750::x2": "The peanut crosses from America to China, grown for export by 1700",
     "fats-1500-1750::x1": "Olive oil to the Americas, then the olive itself",
@@ -5082,6 +5085,7 @@
     "fats-1850-1900::w2": "Whaleships on the Japan Grounds help open Japan: Cooper at Edo, the Lagoda, Perry, 1845–1854",
     "fats-1850-1900::w1": "Germany turns protectionist: the margarine boom behind a tariff",
     "fats-1850-1900::l1": "St Lawrence Island starves, 1878–79: the whalers’ walrus slaughter",
+    "fats-1850-1900::l2": "A traveller in Korea finds sesame oil ‘largely used in cooking’",
     "fats-1900-1960::c1": "The war for glycerine: whale oil as contraband",
     "fats-1900-1960::c2": "The second war for fats: rationing, soy margarine and the cut-off oilseeds",
     "fats-1900-1960::o1": "The 1902 amendment: ten cents a pound on coloured margarine",
@@ -5117,6 +5121,7 @@
     "fats-1900-1960::ec19": "Pork and lard supply over 70 percent of animal calories in China’s villages, 1929–33",
     "fats-1900-1960::ec20": "South West Africa’s creameries: nine million pounds of butter a year, 1935–58",
     "fats-1900-1960::ec21": "China’s five oilseeds in the 1930s: soy in the north, rapeseed, peanut, cottonseed and sesame by region",
+    "fats-1900-1960::ec22": "Fukien cooks in lard: the one region of East Asia where pork fat is the everyday cooking oil",
     "fats-1900-1960::te3": "The factory ship and the grenade harpoon",
     "fats-1900-1960::te1": "Normann’s hydrogenation patents and the first hardening plant",
     "fats-1900-1960::te4": "The Tenera palm: a hybrid that revolutionised yields",
@@ -5163,6 +5168,9 @@
     "fats-1960-today::ec20": "Argentina adopts Roundup Ready soy in 1996 and becomes the largest exporter of soy oil and meal",
     "fats-1960-today::ec21": "Paraguay: more soy on fewer farms, 1991–2008",
     "fats-1960-today::ec22": "Bolivia’s soy frontier: output up eightfold in Santa Cruz, 1990–2010",
+    "fats-1960-today::ec23": "Ukraine becomes the world’s largest exporter of sunflower oil",
+    "fats-1960-today::ec24": "West Africa’s palm oil: Nigeria’s village groves meet Wilmar’s and Herakles Farms’ plantations",
+    "fats-1960-today::ec25": "Colombia leads Latin American palm oil on cattle pasture, while Peru clears forest and Brazil is held to cleared land",
     "fats-1960-today::te1": "Olestra: a fat the body cannot absorb",
     "fats-1960-today::te3": "Canada breeds a rapeseed fit to eat: “canola”",
     "fats-1960-today::te2": "High-oleic sunflower oil from Russia, the 1970s",
@@ -17476,6 +17484,9 @@
       "fats-1000-1500::o2",
       "fats-1750-1850::b1"
     ],
+    "fats-1500-1750::b3": [
+      "fats-600-1000::e3"
+    ],
     "fats-1500-1750::e3": [
       "fats-1850-1900::e4"
     ],
@@ -17506,6 +17517,18 @@
     "fats-1500-1750::ec20": [
       "fats-8000bc-1200bc::ec23"
     ],
+    "fats-1500-1750::ec22": [
+      "fats-1960-today::ec25"
+    ],
+    "fats-1500-1750::ec25": [
+      "fats-1960-today::ec8",
+      "fats-600-1000::e3"
+    ],
+    "fats-1500-1750::ec26": [
+      "fats-1750-1850::b1",
+      "fats-300bc-600ad::ec9",
+      "fats-8000bc-1200bc::ec13"
+    ],
     "fats-1500-1750::ec4": [
       "sugar-1500-1650::x1"
     ],
@@ -17526,12 +17549,15 @@
     ],
     "fats-1500-1750::x2": [
       "fats-1850-1900::ec11",
+      "fats-1900-1960::ec22",
       "fats-8000bc-1200bc::ec12",
       "fats-8000bc-1200bc::th5"
     ],
     "fats-1750-1850::b1": [
       "fats-1500-1750::b1",
-      "fats-1500-1750::th2"
+      "fats-1500-1750::ec26",
+      "fats-1500-1750::th2",
+      "fats-1960-today::ec23"
     ],
     "fats-1750-1850::ec12": [
       "fats-1850-1900::w2"
@@ -17557,6 +17583,9 @@
     ],
     "fats-1750-1850::w1": [
       "fats-1500-1750::ec2"
+    ],
+    "fats-1750-1850::x3": [
+      "fats-1960-today::ec24"
     ],
     "fats-1850-1900::c1": [
       "fats-1750-1850::ec2"
@@ -17589,6 +17618,9 @@
     "fats-1850-1900::ec7": [
       "fats-1750-1850::ec7",
       "fats-1900-1960::ec3"
+    ],
+    "fats-1850-1900::ec9": [
+      "fats-1960-today::ec24"
     ],
     "fats-1850-1900::l1": [
       "fats-1000-1500::ec9"
@@ -17631,6 +17663,9 @@
     ],
     "fats-1900-1960::ec20": [
       "fats-1960-today::ec11"
+    ],
+    "fats-1900-1960::ec22": [
+      "fats-1500-1750::x2"
     ],
     "fats-1900-1960::ec3": [
       "fats-1850-1900::ec7"
@@ -17713,10 +17748,21 @@
     "fats-1960-today::ec2": [
       "fats-1900-1960::ec6"
     ],
+    "fats-1960-today::ec23": [
+      "fats-1750-1850::b1"
+    ],
+    "fats-1960-today::ec24": [
+      "fats-1750-1850::x3",
+      "fats-1850-1900::ec9"
+    ],
+    "fats-1960-today::ec25": [
+      "fats-1500-1750::ec22"
+    ],
     "fats-1960-today::ec7": [
       "fats-1900-1960::te4"
     ],
     "fats-1960-today::ec8": [
+      "fats-1500-1750::ec25",
       "fats-600-1000::e3",
       "fats-600-1000::o2"
     ],
@@ -17791,6 +17837,7 @@
       "fats-8000bc-1200bc::ec20"
     ],
     "fats-300bc-600ad::ec9": [
+      "fats-1500-1750::ec26",
       "fats-8000bc-1200bc::ec13"
     ],
     "fats-300bc-600ad::o1": [
@@ -17849,6 +17896,8 @@
       "sugar-600-1000::e2"
     ],
     "fats-600-1000::e3": [
+      "fats-1500-1750::b3",
+      "fats-1500-1750::ec25",
       "fats-1960-today::ec8"
     ],
     "fats-600-1000::ec11": [
@@ -17893,6 +17942,7 @@
       "fats-8000bc-1200bc::ec28"
     ],
     "fats-8000bc-1200bc::ec13": [
+      "fats-1500-1750::ec26",
       "fats-300bc-600ad::ec9"
     ],
     "fats-8000bc-1200bc::ec15": [
@@ -49096,6 +49146,14 @@
       "Orthodox Church",
       "hamot"
     ],
+    "fats-1500-1750::b3": [
+      "Uji",
+      "Kyoto",
+      "Nagasaki",
+      "Japan",
+      "Fucha",
+      "Zen"
+    ],
     "fats-1500-1750::e1": [
       "Europe",
       "Carnival",
@@ -49276,6 +49334,20 @@
       "Mughal India",
       "Ghee",
       "Irfan Habib"
+    ],
+    "fats-1500-1750::ec25": [
+      "Ryukyu Islands",
+      "Okinawa Chinese-style",
+      "Japan",
+      "Southeast Asian"
+    ],
+    "fats-1500-1750::ec26": [
+      "Eastern Canada",
+      "New York the Six Nations",
+      "Sunflower",
+      "North America",
+      "Charles Heiser",
+      "Samuel de Champlain"
     ],
     "fats-1500-1750::te1": [
       "Ming China",
@@ -49625,6 +49697,11 @@
       "St Lawrence Island",
       "Bering Strait"
     ],
+    "fats-1850-1900::l2": [
+      "Korea",
+      "Michael Pettid",
+      "Isabella Bird Bishop"
+    ],
     "fats-1900-1960::c1": [
       "South Georgia",
       "North Sea",
@@ -49845,6 +49922,13 @@
     ],
     "fats-1900-1960::ec21": [
       "China"
+    ],
+    "fats-1900-1960::ec22": [
+      "Fukien Fujian",
+      "Yunnan",
+      "China",
+      "East Asia",
+      "Eugene Anderson"
     ],
     "fats-1900-1960::te3": [
       "Vestfold",
@@ -50123,6 +50207,27 @@
       "Santa Cruz",
       "Bolivia",
       "World Bank"
+    ],
+    "fats-1960-today::ec23": [
+      "Ukraine",
+      "Iryna Chekhova of the Institute of Oilseeds",
+      "Southeast Asia",
+      "Middle East"
+    ],
+    "fats-1960-today::ec24": [
+      "Nigeria Cross River State",
+      "Cameroon",
+      "Herakles Farms",
+      "Lesley Potter",
+      "International Forestry Research",
+      "Central Africa"
+    ],
+    "fats-1960-today::ec25": [
+      "Colombia",
+      "Peru",
+      "Brazil",
+      "Latin American",
+      "Latin America"
     ],
     "fats-1960-today::te1": [
       "Cincinnati",
@@ -96064,6 +96169,7 @@
       "fats-130000bc-8000bc::te3",
       "fats-1500-1750::x2",
       "fats-1900-1960::ec21",
+      "fats-1900-1960::ec22",
       "fats-1960-today::ec15",
       "fats-300bc-600ad::te4",
       "fats-300bc-600ad::x2",
@@ -106629,6 +106735,7 @@
       "fatimids-909-1171::w2",
       "fats-1200bc-300bc::th3",
       "fats-1960-today::ec10",
+      "fats-1960-today::ec23",
       "iraq-632-945::e5",
       "modern-near-east-1900-1945::l2",
       "pahlavi-1925-1979::x1",
@@ -118901,7 +119008,8 @@
       "eastern-arabia-750-1200::w5"
     ],
     "Southeast Asian": [
-      "eastern-arabia-750-1200::w5"
+      "eastern-arabia-750-1200::w5",
+      "fats-1500-1750::ec25"
     ],
     "East Africans": [
       "eastern-arabia-750-1200::lv1",
@@ -127371,6 +127479,7 @@
       "fats-1000-1500::ec15",
       "fats-130000bc-8000bc::ec10",
       "fats-1500-1750::x1",
+      "fats-1960-today::ec25",
       "fats-8000bc-1200bc::ec29",
       "fats-8000bc-1200bc::ec28",
       "fats-8000bc-1200bc::ec12",
@@ -127831,6 +127940,7 @@
       "fats-130000bc-8000bc::th2",
       "fats-1500-1750::th2",
       "fats-1500-1750::ec1",
+      "fats-1500-1750::ec26",
       "fats-1750-1850::x2",
       "fats-1960-today::te3",
       "france-1715-1789::c2",
@@ -127929,7 +128039,8 @@
     ],
     "East Asia": [
       "fats-130000bc-8000bc::ec8",
-      "fats-130000bc-8000bc::te3"
+      "fats-130000bc-8000bc::te3",
+      "fats-1900-1960::ec22"
     ],
     "Japanese": [
       "fats-130000bc-8000bc::ec1",
@@ -127965,7 +128076,8 @@
       "fats-130000bc-8000bc::ec9"
     ],
     "Colombia": [
-      "fats-130000bc-8000bc::ec10"
+      "fats-130000bc-8000bc::ec10",
+      "fats-1960-today::ec25"
     ],
     "Honduras": [
       "fats-130000bc-8000bc::ec10",
@@ -128110,17 +128222,25 @@
     "hamot": [
       "fats-1500-1750::b2"
     ],
-    "Carnival": [
-      "fats-1500-1750::e1"
+    "Uji": [
+      "fats-1500-1750::b3"
+    ],
+    "Kyoto": [
+      "fats-1500-1750::b3",
+      "fats-600-1000::e3",
+      "sugar-1000-1500::x2"
     ],
     "Nagasaki": [
+      "fats-1500-1750::b3",
       "fats-1500-1750::e3",
       "fats-1850-1900::w2",
       "sugar-1500-1650::o4",
       "sugar-1500-1650::x2"
     ],
     "Japan": [
+      "fats-1500-1750::b3",
       "fats-1500-1750::e3",
+      "fats-1500-1750::ec25",
       "fats-1850-1900::e4",
       "fats-1900-1960::th4",
       "fats-1900-1960::x1",
@@ -128133,6 +128253,15 @@
       "sugar-1900-1970::o2",
       "sugar-1900-1970::x2",
       "sugar-600-1000::x3"
+    ],
+    "Fucha": [
+      "fats-1500-1750::b3"
+    ],
+    "Zen": [
+      "fats-1500-1750::b3"
+    ],
+    "Carnival": [
+      "fats-1500-1750::e1"
     ],
     "Tempura": [
       "fats-1500-1750::e3"
@@ -128261,6 +128390,7 @@
       "fats-1500-1750::ec13",
       "fats-1900-1960::ec6",
       "fats-1900-1960::ec7",
+      "fats-1960-today::ec23",
       "sugar-1000-1500::x9",
       "yemen-628-1517::x4"
     ],
@@ -128399,6 +128529,7 @@
       "fats-1850-1900::x1",
       "fats-1960-today::ec1",
       "fats-1960-today::ec18",
+      "fats-1960-today::ec25",
       "france-1494-1610::lv8",
       "sugar-1500-1650::o1",
       "sugar-1500-1650::ec3",
@@ -128507,6 +128638,27 @@
     ],
     "Irfan Habib": [
       "fats-1500-1750::ec24"
+    ],
+    "Ryukyu Islands": [
+      "fats-1500-1750::ec25"
+    ],
+    "Okinawa Chinese-style": [
+      "fats-1500-1750::ec25"
+    ],
+    "Eastern Canada": [
+      "fats-1500-1750::ec26"
+    ],
+    "New York the Six Nations": [
+      "fats-1500-1750::ec26"
+    ],
+    "Sunflower": [
+      "fats-1500-1750::ec26"
+    ],
+    "Charles Heiser": [
+      "fats-1500-1750::ec26"
+    ],
+    "Samuel de Champlain": [
+      "fats-1500-1750::ec26"
     ],
     "Wang Zhen": [
       "fats-1500-1750::te1"
@@ -128652,6 +128804,7 @@
     ],
     "Cameroon": [
       "fats-1750-1850::ec14",
+      "fats-1960-today::ec24",
       "fats-1960-today::l1"
     ],
     "Grassfields": [
@@ -129052,6 +129205,7 @@
     ],
     "Latin America": [
       "fats-1850-1900::x1",
+      "fats-1960-today::ec25",
       "spain-1808-1900::o1",
       "spain-1808-1900::ex1",
       "spain-1900-1975::a9",
@@ -129076,6 +129230,16 @@
     ],
     "St Lawrence Island": [
       "fats-1850-1900::l1"
+    ],
+    "Korea": [
+      "fats-1850-1900::l2",
+      "turkey-1923-1980::c6"
+    ],
+    "Michael Pettid": [
+      "fats-1850-1900::l2"
+    ],
+    "Isabella Bird Bishop": [
+      "fats-1850-1900::l2"
     ],
     "South Georgia": [
       "fats-1900-1960::c1"
@@ -129513,6 +129677,15 @@
     "South African": [
       "fats-1900-1960::ec20"
     ],
+    "Fukien Fujian": [
+      "fats-1900-1960::ec22"
+    ],
+    "Yunnan": [
+      "fats-1900-1960::ec22"
+    ],
+    "Eugene Anderson": [
+      "fats-1900-1960::ec22"
+    ],
     "Vestfold": [
       "fats-1900-1960::te3"
     ],
@@ -129869,6 +130042,36 @@
     "Santa Cruz": [
       "fats-1960-today::ec22"
     ],
+    "Ukraine": [
+      "fats-1960-today::ec23",
+      "modern-near-east-1990-today::te3",
+      "qatar-1971-today::ec5",
+      "rome-300-400::w2",
+      "uae-1971-today::w5"
+    ],
+    "Iryna Chekhova of the Institute of Oilseeds": [
+      "fats-1960-today::ec23"
+    ],
+    "Nigeria Cross River State": [
+      "fats-1960-today::ec24"
+    ],
+    "Herakles Farms": [
+      "fats-1960-today::ec24"
+    ],
+    "Lesley Potter": [
+      "fats-1960-today::ec24"
+    ],
+    "International Forestry Research": [
+      "fats-1960-today::ec24"
+    ],
+    "Central Africa": [
+      "fats-1960-today::ec24",
+      "fats-8000bc-1200bc::ec11",
+      "france-1815-1900::w2"
+    ],
+    "Latin American": [
+      "fats-1960-today::ec25"
+    ],
     "Winnipeg": [
       "fats-1960-today::te3"
     ],
@@ -130203,10 +130406,6 @@
     "Heian-kyō": [
       "fats-600-1000::e3"
     ],
-    "Kyoto": [
-      "fats-600-1000::e3",
-      "sugar-1000-1500::x2"
-    ],
     "Sung China": [
       "fats-600-1000::e3"
     ],
@@ -130511,10 +130710,6 @@
     ],
     "Egyptologist": [
       "fats-8000bc-1200bc::ec7"
-    ],
-    "Central Africa": [
-      "fats-8000bc-1200bc::ec11",
-      "france-1815-1900::w2"
     ],
     "Central African": [
       "fats-8000bc-1200bc::ec11"
@@ -146924,12 +147119,6 @@
     "Green Movement of Iran": [
       "modern-near-east-1990-today::te1"
     ],
-    "Ukraine": [
-      "modern-near-east-1990-today::te3",
-      "qatar-1971-today::ec5",
-      "rome-300-400::w2",
-      "uae-1971-today::w5"
-    ],
     "Missiles": [
       "modern-near-east-1990-today::te3"
     ],
@@ -163175,9 +163364,6 @@
       "turkey-1923-1980::c6"
     ],
     "Wawon": [
-      "turkey-1923-1980::c6"
-    ],
-    "Korea": [
       "turkey-1923-1980::c6"
     ],
     "Colonel Talat Aydemir": [
