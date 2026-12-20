@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "total_entries": 11123,
+    "total_entries": 11130,
     "folio_count": 234,
-    "xlink_pairs": 3276,
-    "keyword_terms": 16904,
+    "xlink_pairs": 3277,
+    "keyword_terms": 16917,
     "folios": [
       {
         "id": "achaemenid-550bc-330bc",
@@ -363,7 +363,7 @@
       {
         "id": "fats-1000-1500",
         "title": "Fats & Oils",
-        "entries": 31
+        "entries": 32
       },
       {
         "id": "fats-1200bc-300bc",
@@ -378,7 +378,7 @@
       {
         "id": "fats-1500-1750",
         "title": "Fats & Oils",
-        "entries": 39
+        "entries": 41
       },
       {
         "id": "fats-1750-1850",
@@ -393,12 +393,12 @@
       {
         "id": "fats-1900-1960",
         "title": "Fats & Oils",
-        "entries": 39
+        "entries": 40
       },
       {
         "id": "fats-1960-today",
         "title": "Fats & Oils",
-        "entries": 42
+        "entries": 45
       },
       {
         "id": "fats-300bc-600ad",
@@ -4921,6 +4921,7 @@
     "fats-1000-1500::ec8": "China’s su turns from butter into animal-fat shortening",
     "fats-1000-1500::ec10": "Four Shanghai jars of coconut oil from Surabaya: a Banjarmasin chronicle",
     "fats-1000-1500::ec7": "Palm oil on sale in West Africa: Cadamosto, then Pacheco Pereira",
+    "fats-1000-1500::ec17": "Syria, once an oil exporter, imports olive oil from Dalmatia, Apulia, Provence and Catalonia",
     "fats-1000-1500::te2": "Candles from the Chinese tallow tree",
     "fats-1000-1500::te1": "Wang Zhen describes the Chinese oil press",
     "fats-1000-1500::x2": "Linseed oil from Egypt to Syria and Aden",
@@ -5017,6 +5018,8 @@
     "fats-1500-1750::ec16": "Bengal’s butter, shipped by sea to “numberless places”: John Fryer",
     "fats-1500-1750::ec3": "Soap-boilers of Leith put money into a whaling voyage",
     "fats-1500-1750::ec8": "London’s tallow chandlers cannot make enough candles",
+    "fats-1500-1750::ec22": "Dendê: the African oil palm takes root in Brazil, from Palmares to Bahia",
+    "fats-1500-1750::ec23": "Akbar’s kitchen: ghee from Hissar, and meat cooked with ghee in the third class of dishes",
     "fats-1500-1750::te1": "The Ming wedge press: roast, roll, steam, press twice",
     "fats-1500-1750::x2": "The peanut crosses from America to China, grown for export by 1700",
     "fats-1500-1750::x1": "Olive oil to the Americas, then the olive itself",
@@ -5111,6 +5114,7 @@
     "fats-1900-1960::ec18": "Shea butter’s two lives: cooking oil in the north, skin cream in the south",
     "fats-1900-1960::ec19": "Pork and lard supply over 70 percent of animal calories in China’s villages, 1929–33",
     "fats-1900-1960::ec20": "South West Africa’s creameries: nine million pounds of butter a year, 1935–58",
+    "fats-1900-1960::ec21": "China’s five oilseeds in the 1930s: soy in the north, rapeseed, peanut, cottonseed and sesame by region",
     "fats-1900-1960::te3": "The factory ship and the grenade harpoon",
     "fats-1900-1960::te1": "Normann’s hydrogenation patents and the first hardening plant",
     "fats-1900-1960::te4": "The Tenera palm: a hybrid that revolutionised yields",
@@ -5149,6 +5153,9 @@
     "fats-1960-today::ec14": "Turkey grinds its sesame into tahin and no longer presses it for oil",
     "fats-1960-today::ec15": "China grows a fifth of the world’s sesame and presses two-thirds of it; Thailand uses the oil on skin",
     "fats-1960-today::ec4": "The trans-fat ban gives palm oil an American market",
+    "fats-1960-today::ec17": "China, soy’s homeland, becomes its biggest importer, and foreign firms hold 37% of oil-pressing capacity by 2010",
+    "fats-1960-today::ec18": "South America grows 54% of the world’s soy on 57 million hectares, and almost all of it is crushed",
+    "fats-1960-today::ec19": "Who grows the palm: smallholders hold 44% of Indonesia’s planted area, but only 13% of Malaysia’s",
     "fats-1960-today::te1": "Olestra: a fat the body cannot absorb",
     "fats-1960-today::te3": "Canada breeds a rapeseed fit to eat: “canola”",
     "fats-1960-today::te2": "High-oleic sunflower oil from Russia, the 1970s",
@@ -17651,6 +17658,9 @@
       "fats-1960-today::th2",
       "sugar-1900-1970::t4"
     ],
+    "fats-1900-1960::x1": [
+      "fats-1960-today::ec17"
+    ],
     "fats-1960-today::c2": [
       "fats-1200bc-300bc::b5"
     ],
@@ -17679,6 +17689,9 @@
     "fats-1960-today::ec16": [
       "fats-1000-1500::ec9",
       "fats-8000bc-1200bc::ec30"
+    ],
+    "fats-1960-today::ec17": [
+      "fats-1900-1960::x1"
     ],
     "fats-1960-today::ec2": [
       "fats-1900-1960::ec6"
@@ -48644,6 +48657,14 @@
       "Africa",
       "Cadamosto"
     ],
+    "fats-1000-1500::ec17": [
+      "Syria",
+      "Egypt",
+      "Mamluks",
+      "Dalmatia",
+      "Apulia",
+      "Provence"
+    ],
     "fats-1000-1500::te2": [
       "Guangnan",
       "China",
@@ -49200,6 +49221,21 @@
     "fats-1500-1750::ec8": [
       "London",
       "John Houghton"
+    ],
+    "fats-1500-1750::ec22": [
+      "Brazil",
+      "Maranhão",
+      "Bahia",
+      "Palmares",
+      "Dendê",
+      "African"
+    ],
+    "fats-1500-1750::ec23": [
+      "Mughal",
+      "India",
+      "Akbar",
+      "Hissar",
+      "Abul Fazl"
     ],
     "fats-1500-1750::te1": [
       "Ming China",
@@ -49760,6 +49796,9 @@
       "Equatorial Africa",
       "South African"
     ],
+    "fats-1900-1960::ec21": [
+      "China"
+    ],
     "fats-1900-1960::te3": [
       "Vestfold",
       "Ocean",
@@ -49988,6 +50027,24 @@
     ],
     "fats-1960-today::ec4": [
       "United States"
+    ],
+    "fats-1960-today::ec17": [
+      "China Heilongjiang",
+      "United States",
+      "Louis Dreyfus"
+    ],
+    "fats-1960-today::ec18": [
+      "Brazil",
+      "Argentina",
+      "Paraguay",
+      "Bolivia",
+      "Uruguay",
+      "South America"
+    ],
+    "fats-1960-today::ec19": [
+      "Indonesia",
+      "Malaysia",
+      "Who"
     ],
     "fats-1960-today::te1": [
       "Cincinnati",
@@ -90898,6 +90955,7 @@
       "fatimids-909-1171::ec4",
       "fatimids-909-1171::x2",
       "fats-1000-1500::ec2",
+      "fats-1000-1500::ec17",
       "fats-1000-1500::x2",
       "fats-1000-1500::l1",
       "fats-1200bc-300bc::ec12",
@@ -95857,6 +95915,7 @@
       "fats-1200bc-300bc::ec3",
       "fats-1200bc-300bc::ec10",
       "fats-1200bc-300bc::te5",
+      "fats-1500-1750::ec23",
       "fats-1850-1900::ec11",
       "fats-1900-1960::ec12",
       "fats-1960-today::ec9",
@@ -95914,6 +95973,7 @@
       "fats-1200bc-300bc::ec14",
       "fats-130000bc-8000bc::te3",
       "fats-1500-1750::x2",
+      "fats-1900-1960::ec21",
       "fats-1960-today::ec15",
       "fats-300bc-600ad::te4",
       "fats-300bc-600ad::x2",
@@ -98193,6 +98253,7 @@
       "egypt-1550bc-1200bc::c5",
       "fatimids-909-1171::o5",
       "fatimids-909-1171::w3",
+      "fats-1000-1500::ec17",
       "fats-1000-1500::x2",
       "fats-1850-1900::ec12",
       "fats-8000bc-1200bc::o1",
@@ -98529,7 +98590,8 @@
     ],
     "Who": [
       "anatolia-3000bc-2000bc::t1",
-      "fats-1200bc-300bc::x1"
+      "fats-1200bc-300bc::x1",
+      "fats-1960-today::ec19"
     ],
     "Anatolian": [
       "anatolia-3000bc-2000bc::t1",
@@ -101171,6 +101233,7 @@
       "fats-1960-today::th2",
       "fats-1960-today::ec1",
       "fats-1960-today::ec4",
+      "fats-1960-today::ec17",
       "france-1789-1815::w2",
       "georgia-1991-today::p3",
       "georgia-1991-today::c11",
@@ -104265,6 +104328,7 @@
       "ayyubids-1171-1250::w5",
       "byzantine-empire-1204-1453::x2",
       "egypt-1798-1900::c2",
+      "fats-1000-1500::ec17",
       "mamluks-1250-1517::ex1",
       "near-east-mongols-to-gunpowder-1335-1517::c8"
     ],
@@ -118650,6 +118714,7 @@
       "eastern-arabia-750-1200::tc1",
       "fats-1900-1960::ec11",
       "fats-1960-today::ec7",
+      "fats-1960-today::ec19",
       "fats-1960-today::x1"
     ],
     "Shatt al-Arab": [
@@ -127322,6 +127387,17 @@
     "Cadamosto": [
       "fats-1000-1500::ec7"
     ],
+    "Dalmatia": [
+      "fats-1000-1500::ec17",
+      "rome-400-500::w11"
+    ],
+    "Apulia": [
+      "fats-1000-1500::ec17"
+    ],
+    "Provence": [
+      "fats-1000-1500::ec17",
+      "france-1494-1610::lv4"
+    ],
     "Guangnan": [
       "fats-1000-1500::te2"
     ],
@@ -128218,8 +128294,10 @@
     ],
     "Brazil": [
       "fats-1500-1750::ec4",
+      "fats-1500-1750::ec22",
       "fats-1850-1900::x1",
       "fats-1960-today::ec1",
+      "fats-1960-today::ec18",
       "france-1494-1610::lv8",
       "sugar-1500-1650::o1",
       "sugar-1500-1650::ec3",
@@ -128244,6 +128322,7 @@
     ],
     "African": [
       "fats-1500-1750::ec6",
+      "fats-1500-1750::ec22",
       "hejaz-1517-1900::lv2",
       "south-arabia-prehistory-8000bc-1200bc::x3",
       "spain-1230-1492::lv3",
@@ -128288,6 +128367,32 @@
     ],
     "John Houghton": [
       "fats-1500-1750::ec8"
+    ],
+    "Maranhão": [
+      "fats-1500-1750::ec22"
+    ],
+    "Bahia": [
+      "fats-1500-1750::ec22",
+      "sugar-1500-1650::ec3"
+    ],
+    "Palmares": [
+      "fats-1500-1750::ec22",
+      "sugar-1650-1800::c4"
+    ],
+    "Dendê": [
+      "fats-1500-1750::ec22"
+    ],
+    "Mughal": [
+      "fats-1500-1750::ec23"
+    ],
+    "Akbar": [
+      "fats-1500-1750::ec23"
+    ],
+    "Hissar": [
+      "fats-1500-1750::ec23"
+    ],
+    "Abul Fazl": [
+      "fats-1500-1750::ec23"
     ],
     "Wang Zhen": [
       "fats-1500-1750::te1"
@@ -129506,7 +129611,8 @@
     ],
     "Malaysia": [
       "fats-1960-today::ec7",
-      "fats-1960-today::ec2"
+      "fats-1960-today::ec2",
+      "fats-1960-today::ec19"
     ],
     "FELDA": [
       "fats-1960-today::ec7"
@@ -129571,6 +129677,28 @@
     ],
     "Thailand": [
       "fats-1960-today::ec15"
+    ],
+    "China Heilongjiang": [
+      "fats-1960-today::ec17"
+    ],
+    "Louis Dreyfus": [
+      "fats-1960-today::ec17"
+    ],
+    "Argentina": [
+      "fats-1960-today::ec18"
+    ],
+    "Paraguay": [
+      "fats-1960-today::ec18"
+    ],
+    "Bolivia": [
+      "fats-1960-today::ec18",
+      "spain-1516-1700::s1"
+    ],
+    "Uruguay": [
+      "fats-1960-today::ec18"
+    ],
+    "South America": [
+      "fats-1960-today::ec18"
     ],
     "Winnipeg": [
       "fats-1960-today::te3"
@@ -131101,9 +131229,6 @@
       "france-1494-1610::lv5"
     ],
     "Luberon": [
-      "france-1494-1610::lv4"
-    ],
-    "Provence": [
       "france-1494-1610::lv4"
     ],
     "Mérindol Massacre of the Waldensians": [
@@ -154102,9 +154227,6 @@
     "Salona": [
       "rome-400-500::w11"
     ],
-    "Dalmatia": [
-      "rome-400-500::w11"
-    ],
     "Julius Nepos": [
       "rome-400-500::w11"
     ],
@@ -157598,9 +157720,6 @@
     "Potosí": [
       "spain-1516-1700::s1"
     ],
-    "Bolivia": [
-      "spain-1516-1700::s1"
-    ],
     "Seville Casa de Contratación": [
       "spain-1516-1700::s1"
     ],
@@ -160635,9 +160754,6 @@
     "Human Skill": [
       "sugar-1500-1650::t3"
     ],
-    "Bahia": [
-      "sugar-1500-1650::ec3"
-    ],
     "Zhangzhou": [
       "sugar-1500-1650::ec6"
     ],
@@ -160754,9 +160870,6 @@
       "sugar-1650-1800::c4"
     ],
     "Alagoas": [
-      "sugar-1650-1800::c4"
-    ],
-    "Palmares": [
       "sugar-1650-1800::c4"
     ],
     "Peace of Paris": [

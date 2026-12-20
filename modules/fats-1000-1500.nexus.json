@@ -240,6 +240,14 @@
       "label": "Ibn Battuta’s Abyssinian ghee-drinker",
       "full": "An Abyssinian governor in India drinks a pound and a half of ghee after a meal, reportedly a custom from home.",
       "src": "Ibn Battuta, via Pankhurst"
+    },
+    {
+      "id": "ec17",
+      "lane": "economy",
+      "year": 1450,
+      "label": "Syria imports oil",
+      "full": "Late Mamluk Syria and Egypt import olive oil from Dalmatia, Apulia, Provence and Catalonia.",
+      "src": "Ashtor, ‘The Breakdown’"
     }
   ],
   "edges": [
@@ -398,6 +406,12 @@
       "ec9",
       "loose",
       "Ibn Battuta’s secondhand report of an Abyssinian ghee custom and the Thule whale-oil economy are two very differently evidenced fat stories of the same centuries."
+    ],
+    [
+      "ec2",
+      "ec17",
+      "loose",
+      "In the Geniza centuries Tunisian oil was shipped east to Alexandria; by the fifteenth century the oil came to Egypt and Syria from southern Europe."
     ]
   ]
 }

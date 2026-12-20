@@ -312,6 +312,30 @@
       "label": "EU chocolate directive",
       "full": "Directive 2000/36/EC lets chocolate carry up to 5% shea and other tropical fats.",
       "src": "Chalfin ch.4"
+    },
+    {
+      "id": "ec17",
+      "lane": "economy",
+      "year": 2000,
+      "label": "China imports soy",
+      "full": "China turns from soy exporter to the world’s biggest importer; foreign firms hold 37% of oil pressing by 2010.",
+      "src": "Yan et al. 2016 pp.373–375"
+    },
+    {
+      "id": "ec18",
+      "lane": "economy",
+      "year": 2015,
+      "label": "South American soy",
+      "full": "South America grows 54% of the world’s soy on 57 million hectares, nearly all crushed.",
+      "src": "Oliveira & Hecht 2016 pp.251–253"
+    },
+    {
+      "id": "ec19",
+      "lane": "economy",
+      "year": 2013,
+      "label": "Palm smallholders",
+      "full": "Smallholders hold 44% of Indonesia’s palm area against 13% in Malaysia.",
+      "src": "Cramb & McCarthy pp.28–30, 62"
     }
   ],
   "edges": [
@@ -554,6 +578,30 @@
       "x2",
       "loose",
       "Both are European-market rules about what a fat may be called: chocolate’s cocoa-butter equivalents and the olive-oil labels of the fraud stories."
+    ],
+    [
+      "ec18",
+      "ec17",
+      "strong",
+      "South America’s soy boom and China’s imports are the same trade: 41 percent of China’s 2012 imports came from Brazil and 10 percent from Argentina."
+    ],
+    [
+      "ec18",
+      "ec1",
+      "loose",
+      "The American soy rise of the 1960s and the South American boom of the 1990s are two stages of one oilseed."
+    ],
+    [
+      "ec19",
+      "ec2",
+      "loose",
+      "Malaysia’s state-run plantations and settlement schemes against Indonesia’s smallholders are two paths of the same palm frontier."
+    ],
+    [
+      "ec19",
+      "ec17",
+      "loose",
+      "Palm oil passed soybean oil in 2003 as the world’s most consumed vegetable oil, while soy’s imports to China swelled in the same years."
     ]
   ]
 }
