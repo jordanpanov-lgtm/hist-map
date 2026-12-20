@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "total_entries": 11135,
+    "total_entries": 11139,
     "folio_count": 234,
     "xlink_pairs": 3282,
-    "keyword_terms": 16928,
+    "keyword_terms": 16936,
     "folios": [
       {
         "id": "achaemenid-550bc-330bc",
@@ -378,7 +378,7 @@
       {
         "id": "fats-1500-1750",
         "title": "Fats & Oils",
-        "entries": 41
+        "entries": 42
       },
       {
         "id": "fats-1750-1850",
@@ -398,7 +398,7 @@
       {
         "id": "fats-1960-today",
         "title": "Fats & Oils",
-        "entries": 48
+        "entries": 51
       },
       {
         "id": "fats-300bc-600ad",
@@ -5020,6 +5020,7 @@
     "fats-1500-1750::ec8": "London’s tallow chandlers cannot make enough candles",
     "fats-1500-1750::ec22": "Dendê: the African oil palm takes root in Brazil, from Palmares to Bahia",
     "fats-1500-1750::ec23": "Akbar’s kitchen: ghee from Hissar, and meat cooked with ghee in the third class of dishes",
+    "fats-1500-1750::ec24": "Ghee is cheap in Mughal India: 8.75 times the price of wheat, against about 14 times in 1910–12",
     "fats-1500-1750::te1": "The Ming wedge press: roast, roll, steam, press twice",
     "fats-1500-1750::x2": "The peanut crosses from America to China, grown for export by 1700",
     "fats-1500-1750::x1": "Olive oil to the Americas, then the olive itself",
@@ -5159,6 +5160,9 @@
     "fats-1960-today::ec17": "China, soy’s homeland, becomes its biggest importer, and foreign firms hold 37% of oil-pressing capacity by 2010",
     "fats-1960-today::ec18": "South America grows 54% of the world’s soy on 57 million hectares, and almost all of it is crushed",
     "fats-1960-today::ec19": "Who grows the palm: smallholders hold 44% of Indonesia’s planted area, but only 13% of Malaysia’s",
+    "fats-1960-today::ec20": "Argentina adopts Roundup Ready soy in 1996 and becomes the largest exporter of soy oil and meal",
+    "fats-1960-today::ec21": "Paraguay: more soy on fewer farms, 1991–2008",
+    "fats-1960-today::ec22": "Bolivia’s soy frontier: output up eightfold in Santa Cruz, 1990–2010",
     "fats-1960-today::te1": "Olestra: a fat the body cannot absorb",
     "fats-1960-today::te3": "Canada breeds a rapeseed fit to eat: “canola”",
     "fats-1960-today::te2": "High-oleic sunflower oil from Russia, the 1970s",
@@ -5192,7 +5196,7 @@
     "fats-300bc-600ad::ec4": "Ten thousand piculs of hemp oil in one warehouse",
     "fats-300bc-600ad::ec5": "Oil in the Arthaśāstra meat shop",
     "fats-300bc-600ad::ec10": "Noog and linseed: Aksum presses its own oil, as the king imports a little more",
-    "fats-300bc-600ad::ec11": "The Belus massif of north Syria grows rich on olive monoculture and exports oil through Antioch",
+    "fats-300bc-600ad::ec11": "The Belus massif of north Syria lives by olive monoculture and exports its oil, until the Persian and Arab wars close the sea",
     "fats-300bc-600ad::te1": "The Roman beam press, the screw press and the olive mill",
     "fats-300bc-600ad::te2": "China learns to press oil from seeds",
     "fats-300bc-600ad::te3": "Soap is known, as a cosmetic and a medicine",
@@ -49266,6 +49270,13 @@
       "Hissar",
       "Abul Fazl"
     ],
+    "fats-1500-1750::ec24": [
+      "Agra",
+      "Bengal",
+      "Mughal India",
+      "Ghee",
+      "Irfan Habib"
+    ],
     "fats-1500-1750::te1": [
       "Ming China",
       "Wang Zhen"
@@ -50096,6 +50107,22 @@
       "Indonesia",
       "Malaysia",
       "Who"
+    ],
+    "fats-1960-today::ec20": [
+      "Argentine Pampas",
+      "Chaco",
+      "Argentina",
+      "Roundup Ready"
+    ],
+    "fats-1960-today::ec21": [
+      "Paraguay",
+      "Laureen Elgert",
+      "Interior Atlantic Forest"
+    ],
+    "fats-1960-today::ec22": [
+      "Santa Cruz",
+      "Bolivia",
+      "World Bank"
     ],
     "fats-1960-today::te1": [
       "Cincinnati",
@@ -122647,6 +122674,7 @@
     ],
     "World Bank": [
       "egypt-1952-today::e6",
+      "fats-1960-today::ec22",
       "lebanon-1943-today::ec1",
       "modern-near-east-1990-today::ec4",
       "palestine-1948-today::ec2",
@@ -127522,7 +127550,8 @@
       "sugar-1200bc-300bc::b1"
     ],
     "Ghee": [
-      "fats-1200bc-300bc::b1"
+      "fats-1200bc-300bc::b1",
+      "fats-1500-1750::ec24"
     ],
     "Vedic": [
       "fats-1200bc-300bc::b1"
@@ -128421,6 +128450,7 @@
     ],
     "Bengal": [
       "fats-1500-1750::ec16",
+      "fats-1500-1750::ec24",
       "hormuz-1200-1507::ec1",
       "oman-gulf-1650-1820::w3",
       "sugar-1200bc-300bc::b1",
@@ -128465,6 +128495,18 @@
     ],
     "Abul Fazl": [
       "fats-1500-1750::ec23"
+    ],
+    "Agra": [
+      "fats-1500-1750::ec24"
+    ],
+    "Mughal India": [
+      "fats-1500-1750::ec24",
+      "iran-1722-1789::w2",
+      "safavid-1501-1722::c7",
+      "safavid-1501-1722::x4"
+    ],
+    "Irfan Habib": [
+      "fats-1500-1750::ec24"
     ],
     "Wang Zhen": [
       "fats-1500-1750::te1"
@@ -129791,13 +129833,16 @@
       "fats-1960-today::ec17"
     ],
     "Argentina": [
-      "fats-1960-today::ec18"
+      "fats-1960-today::ec18",
+      "fats-1960-today::ec20"
     ],
     "Paraguay": [
-      "fats-1960-today::ec18"
+      "fats-1960-today::ec18",
+      "fats-1960-today::ec21"
     ],
     "Bolivia": [
       "fats-1960-today::ec18",
+      "fats-1960-today::ec22",
       "spain-1516-1700::s1"
     ],
     "Uruguay": [
@@ -129805,6 +129850,24 @@
     ],
     "South America": [
       "fats-1960-today::ec18"
+    ],
+    "Argentine Pampas": [
+      "fats-1960-today::ec20"
+    ],
+    "Chaco": [
+      "fats-1960-today::ec20"
+    ],
+    "Roundup Ready": [
+      "fats-1960-today::ec20"
+    ],
+    "Laureen Elgert": [
+      "fats-1960-today::ec21"
+    ],
+    "Interior Atlantic Forest": [
+      "fats-1960-today::ec21"
+    ],
+    "Santa Cruz": [
+      "fats-1960-today::ec22"
     ],
     "Winnipeg": [
       "fats-1960-today::te3"
@@ -138416,11 +138479,6 @@
     ],
     "Relapse": [
       "iran-1722-1789::w2"
-    ],
-    "Mughal India": [
-      "iran-1722-1789::w2",
-      "safavid-1501-1722::c7",
-      "safavid-1501-1722::x4"
     ],
     "Human Cost of Nader Wars": [
       "iran-1722-1789::l1"
