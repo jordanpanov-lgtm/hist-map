@@ -312,6 +312,14 @@
       "label": "Seven Countries Study",
       "full": "Keys’s study across Finland to Japan: heart-attack deaths track blood cholesterol and saturated fat.",
       "src": "Steinberg ch.3"
+    },
+    {
+      "id": "ec22",
+      "lane": "economy",
+      "year": 1930,
+      "label": "Fukien’s lard",
+      "full": "In mountainous Fukien and Yunnan pork fat, not oilseed, is the cooking oil.",
+      "src": "Anderson 1988"
     }
   ],
   "edges": [
@@ -554,6 +562,18 @@
       "th3",
       "loose",
       "The AHA’s 1961 advice to cut fat and swap saturated for polyunsaturated fat rested on correlations like Keys’s, which Steinberg concedes were not direct proof."
+    ],
+    [
+      "ec22",
+      "ec19",
+      "loose",
+      "ec19 gives the national village average for lard; ec22 names the provinces where lard was also the cooking oil."
+    ],
+    [
+      "ec22",
+      "ec21",
+      "loose",
+      "ec21’s five oilseeds are the oils of the rest of China; Anderson’s Fukien is the exception where land for them was short."
     ]
   ]
 }

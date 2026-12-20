@@ -321,6 +321,30 @@
       "label": "Mughal ghi prices",
       "full": "Ghi costs 8.75 times wheat in the Ain, against 13.9 in 1910–12; oilseeds and village telis.",
       "src": "Habib pp.41, 54, 59"
+    },
+    {
+      "id": "b3",
+      "lane": "belief",
+      "year": 1650,
+      "label": "Fucha cuisine",
+      "full": "A Chinese Zen abbot brings vegetarian cooking built on oil and frying to Japan.",
+      "src": "Ishige"
+    },
+    {
+      "id": "ec25",
+      "lane": "economy",
+      "year": 1650,
+      "label": "Ryukyu’s lard",
+      "full": "Okinawa stir-fries tofu in lard in a Chinese-style pork cuisine.",
+      "src": "Ishige"
+    },
+    {
+      "id": "ec26",
+      "lane": "economy",
+      "year": 1615,
+      "label": "Sunflower oil in the east",
+      "full": "Champlain sees the sunflower grown in 1615; the Six Nations press its oil for the hair.",
+      "src": "Heiser 1951, 1955"
     }
   ],
   "edges": [
@@ -545,6 +569,42 @@
       "ec16",
       "loose",
       "Bernier’s Bengal butter, plentiful enough to export, is the same plenty that Habib reads from the prices."
+    ],
+    [
+      "b3",
+      "e3",
+      "loose",
+      "Frying reaches Japan by two routes in the Edo period: the Portuguese stall food tempura (e3) and the Chinese Zen cooking of fucha."
+    ],
+    [
+      "b3",
+      "ec14",
+      "loose",
+      "Both are Edo-period Japanese uses of vegetable oil: rapeseed for lamps (ec14) and, in fucha cooking, oil for frying."
+    ],
+    [
+      "ec25",
+      "b3",
+      "loose",
+      "Both bring Chinese frying fat to the Japanese islands: Ryukyu through the kingdom’s trade, fucha through a Zen abbot."
+    ],
+    [
+      "ec25",
+      "e3",
+      "loose",
+      "Tempura reaches mainland Japan from the Portuguese while Okinawa, under Chinese influence, already cooks in lard."
+    ],
+    [
+      "ec26",
+      "x1",
+      "loose",
+      "Both are New World fats and the plants that carry them: the sunflower goes to Europe, the olive to the Americas."
+    ],
+    [
+      "ec26",
+      "ec19",
+      "loose",
+      "Both are New World seed or nut fats noticed by Europeans in the sixteenth and seventeenth centuries: sunflower oil in the north-east, cacao fat in Nicaragua."
     ]
   ]
 }
