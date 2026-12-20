@@ -231,6 +231,14 @@
       "label": "Aksum’s noog and linseed oil",
       "full": "Aksum grows its own noog and linseed oil, importing only a little Mediterranean olive oil for the king.",
       "src": "Phillipson (2012)"
+    },
+    {
+      "id": "b3",
+      "lane": "belief",
+      "year": 200,
+      "label": "Sifra on fat",
+      "full": "The rabbis read the Levitical fat ban as binding Jews, converts and freed slaves, not Gentiles.",
+      "src": "Rosenblum pp.70–71"
     }
   ],
   "edges": [
@@ -389,6 +397,12 @@
       "x3",
       "loose",
       "Aksum’s own noog-oil economy and the Periplus’s Indian ghee and sesame oil are two different fat stories the same text and region touch, one domestic, one a luxury import."
+    ],
+    [
+      "b3",
+      "b2",
+      "loose",
+      "Both are Jewish religious uses of fat in Roman-era Palestine: the rabbinic rule on what may be eaten and the lamp oil of the Temple’s Hanukkah legend."
     ]
   ]
 }
