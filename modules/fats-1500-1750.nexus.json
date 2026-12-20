@@ -345,6 +345,86 @@
       "label": "Sunflower oil in the east",
       "full": "Champlain sees the sunflower grown in 1615; the Six Nations press its oil for the hair.",
       "src": "Heiser 1951, 1955"
+    },
+    {
+      "id": "ec27",
+      "lane": "economy",
+      "year": 1502,
+      "label": "Butter over olive oil",
+      "full": "Bursa’s market code of 1502 and Istanbul’s lists of 1600 and 1640 price butterfat above seed oil and give olive oil little room.",
+      "src": "Faroqhi 2018"
+    },
+    {
+      "id": "ec28",
+      "lane": "economy",
+      "year": 1594,
+      "label": "Palace kitchens",
+      "full": "The sultan’s kitchens and the princesses’ rations use butterfat and olive oil in a ratio of about five to one, with butter far ahead.",
+      "src": "Faroqhi 2018; Artan 2000"
+    },
+    {
+      "id": "ec29",
+      "lane": "economy",
+      "year": 1650,
+      "label": "Black Sea butter",
+      "full": "Butter crosses the Black Sea in sheepskin sacks, pays dues at the Galata fat-house, and is adulterated, say the grocers of 1726–38.",
+      "src": "Faroqhi 2018"
+    },
+    {
+      "id": "ec30",
+      "lane": "economy",
+      "year": 1700,
+      "label": "Crete’s olive oil",
+      "full": "Ottoman Crete sends about a third of its oil, 92,000 mistat a year in 1700–21, to French soap-makers.",
+      "src": "Artan 2000; Faroqhi 2018"
+    },
+    {
+      "id": "ec31",
+      "lane": "economy",
+      "year": 1574,
+      "label": "Jerusalem’s soap-factories",
+      "full": "Eighteen soap-factories work in sixteenth-century Jerusalem, and its market is renamed for oil in 1574.",
+      "src": "Cohen 1989"
+    },
+    {
+      "id": "o5",
+      "lane": "order",
+      "year": 1560,
+      "label": "The new-oil rite",
+      "full": "Villagers swear to the ripening date, the court opens the oil market, and the oil is weighed at the khan.",
+      "src": "Cohen 1989"
+    },
+    {
+      "id": "l2",
+      "lane": "lives",
+      "year": 1552,
+      "label": "Hürrem’s soup kitchen",
+      "full": "A Jerusalem soup kitchen serves 500 people soups cooked in butter in the 1550s; a traveller of 1705 reports olive oil.",
+      "src": "Singer 2002"
+    },
+    {
+      "id": "ec32",
+      "lane": "economy",
+      "year": 1686,
+      "label": "Cairo’s oil pressers",
+      "full": "Linseed-oil pressers feed the Delta with cheap cooking oil, and one family rises to rule Egypt.",
+      "src": "Hanna 2011"
+    },
+    {
+      "id": "ec33",
+      "lane": "economy",
+      "year": 1600,
+      "label": "Safavid lamps",
+      "full": "Persia’s villages burn seed oil, its towns tallow and candles, and Baku’s naphtha reaches poorer homes.",
+      "src": "Floor 2005"
+    },
+    {
+      "id": "x3",
+      "lane": "exchange",
+      "year": 1550,
+      "label": "The peanut’s two routes",
+      "full": "Portuguese ships carry the peanut to West Africa and Spanish ones across the Pacific.",
+      "src": "Kiple 2000; Stuijvenberg 1969"
     }
   ],
   "edges": [
@@ -605,6 +685,108 @@
       "ec19",
       "loose",
       "Both are New World seed or nut fats noticed by Europeans in the sixteenth and seventeenth centuries: sunflower oil in the north-east, cacao fat in Nicaragua."
+    ],
+    [
+      "ec27",
+      "e1",
+      "loose",
+      "e1 stages the butter-against-oil quarrel in Italy and France; ec27 shows the same two fats in Ottoman price lists, where butter is the dearer and the preferred one."
+    ],
+    [
+      "ec28",
+      "ec27",
+      "strong",
+      "Both rest on Faroqhi’s reading: the price lists show what the market charged for each fat, the kitchen accounts what the palace used."
+    ],
+    [
+      "ec29",
+      "ec27",
+      "loose",
+      "The butter the Istanbul grocers complain about is the preferred fat that the price lists of ec27 rank above olive oil."
+    ],
+    [
+      "ec29",
+      "ec16",
+      "loose",
+      "Both are butter moved a long way by sea: Bengal’s to ‘numberless places’ in Fryer’s account, the Black Sea’s to Istanbul in sewn sheepskins."
+    ],
+    [
+      "ec30",
+      "o2",
+      "loose",
+      "London’s 1618 fines on soap-makers who used anything but olive oil and Marseille’s purchases of Cretan oil are two ends of the Mediterranean soap trade."
+    ],
+    [
+      "ec30",
+      "x1",
+      "loose",
+      "Both are olive oil moving out of the Mediterranean’s producing islands and coasts: Spain’s westward to the Americas, Crete’s north to France."
+    ],
+    [
+      "ec31",
+      "ec30",
+      "loose",
+      "Both are olive oil going into soap kettles: Jerusalem’s in its own factories, Crete’s in Marseille’s."
+    ],
+    [
+      "ec31",
+      "o2",
+      "loose",
+      "The soap-makers of London in 1618 and of Jerusalem in the 1570s both depend on olive oil as the raw material, and their rulers fixed what went into the kettle or where it was weighed."
+    ],
+    [
+      "o5",
+      "ec31",
+      "strong",
+      "The court’s ritual opens the oil market that supplies the soap-factories counted in ec31."
+    ],
+    [
+      "l2",
+      "ec28",
+      "loose",
+      "The butter in the soup kitchen’s kettles is the same preferred fat that fills the palace kitchen’s registers."
+    ],
+    [
+      "l2",
+      "ec27",
+      "loose",
+      "Singer’s butter and Morison’s olive oil are two readings of what ordinary Ottoman cooks used, set against Faroqhi’s price lists."
+    ],
+    [
+      "ec32",
+      "ec27",
+      "loose",
+      "Cairo’s peasants cook in cheap linseed oil while the rich use butter, olive oil or cream, the same ranking of fats that Istanbul’s price lists show."
+    ],
+    [
+      "ec32",
+      "ec12",
+      "loose",
+      "Both are cooking in oil beside the butter of the rich: Java’s feasts in oil, Egypt’s Delta peasants in linseed oil."
+    ],
+    [
+      "ec33",
+      "ec14",
+      "loose",
+      "Edo Japan’s homes burn rapeseed oil in lamps, and Safavid Persia’s burn castor, linseed, sesame and other seed oils, with tallow and naphtha beside them."
+    ],
+    [
+      "ec33",
+      "ec8",
+      "loose",
+      "London’s tallow chandlers and Persia’s candle-makers both depend on the suet the butchers set aside."
+    ],
+    [
+      "x3",
+      "x2",
+      "strong",
+      "x2 follows the peanut into Fukien; x3 puts that arrival beside the African and Pacific routes."
+    ],
+    [
+      "x3",
+      "ec6",
+      "loose",
+      "Both are oilseeds carried along the Atlantic’s trade routes: the peanut to West Africa, sesame as the African benne."
     ]
   ]
 }
