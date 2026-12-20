@@ -14,7 +14,7 @@
     },
     {
       "title": "Water gave fat early",
-      "text": "Shellfish and perhaps beached blubber at Pinnacle Point, Nile fish at Wadi Kubbaniya and the aquatic oils in the first pots of Japan and the Amur show that sea and river were fat sources from very early, long before any herd.",
+      "text": "Shellfish and perhaps beached blubber at Pinnacle Point, Nile fish at Wadi Kubbaniya and the aquatic oils in the first pots of Japan and the Amur show that sea and river were food and fat sources from very early, long before any herd. Only the pots measure fat; the other two show food.",
       "entries": [
         "ec6",
         "ec7",
@@ -24,7 +24,7 @@
     },
     {
       "title": "Fat becomes a technology: lamp and pot",
-      "text": "Animal fat burns in the stone lamps of Lascaux, and the first pots, from China, Japan and the Amur, are where lipids survive to show what was cooked. Light and cooking are the first uses of fat that go beyond eating it raw.",
+      "text": "Animal fat burns in the stone lamps of Lascaux, and the first pots, from China, Japan and the Amur, are where fat was boiled and where lipids survive to show what was cooked, though the Chinese pots hold no residue evidence. Light and cooking are the first uses of fat beyond eating it raw.",
       "entries": [
         "te2",
         "te3",
@@ -56,11 +56,6 @@
           "entry": "te1"
         },
         {
-          "date": "c.40,000–10,000 BC",
-          "text": "Stone lamps at Lascaux and elsewhere burn animal fat.",
-          "entry": "te2"
-        },
-        {
           "date": "c.20,000–10,000 BC",
           "text": "In the Levant the shape of gazelle assemblages is explained by intensive marrow and grease extraction.",
           "entry": "ec4"
@@ -84,27 +79,22 @@
     },
     {
       "key": "water",
-      "title": "Fat from water, and the first pots",
-      "claim": "Shore and river provide fat from the Cape coast to the Nile, and the first pottery cooks aquatic food.",
+      "title": "Fat from water",
+      "claim": "Sea, shore and river supplied food, and perhaps fat, from very early; only the Jōmon and Amur pots show fat directly.",
       "beats": [
         {
           "date": "c.162,000 BC",
-          "text": "At Pinnacle Point, South Africa, people eat shellfish, and a whale barnacle is read as a sign of scavenged blubber.",
+          "text": "At Pinnacle Point, South Africa, people eat shellfish, and a whale barnacle is read as a tentative sign of scavenged blubber; no fat was measured.",
           "entry": "ec6"
         },
         {
-          "date": "c.18,000 BC",
-          "text": "The first pots in China are used for cooking, though what they held is unknown.",
-          "entry": "te3"
-        },
-        {
           "date": "c.17,000–15,000 BC",
-          "text": "Nile fishers at Wadi Kubbaniya process fish on the dunes at the flood.",
+          "text": "Nile fishers at Wadi Kubbaniya process fish on the dunes at the flood: food, with no fat measured.",
           "entry": "ec7"
         },
         {
           "date": "c.14,000–8,000 BC",
-          "text": "Pots on the lower Amur cook fish oils, those on the middle Amur ruminant fat.",
+          "text": "Pots on the lower Amur hold fish oils, those on the middle Amur ruminant fat, as the residues show.",
           "entry": "ec8"
         },
         {
@@ -115,8 +105,35 @@
       ]
     },
     {
+      "key": "vessels",
+      "title": "Lamps and pots: vessels for fat",
+      "claim": "Fat is first a fuel and then a cooking medium: lamps from the Upper Palaeolithic and pots from about 18,000 BC, though only the Jōmon and Amur pots show what they held.",
+      "beats": [
+        {
+          "date": "c.40,000–10,000 BC",
+          "text": "Stone lamps at Lascaux and elsewhere burn animal fat.",
+          "entry": "te2"
+        },
+        {
+          "date": "c.18,000 BC",
+          "text": "The first pots in China are used for cooking, though what they held is unknown; the soot is the only evidence.",
+          "entry": "te3"
+        },
+        {
+          "date": "c.14,000–8,000 BC",
+          "text": "Amur pots show residues of fish oils and ruminant fat.",
+          "entry": "ec8"
+        },
+        {
+          "date": "c.13,000–9,800 BC",
+          "text": "Japan’s Incipient Jōmon pots carry aquatic lipids.",
+          "entry": "ec1"
+        }
+      ]
+    },
+    {
       "key": "plants",
-      "title": "Plant and small-prey fat, gathered",
+      "title": "Gathered fat: nuts, fruit and insects",
       "claim": "Trees, nuts and insects are fat sources too, though no pressing is shown before the next folio.",
       "beats": [
         {
@@ -164,7 +181,7 @@
       "date": "c.40,000 BC",
       "text": "Stone lamps burn animal fat.",
       "entry": "te2",
-      "thread": "grease"
+      "thread": "vessels"
     },
     {
       "date": "c.21,000 BC",
@@ -182,7 +199,7 @@
       "date": "c.18,000 BC",
       "text": "The first pots appear in China.",
       "entry": "te3",
-      "thread": "water"
+      "thread": "vessels"
     },
     {
       "date": "c.14,000 BC",
@@ -292,7 +309,7 @@
       "Africa has two entries, one of them recorded practice; nothing on Stone Age African marrow and grease sites. China has only the soot-marked pots, with no residue; Korea, the Arctic and the Pacific coasts, and plant fats such as nuts, which leave little trace, are not covered. Moseley’s book on Andean maritime foundations, added to the folder as a djvu file, has not yet been read."
     ]
   },
-  "reviewed": "2026-10-25",
+  "reviewed": "2026-12-20",
   "how_to_read": [
     "Read the thesis and the big ideas first, then the threads: each runs in date order and points to the entries that carry it. Entries that no thread needs are still reached through the regional picture and the lists.",
     "Sixteen entries, so read straight through. The *picture by region* counts the 16 entries: Europe 2, Near East 3, Far East 3, Africa 2, Americas 3, Worldwide 3; none in Oceania. Dates are very approximate: several are placeholders or brackets from a period name or a recorded practice. India is a blank because the search found nothing.",

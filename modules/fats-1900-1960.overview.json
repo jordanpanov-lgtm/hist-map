@@ -1,6 +1,6 @@
 {
   "question": "How does hardened oil — hydrogenation, the factory ship, the plantation — turn the world's fats into one industrial system, and where does the fear of fat begin?",
-  "thesis": "From 1900 to 1960 fat becomes a chemical, corporate and strategic commodity. Hydrogenation lets any liquid oil be hardened into lard or margarine; Lever, Unilever and Procter & Gamble build supply chains from palm, coconut, whale and soy; two world wars and a depression turn fats into a matter of tariffs, rationing and glycerine; and from 1952 the fear of dietary fat begins.",
+  "thesis": "From 1900 to 1960 fat becomes a chemical, corporate and strategic commodity. Hydrogenation lets any liquid oil be hardened into lard or margarine; Lever, Unilever and Procter & Gamble build supply chains from palm, coconut, whale and soy; two world wars and a depression turn fats into a matter of tariffs, rationing and glycerine; and from 1952 the fear of dietary fat begins. Beside the industrial system China’s villages, northern Ghana and Namibia’s settler dairies keep local fat economies that the surveys and ethnographies record.",
   "big_ideas": [
     {
       "title": "Hardening makes oils interchangeable",
@@ -51,10 +51,21 @@
       ]
     },
     {
+      "title": "Beside the industrial system, local fat economies carry on",
+      "text": "A 1929–33 survey finds pork and lard supplying over 70 percent of animal calories in China’s villages, whose vegetable oils come from five oilseeds; northern Ghana’s LoDagaa and Gonja gather and process shea into a cooking fat and a skin pomade; and South West Africa’s settler dairies make nine million pounds of butter a year. Each is known from a survey or an ethnographer, not from company records.",
+      "entries": [
+        "ec19",
+        "ec21",
+        "ec18",
+        "ec20"
+      ]
+    },
+    {
       "title": "The fear of fat begins",
-      "text": "In 1952 Keys sets out the diet–heart hypothesis, Kummerow warns of trans fats in rats in 1957–58, and in 1961 the American Heart Association first recommends a low-fat, low-cholesterol diet to the public.",
+      "text": "In 1952 Keys sets out the diet–heart hypothesis, Kummerow warns of trans fats in rats in 1957–58, and in 1961 the American Heart Association first recommends a low-fat, low-cholesterol diet to the public. The Seven Countries Study, launched about 1955, takes the hypothesis across Finland to Japan.",
       "entries": [
         "th1",
+        "th4",
         "th2",
         "th3"
       ]
@@ -262,6 +273,33 @@
       ]
     },
     {
+      "key": "local",
+      "title": "Local fat economies beside the industrial system",
+      "claim": "While firms and governments move oils across oceans, China’s villages, northern Ghana and Namibia’s settler dairies keep fat economies of their own, recorded by surveys and ethnographers.",
+      "beats": [
+        {
+          "date": "1929–1933",
+          "text": "A survey of China’s villages finds pork and lard supplying over 70 percent of animal calories.",
+          "entry": "ec19"
+        },
+        {
+          "date": "1930s",
+          "text": "China’s vegetable oils come from five oilseeds: soy in the north, then rapeseed, peanut, cottonseed and sesame by region; soy is not a major oil source until solvent extraction.",
+          "entry": "ec21"
+        },
+        {
+          "date": "1935–1958",
+          "text": "South West Africa’s settler creameries make nine million pounds of butter a year.",
+          "entry": "ec20"
+        },
+        {
+          "date": "c.1950–1960s",
+          "text": "Among the LoDagaa and Gonja shea butter is a cooking oil in the north and a skin pomade once it reaches Ashanti country.",
+          "entry": "ec18"
+        }
+      ]
+    },
+    {
       "key": "fear",
       "title": "The fear of fat begins",
       "claim": "Within ten years a hypothesis about fat and the heart becomes official advice.",
@@ -270,6 +308,11 @@
           "date": "1952–1953",
           "text": "Keys presents his diet–heart hypothesis at Mount Sinai, from fat intake to cholesterol to heart disease.",
           "entry": "th1"
+        },
+        {
+          "date": "c.1955",
+          "text": "Keys launches the Seven Countries Study; its results, published in 1970 and 1980, find heart-attack deaths tracking blood cholesterol and saturated fat, though correlation does not show cause.",
+          "entry": "th4"
         },
         {
           "date": "1957–1958",
@@ -316,10 +359,10 @@
       "thread": "whale"
     },
     {
-      "date": "1925",
-      "text": "The stern slipway makes factory ships global.",
-      "entry": "ec2",
-      "thread": "whale"
+      "date": "1929–1933",
+      "text": "A survey finds pork and lard supplying over 70 percent of animal calories in China’s villages.",
+      "entry": "ec19",
+      "thread": "local"
     },
     {
       "date": "1929",
@@ -340,15 +383,15 @@
       "thread": "palm"
     },
     {
-      "date": "1949",
-      "text": "Washington repeals the coloured-margarine tax.",
-      "entry": "o4",
-      "thread": "state"
-    },
-    {
       "date": "1952",
       "text": "Keys states the diet–heart hypothesis.",
       "entry": "th1",
+      "thread": "fear"
+    },
+    {
+      "date": "c.1955",
+      "text": "Keys launches the Seven Countries Study.",
+      "entry": "th4",
       "thread": "fear"
     },
     {
@@ -416,7 +459,7 @@
     {
       "region": "Americas",
       "text": [
-        "Crisco and Ivorydale, the colour tax and its repeal, the soy crush at Decatur, margarine’s changing fats and the first diet–heart warnings ([[te2]], [[e1]], [[o1]], [[o4]], [[ec5]], [[ec4]], [[th1]], [[th2]], [[th3]]). Keys’s Seven Countries Study, begun about 1955, finds heart-attack deaths tracking blood cholesterol and saturated fat across Finland to Japan ([[th4]])."
+        "Crisco and Ivorydale, the colour tax and its repeal, the soy crush at Decatur, margarine’s changing fats and the first diet–heart warnings ([[te2]], [[e1]], [[o1]], [[o4]], [[ec5]], [[ec4]], [[th1]], [[th2]], [[th3]]). Keys’s Seven Countries Study, begun about 1955, finds heart-attack deaths tracking blood cholesterol and saturated fat across Finland to Japan ([[th4]]). The Americas and Europe together hold 17 of the 41 entries because margarine, hardening and the diet–heart debate are documented in the books held, not because they held most of the world’s fat."
       ],
       "entries": [
         "o1",
@@ -458,17 +501,18 @@
     }
   ],
   "sources": {
-    "intro": "A good documentary base on hardening and margarine (Aoyagi, van Stuyvenberg, Dyer, Fieldhouse, Jones), whaling (Ellis) and palm (Kiple, Zuckerman, Martin, Pye); a journalist's account of the nutrition story.",
+    "intro": "A good documentary base on hardening and margarine (Aoyagi, van Stuyvenberg, Dyer, Fieldhouse, Jones), whaling (Ellis) and palm (Kiple, Zuckerman, Martin, Pye); Teicholz, a journalist’s account, and Steinberg’s history for the nutrition story; Simoons, Goody, Bollig and others for the local fat economies.",
     "main": [
       "Aoyagi, Hunt in van Stuyvenberg, Dyer et al. and Schleifer ([[te1]], [[te2]], [[e1]]); van Stuyvenberg ([[o1]], [[o4]], [[ec4]], [[e2]]).",
       "Ellis ([[c1]], [[te3]], [[ec1]], [[ec2]], [[o3]]); Jones and Fieldhouse ([[ec3]], [[ec8]]); Kiple, Zuckerman, Pye, Martin ([[ec6]], [[ec7]], [[ec9]], [[ec10]], [[te4]]).",
-      "Teicholz for the diet–heart story ([[th1]], [[th2]], [[th3]]); Nestle and Schleifer for the 1960s setting of the AHA advice ([[th3]]).",
+      "Teicholz and Steinberg for the diet–heart story ([[th1]], [[th2]], [[th3]]); Nestle and Schleifer for the 1960s setting of the AHA advice ([[th3]]).",
       "Kiple for the Pacific coconut ([[ec11]]).",
       "Fieldhouse, *Unilever Overseas*, for India, Nigeria, the Solomon Islands and Turkey ([[ec12]], [[ec14]], [[ec13]], [[ec16]]); Hopkins for the Kano groundnuts ([[ec15]]).",
       "Kiple (O’Keefe) for fish oil and the Pacific sardine fishery ([[ec17]]).",
       "Simoons for China’s lard ([[ec19]]); Bollig et al. for South West Africa’s butter ([[ec20]]).",
       "Simoons, *Food in China*, for China’s oilseeds ([[ec21]]).",
-      "Steinberg for the Seven Countries Study and the AHA’s guarded wording ([[th4]], [[th3]], [[th1]])."
+      "Steinberg for the Seven Countries Study and the AHA’s guarded wording ([[th4]], [[th3]], [[th1]]).",
+      "Goody for shea among the LoDagaa and Gonja ([[ec18]])."
     ],
     "contested": [
       "Keys's hypothesis and the AHA's advice ([[th1]], [[th3]]); Kummerow's warning ([[th2]]).",
@@ -481,14 +525,14 @@
     "gaps": [
       "Africa and India in the age of hardening, the German and Japanese fat economies, and olive oil under the Spanish and Italian regimes are missing.",
       "No source for the first hardened butter substitutes in Britain, or for oil-seed crushing in India.",
-      "Latin America beyond the United States has no entry; the Near East has one (Turkey in 1939), and Africa beyond Lever’s concessions, Nigerian soap and groundnuts is missing."
+      "Latin America beyond the United States has no entry; the Near East has one (Turkey in 1939); Africa beyond Lever’s concessions, Nigerian soap, groundnuts, shea and Namibian butter is missing; India appears only through vanaspati, and Japan and Southeast Asia beyond palm have no entry."
     ]
   },
-  "reviewed": "2026-10-25",
+  "reviewed": "2026-12-20",
   "how_to_read": [
     "Read the thesis and the big ideas first, then the threads: each runs in date order and points to the entries that carry it. Entries that no thread needs are still reached through the regional picture and the lists.",
     "Read *Technology* first: three machines (hydrogenation, the factory ship, the Tenera palm) reshape three fat chains. *Economy* and *Order* show who gained and who taxed them; *Thought* marks the start of the nutrition fight.",
-    "Several tiers are CONTESTED or flagged: Teicholz is a polemical source on the diet–heart story, and van Stuyvenberg's dating of US hardening conflicts with the Crisco date.",
+    "Several tiers are CONTESTED or flagged: Teicholz is a polemical source on the diet–heart story and Steinberg’s history is set beside it; van Stuyvenberg’s dating of US hardening conflicts with the Crisco date.",
     "The *picture by region* counts the 41 entries: Europe 7, Near East 1, Far East 7, Africa 7, Americas 10, Oceania 2, Worldwide 7. North America and Europe make and regulate fat, Africa and Southeast Asia supply it, and the Pacific supplies copra."
   ]
 }

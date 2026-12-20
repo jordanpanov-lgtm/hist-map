@@ -1,7 +1,40 @@
 {
   "question": "How does whale oil become an industry, and how do the Reformation and the Atlantic reshuffle the fats of Europe and the world?",
-  "thesis": "Between 1500 and 1750 fat becomes a matter of states and oceans. Whaling turns into a chartered, armed and taxed industry; the Atlantic moves pigs, olive oil, palm oil and sesame between continents, some of it in the holds of slave ships; and the Reformation turns the old split between butter and oil into a quarrel over religion and health. Asia has its own story of ranked oils, lamps, frying and ghee.",
+  "thesis": "Between 1500 and 1750 fat is a matter of states and oceans. Whaling turns into a chartered, armed and taxed industry; the Atlantic moves pigs, olive oil, palm oil and sesame between continents, some of it in the holds of slave ships; and the Reformation turns the old split between butter and oil into a quarrel over religion and health. Asia has its own story of ranked oils, lamps, frying and ghee, and Mesoamerica’s fats, cacao and avocado, are recorded by Spanish writers. The best-documented stories are European, because the library’s documents are.",
   "big_ideas": [
+    {
+      "title": "Asia ranks, presses and fries its oils",
+      "text": "Song Yingxing ranks the oils of Ming China and describes the wedge press, and the peanut arrives from America; Edo Japan lights its homes with vegetable oil and learns tempura; Java fries in oil; Vijayanagara’s king drinks sesame oil and Bengal ships its butter; and in Mughal India ghee is cooked with in Akbar’s kitchen and priced, in Habib’s reading, at 8.75 times wheat.",
+      "entries": [
+        "th3",
+        "te1",
+        "x2",
+        "ec14",
+        "ec23",
+        "ec24"
+      ]
+    },
+    {
+      "title": "The Atlantic carries fats between continents",
+      "text": "Columbus’s eight pigs, Spanish olive oil and then olive trees go west; palm oil goes from Angola and São Tomé to Brazil, where the oil palm takes root as dendê, and seasons the gruel on slave ships; sesame travels as the African benne. The sunflower and the coconut reach Europe.",
+      "entries": [
+        "ec18",
+        "x1",
+        "ec4",
+        "ec22",
+        "ec6",
+        "th2"
+      ]
+    },
+    {
+      "title": "Mesoamerica’s own fats reach Spanish writers",
+      "text": "A colonist in Nicaragua is served fish and eggs cooked in cacao fat, Landa reports the Maya rendering ‘a grease which resembles butter’ from cacao, and the Aztec ahuaca-mulli, guacamole, is recorded by the same generation of writers. They are fats Europe lacked.",
+      "entries": [
+        "ec19",
+        "ec21",
+        "ec20"
+      ]
+    },
     {
       "title": "Whale oil becomes an industry of states",
       "text": "The Basques open a station at Red Bay, Elizabeth grants a monopoly, English and Dutch ships fight over Spitsbergen, and the Navigation Act of 1651 and the duties of 1672 protect English whale oil. A warm decade drives the whales offshore, and soap-boilers in Leith put money into a voyage.",
@@ -15,27 +48,14 @@
       ]
     },
     {
-      "title": "The Atlantic carries fats between continents",
-      "text": "Columbus’s eight pigs, Spanish olive oil and then olive trees go west; palm oil goes from Angola and São Tomé to Brazil and seasons the gruel on slave ships; sesame travels as the African benne. The sunflower and the coconut reach Europe.",
-      "entries": [
-        "ec18",
-        "x1",
-        "ec4",
-        "l1",
-        "ec6",
-        "th2",
-        "ec9"
-      ]
-    },
-    {
       "title": "Butter against oil becomes a quarrel of religion and health",
-      "text": "Luther rails at the Lenten oil and the sale of butter dispensations, a cardinal travels with his own olive oil to avoid the butter that supposedly breeds lepers, Carnival fights Lent in street drama, and butter becomes a status symbol in Italy and the pride of the Dutch ‘butterboxes’.",
+      "text": "Luther rails at the Lenten oil and the sale of butter dispensations, a cardinal travels with his own olive oil to avoid the butter that supposedly breeds lepers, Carnival fights Lent in street drama, and butter becomes a status symbol in Italy and the pride of the Dutch ‘butterboxes’. In Ethiopia the Church’s fast runs the opposite way: travellers report a court that ‘swims with butter’ except in Lent.",
       "entries": [
         "b1",
         "th1",
         "e1",
         "ec7",
-        "ec5"
+        "b2"
       ]
     },
     {
@@ -46,23 +66,157 @@
         "ec8",
         "e2"
       ]
-    },
-    {
-      "title": "Asia ranks, presses and fries its oils",
-      "text": "Song Yingxing ranks the oils of Ming China and describes the wedge press, and the peanut arrives from America; Edo Japan lights its homes with vegetable oil, learns tempura and organises net whaling; Java fries in oil; Vijayanagara’s king drinks sesame oil and Bengal ships its butter.",
-      "entries": [
-        "th3",
-        "te1",
-        "x2",
-        "ec14",
-        "e3",
-        "ec17",
-        "ec15",
-        "ec16"
-      ]
     }
   ],
   "threads": [
+    {
+      "key": "china",
+      "title": "China: the peanut, the ranking and the press",
+      "claim": "A Ming scholar sets out which oil is for eating and which for burning, and a new American crop arrives.",
+      "beats": [
+        {
+          "date": "c.1500–1700",
+          "text": "The peanut crosses from America to China by way of the Portuguese, and is grown for export by 1700.",
+          "entry": "x2"
+        },
+        {
+          "date": "1637",
+          "text": "Song Yingxing ranks oils by use: sesame best for eating, tallow-tree kernel for lamps.",
+          "entry": "th3"
+        },
+        {
+          "date": "1637",
+          "text": "The Tiangong kaiwu describes the wedge press: roast, roll, steam and press twice.",
+          "entry": "te1"
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Lamps, frying and ghee: Southeast Asia, Japan and India",
+      "claim": "Evening light, frying fats and ghee are the uses that stand out in the Asian travellers’ and household records.",
+      "beats": [
+        {
+          "date": "c.1500–1680",
+          "text": "Southeast Asia lights its evenings with kemiri-nut oil and damar rather than wax.",
+          "entry": "ec13"
+        },
+        {
+          "date": "c.1520",
+          "text": "The king of Vijayanagara drinks three-quarters of a pint of sesame oil before dawn and anoints himself with it.",
+          "entry": "ec15"
+        },
+        {
+          "date": "c.1590",
+          "text": "Tempura arrives in Japan from Portuguese cooking.",
+          "entry": "e3"
+        },
+        {
+          "date": "1590",
+          "text": "In Akbar’s kitchen the ghee comes from Hissar, and the third class of meat is cooked with ghee.",
+          "entry": "ec23"
+        },
+        {
+          "date": "1590–1707",
+          "text": "Mughal ghi costs 8.75 times the price of wheat, against about 14 times in 1910–12; Habib reads it as plentiful and cheap by later standards.",
+          "entry": "ec24"
+        },
+        {
+          "date": "c.1603–1750",
+          "text": "In Edo Japan vegetable-oil lamps and candles enter ordinary homes.",
+          "entry": "ec14"
+        },
+        {
+          "date": "c.1606–1700",
+          "text": "Taiji’s whalers organise in five crews in 1606 and use nets by about 1677.",
+          "entry": "ec17"
+        },
+        {
+          "date": "c.1650",
+          "text": "A Dutch observer says Java feasts fry in oil where the Dutch use butter.",
+          "entry": "ec12"
+        },
+        {
+          "date": "c.1672–1681",
+          "text": "John Fryer finds Bengal’s butter, probably ghee, shipped by sea to ‘numberless places’.",
+          "entry": "ec16"
+        }
+      ]
+    },
+    {
+      "key": "atlantic",
+      "title": "Plants, pigs and oils cross the oceans",
+      "claim": "The Atlantic world swaps fats: Old World animals and oils west, African palm oil and sesame across, and New World plants east.",
+      "beats": [
+        {
+          "date": "1292–1501",
+          "text": "The coconut is described by a friar about 1292 and becomes known in Europe after the Portuguese reach the Indian Ocean.",
+          "entry": "ec9"
+        },
+        {
+          "date": "1493–c.1610",
+          "text": "Columbus’s eight pigs of 1493 become herds from Hispaniola to Virginia, and their fatty flesh becomes salt pork.",
+          "entry": "ec18"
+        },
+        {
+          "date": "c.1550–1750",
+          "text": "American demand stimulates Spanish olive oil, then religious orders plant olives across South America.",
+          "entry": "x1"
+        },
+        {
+          "date": "1568",
+          "text": "The sunflower, from eastern North America, is illustrated in Dodoens’s herbal.",
+          "entry": "th2"
+        },
+        {
+          "date": "c.1600–1700",
+          "text": "John Barbot reports Guinea’s people seasoning food, lighting lamps and anointing themselves with palm oil.",
+          "entry": "ec10"
+        },
+        {
+          "date": "c.1600–1850",
+          "text": "Women captives on slave ships pound and boil palm fruits for the oil in the gruel.",
+          "entry": "l1"
+        },
+        {
+          "date": "1612–1699",
+          "text": "The African oil palm takes root in Brazil as dendê, and Palmares presses its oil by 1645.",
+          "entry": "ec22"
+        },
+        {
+          "date": "1642",
+          "text": "A Dutch ledger records palm oil and kernels moving from Angola and São Tomé to Brazil.",
+          "entry": "ec4"
+        },
+        {
+          "date": "c.1650–1750",
+          "text": "Britain hopes colonial sesame will replace imported olive oil, and Africans bring benne to the American South.",
+          "entry": "ec6"
+        }
+      ]
+    },
+    {
+      "key": "mesoamerica",
+      "title": "Cacao fat and avocado: Mesoamerica’s own fats",
+      "claim": "Spanish writers record fats of Mesoamerica that Europe did not have: cacao fat and the Aztec avocado.",
+      "beats": [
+        {
+          "date": "c.1500–1600",
+          "text": "Aztec cooks make ahuaca-mulli, guacamole, and Spanish writers record why the avocado mattered.",
+          "entry": "ec20"
+        },
+        {
+          "date": "c.1526–1535",
+          "text": "A colonist in Nicaragua is surprised: the fish and eggs were cooked in cacao fat, not lard.",
+          "entry": "ec19"
+        },
+        {
+          "date": "c.1566",
+          "text": "Landa says the Yucatec Maya extract from cacao ‘a grease which resembles butter’.",
+          "entry": "ec21"
+        }
+      ]
+    },
     {
       "key": "whale",
       "title": "Whaling as a state industry",
@@ -116,56 +270,9 @@
       ]
     },
     {
-      "key": "atlantic",
-      "title": "Plants, pigs and oils cross the oceans",
-      "claim": "The Atlantic world swaps fats: Old World animals and oils west, African palm oil and sesame across, and New World plants east.",
-      "beats": [
-        {
-          "date": "1292–1501",
-          "text": "The coconut is described by a friar about 1292 and becomes known in Europe after the Portuguese reach the Indian Ocean.",
-          "entry": "ec9"
-        },
-        {
-          "date": "1493–c.1610",
-          "text": "Columbus’s eight pigs of 1493 become herds from Hispaniola to Virginia, and their fatty flesh becomes salt pork.",
-          "entry": "ec18"
-        },
-        {
-          "date": "c.1550–1750",
-          "text": "American demand stimulates Spanish olive oil, then religious orders plant olives across South America.",
-          "entry": "x1"
-        },
-        {
-          "date": "1568",
-          "text": "The sunflower, from eastern North America, is illustrated in Dodoens’s herbal.",
-          "entry": "th2"
-        },
-        {
-          "date": "c.1600–1700",
-          "text": "John Barbot reports Guinea’s people seasoning food, lighting lamps and anointing themselves with palm oil.",
-          "entry": "ec10"
-        },
-        {
-          "date": "c.1600–1850",
-          "text": "Women captives on slave ships pound and boil palm fruits for the oil in the gruel.",
-          "entry": "l1"
-        },
-        {
-          "date": "1642",
-          "text": "A Dutch ledger records palm oil and kernels moving from Angola and São Tomé to Brazil.",
-          "entry": "ec4"
-        },
-        {
-          "date": "c.1650–1750",
-          "text": "Britain hopes colonial sesame will replace imported olive oil, and Africans bring benne to the American South.",
-          "entry": "ec6"
-        }
-      ]
-    },
-    {
       "key": "lent",
-      "title": "Butter against oil after Luther",
-      "claim": "The old geography of butter and oil becomes a fight over faith and health.",
+      "title": "Fasting and fat: butter against oil in Europe, and Ethiopia’s opposite rule",
+      "claim": "The old geography of butter and oil becomes a fight over faith and health in Europe, while Ethiopia’s Church runs its Lenten fast the opposite way.",
       "beats": [
         {
           "date": "c.1500–1750",
@@ -191,6 +298,11 @@
           "date": "c.1600–1700",
           "text": "Holland becomes the foremost dairy power, its ‘butterboxes’ fed by grazing soil built from manure and soap-ash.",
           "entry": "ec5"
+        },
+        {
+          "date": "c.1520–1681",
+          "text": "Everything ‘swims with butter’ at the Ethiopian court, yet the Church’s own Lenten fast bans it, as Álvares, Lobo, Almeida and Ludolf report in turn.",
+          "entry": "b2"
         }
       ]
     },
@@ -215,70 +327,6 @@
           "entry": "ec8"
         }
       ]
-    },
-    {
-      "key": "china",
-      "title": "China: the peanut, the ranking and the press",
-      "claim": "A Ming scholar sets out which oil is for eating and which for burning, and a new American crop arrives.",
-      "beats": [
-        {
-          "date": "c.1500–1700",
-          "text": "The peanut crosses from America to China by way of the Portuguese, and is grown for export by 1700.",
-          "entry": "x2"
-        },
-        {
-          "date": "1637",
-          "text": "Song Yingxing ranks oils by use: sesame best for eating, tallow-tree kernel for lamps.",
-          "entry": "th3"
-        },
-        {
-          "date": "1637",
-          "text": "The Tiangong kaiwu describes the wedge press: roast, roll, steam and press twice.",
-          "entry": "te1"
-        }
-      ]
-    },
-    {
-      "key": "asia",
-      "title": "Lamps, frying and ghee in Southeast Asia, Japan and India",
-      "claim": "Evening light and frying fats are the two uses that stand out in the Asian travellers’ and household records.",
-      "beats": [
-        {
-          "date": "c.1500–1680",
-          "text": "Southeast Asia lights its evenings with kemiri-nut oil and damar rather than wax.",
-          "entry": "ec13"
-        },
-        {
-          "date": "c.1520",
-          "text": "The king of Vijayanagara drinks three-quarters of a pint of sesame oil before dawn and anoints himself with it.",
-          "entry": "ec15"
-        },
-        {
-          "date": "c.1590",
-          "text": "Tempura arrives in Japan from Portuguese cooking.",
-          "entry": "e3"
-        },
-        {
-          "date": "c.1603–1750",
-          "text": "In Edo Japan vegetable-oil lamps and candles enter ordinary homes.",
-          "entry": "ec14"
-        },
-        {
-          "date": "c.1606–1700",
-          "text": "Taiji’s whalers organise in five crews in 1606 and use nets by about 1677.",
-          "entry": "ec17"
-        },
-        {
-          "date": "c.1650",
-          "text": "A Dutch observer says Java feasts fry in oil where the Dutch use butter.",
-          "entry": "ec12"
-        },
-        {
-          "date": "c.1672–1681",
-          "text": "John Fryer finds Bengal’s butter, probably ghee, shipped by sea to ‘numberless places’.",
-          "entry": "ec16"
-        }
-      ]
     }
   ],
   "turning_points": [
@@ -301,22 +349,28 @@
       "thread": "whale"
     },
     {
+      "date": "c.1566",
+      "text": "Landa records the Maya rendering a butter-like grease from cacao.",
+      "entry": "ec21",
+      "thread": "mesoamerica"
+    },
+    {
       "date": "1576",
       "text": "Elizabeth I grants a whaling monopoly.",
       "entry": "o1",
       "thread": "whale"
     },
     {
+      "date": "1590",
+      "text": "Mughal ghi is priced at 8.75 times wheat, plentiful by later standards.",
+      "entry": "ec24",
+      "thread": "asia"
+    },
+    {
       "date": "1606",
       "text": "Taiji’s whalers organise in Japan.",
       "entry": "ec17",
       "thread": "asia"
-    },
-    {
-      "date": "1613",
-      "text": "English and Dutch whalers fight over Spitsbergen.",
-      "entry": "c1",
-      "thread": "whale"
     },
     {
       "date": "1618",
@@ -343,12 +397,6 @@
       "thread": "whale"
     },
     {
-      "date": "1688",
-      "text": "Twenty-four thousand lights burn at Versailles.",
-      "entry": "e2",
-      "thread": "light"
-    },
-    {
       "date": "1694",
       "text": "London’s tallow chandlers cannot meet demand.",
       "entry": "ec8",
@@ -359,7 +407,7 @@
     {
       "region": "Europe",
       "text": [
-        "Fifteen entries: whaling as a state industry at Spitsbergen, Elizabeth’s monopoly and the Navigation Act, soap fines, the Lenten oil fight from Luther to the Dutch ‘butterboxes’, tallow chandlers and the lights of Versailles ([[c1]], [[o1]], [[o3]], [[o2]], [[b1]], [[e1]], [[ec5]], [[ec8]], [[e2]])."
+        "Fifteen entries: whaling as a state industry at Spitsbergen, Elizabeth’s monopoly and the Navigation Act, soap fines, the Lenten oil fight from Luther to the Dutch ‘butterboxes’, tallow chandlers and the lights of Versailles ([[c1]], [[o1]], [[o3]], [[o2]], [[b1]], [[e1]], [[ec5]], [[ec8]], [[e2]]). Fifteen of the 42 entries, the most of any region, because the library’s documents are European: whaling charters, fasting rules and soap fines. It is the share the sources allow, not Europe’s share of the world’s fat."
       ],
       "entries": [
         "c1",
@@ -382,7 +430,7 @@
     {
       "region": "Near East",
       "text": [
-        "No entry. The Ottoman, Safavid and Mughal worlds are missing; the Cairo Geniza of the folio before ends in the Middle Ages and no early-modern source for the region is held."
+        "No entry. The Ottoman and Safavid worlds are missing, and no early-modern source for the region is held; the Cairo Geniza of the folio before ends in the Middle Ages. The Mughal entries are filed under the Far East (India)."
       ],
       "entries": []
     },
@@ -456,7 +504,7 @@
     "intro": "Ellis's whaling history and Dolin's American whaling carry the industry; Khosrova, Flandrin and Mueller the butter and oil politics; Zuckerman and Lynn the palm oil; Needham the Chinese side.",
     "main": [
       "Ellis, *Men and Whales*, and Dolin, *Leviathan* ([[ec1]], [[ec2]], [[c1]], [[o1]], [[o3]], [[o4]], [[w1]], [[ec3]]).",
-      "Khosrova, Flandrin and Mueller ([[b1]], [[th1]], [[e1]], [[ec5]], [[ec7]], [[o2]]); Kiple for the sunflower, coconut and sesame ([[th2]], [[ec9]], [[ec6]]).",
+      "Khosrova, Flandrin, Henisch and Fagan, with Mueller ([[b1]], [[th1]], [[e1]], [[ec5]], [[ec7]], [[o2]]); Kiple for the sunflower, coconut and sesame ([[th2]], [[ec9]], [[ec6]]).",
       "Zuckerman and Lynn for palm oil ([[ec4]], [[l1]]); Needham for China ([[th3]], [[te1]]); Lowengard for tallow ([[ec8]]); Schivelbusch for Versailles ([[e2]]).",
       "Lynn for Barbot’s palm oil ([[ec10]]); Ellis for Table Bay ([[ec11]]).",
       "Reid for Southeast Asia ([[ec12]], [[ec13]]); Ishige for Japan ([[ec14]], [[e3]]).",
@@ -464,26 +512,29 @@
       "Achaya for Vijayanagara and Bengal ([[ec15]], [[ec16]]); Ellis for Japanese whaling ([[ec17]]).",
       "Kiple (Gade) for the pigs of the Americas ([[ec18]]).",
       "Robins for the oil palm in Brazil ([[ec22]]); Achaya for Akbar’s kitchen ([[ec23]]).",
-      "Habib for Mughal ghi prices and oilseeds ([[ec24]])."
+      "Habib for Mughal ghi prices and oilseeds ([[ec24]]).",
+      "Pankhurst, citing Álvares, Lobo, Almeida and Ludolf, for Ethiopia’s Lenten fast ([[b2]]); Coe, citing Oviedo and Acosta, for cacao fat and the Aztec avocado ([[ec19]], [[ec20]]); Hull, citing Landa, for the Maya cacao grease ([[ec21]])."
     ],
     "contested": [
       "Flandrin's idea that oil-hatred helped drive the Reformation ([[b1]]).",
       "The 1618 soap-oil fines are reported without the order ([[o2]]).",
       "Palm oil on the slave ship rests on a popular history with period examples ([[l1]]).",
       "Robins notes that records do not document the palm’s arrival in Brazil, so the dates are first mentions ([[ec22]]); the Ain-i-Akbari is read through Achaya ([[ec23]]).",
-      "Habib’s inference from the Ain’s administrative price rates that ghi was plentiful ([[ec24]])."
+      "Habib’s inference from the Ain’s administrative price rates that ghi was plentiful ([[ec24]]).",
+      "The Ethiopian accounts are all travellers’, read through Pankhurst ([[b2]]); Coe’s avocado and cacao accounts rest on Oviedo and Acosta, not read directly ([[ec19]], [[ec20]])."
     ],
     "gaps": [
-      "No source for Mexican and Peruvian oil production under Spanish rule; none for Indian fats in the Mughal period.",
+      "No source for Mexican and Peruvian oil production under Spanish rule; Mughal India has Habib and the Ain-i-Akbari but no regional source on oil crops outside them.",
       "Dutch and Danish primary records of whaling and the Hamburg trade were not read.",
-      "The Ottoman and Safavid worlds, Oceania and most of Africa have no entry in these centuries; Barbot and Van Riebeeck are European observers of African fats, and India appears only through foreign travellers’ eyes."
+      "The Ottoman and Safavid worlds, Oceania and most of Africa have no entry in these centuries; Barbot and Van Riebeeck are European observers of African fats, and India appears only through foreign travellers’ eyes.",
+      "Europe supplies the most entries because its charters, canons and fines survive in print; the folio does not pad Asia, Africa or the Americas to match, and does not add more European entries."
     ]
   },
-  "reviewed": "2026-10-25",
+  "reviewed": "2026-12-20",
   "how_to_read": [
     "Read the thesis and the big ideas first, then the threads: each runs in date order and points to the entries that carry it. Entries that no thread needs are still reached through the regional picture and the lists.",
     "The whale entries are the longest connected chain; follow them through *Economy*, *Order* and *Conflict*. *Belief* and *Thought* carry the Reformation fat line.",
     "The Nexus shows how the whaling rivalry and the soap trade connect.",
-    "The *picture by region* counts the 42 entries: Europe 15, Far East 13, Africa 5, Americas 9; none in Near East, Oceania or Worldwide. Europe dominates, and the Near East has no entry."
+    "The *picture by region* counts the 42 entries: Europe 15, Far East 13, Africa 5, Americas 9; none in Near East, Oceania or Worldwide. Europe is the largest region only because of the library’s documents, and the Near East has no entry."
   ]
 }
