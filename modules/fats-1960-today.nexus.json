@@ -296,6 +296,22 @@
       "label": "Nuxalk eulachon grease",
       "full": "A fermenting-and-cooking process renders the Pacific coast’s fattest fish into grease, traded inland on the “grease trails.”",
       "src": "Moody (UBC thesis)"
+    },
+    {
+      "id": "b1",
+      "lane": "belief",
+      "year": 2000,
+      "label": "Halal and fat additives",
+      "full": "Istihala, the old doctrine of transformation, is applied to soap fat, emulsifiers and gelatin.",
+      "src": "Armanios & Ergene ch.7"
+    },
+    {
+      "id": "o9",
+      "lane": "order",
+      "year": 2000,
+      "label": "EU chocolate directive",
+      "full": "Directive 2000/36/EC lets chocolate carry up to 5% shea and other tropical fats.",
+      "src": "Chalfin ch.4"
     }
   ],
   "edges": [
@@ -520,6 +536,24 @@
       "th2",
       "loose",
       "The Nuxalk Nation’s eulachon grease and the Women’s Health Initiative are two separate, unconnected American fat stories of the same decades — one a federal low-fat trial, the other an Indigenous fishery’s own documented tradition."
+    ],
+    [
+      "b1",
+      "o3",
+      "loose",
+      "Both ask what is in a manufactured fat: the halal certifiers ask its animal origin, the trans-fat rules ask its chemistry."
+    ],
+    [
+      "o9",
+      "ec7",
+      "loose",
+      "Palm oil, an allowed substitute in the directive, is the same tropical fat whose frontier the palm entries follow."
+    ],
+    [
+      "o9",
+      "x2",
+      "loose",
+      "Both are European-market rules about what a fat may be called: chocolate’s cocoa-butter equivalents and the olive-oil labels of the fraud stories."
     ]
   ]
 }

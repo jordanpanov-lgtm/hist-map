@@ -194,6 +194,25 @@
           "note": "SECONDARY (two books read): Teicholz (2014) ch.8 (the FDA’s proposal of 2013, Kummerow’s petition; as of 2014 the agency was ‘on the verge’) and Zuckerman (2021) (the WHO initiative of 2018 for 2023; palm as the substitute). The outcome of the FDA’s action and of the WHO plan after the books’ publication was not checked.",
           "keywords": ["Washington","Geneva","FDA","WHO","Fred Kummerow"],
           "xlinks": ["sugar-1970-today::o8"]
+        },
+        {
+          "id": "o9",
+          "group": "Health & Consumer Law",
+          "label": "The EU’s chocolate directive allows up to 5% shea and other tropical fats in chocolate",
+          "date": "June 2000 (Directive 2000/36/EC)",
+          "loc": "Brussels",
+          "coords": [
+            50.85,
+            4.35
+          ],
+          "hint": "After close to a decade of debate, in June 2000 the European Union adopted a chocolate directive. It permits all member states to add up to 5 percent of vegetable fats other than cocoa butter to chocolate, provided they are cocoa-butter equivalents defined by technical criteria; such chocolate must say “contains vegetable fats in addition to cocoa butter”; animal fats not deriving solely from milk are prohibited; and the fats allowed are named: illipe, palm oil, sal, shea, kokum gurgi and mango kernel. The old rule of 1973 had let each country keep its own chocolate tradition, with Britain, Ireland and Denmark allowed up to 5 percent on joining; Sweden, Austria and Finland, whose chocolate used 5 to 10 percent, set off what was called the ‘European Chocolate War’ in the 1990s. Eight states, the six original members plus Greece and Spain, backed a ‘purist’ cocoa-butter-only position, and Ghana’s cocoa interests lobbied through COPAL. Chalfin reads the outcome as containing substitutes, not ending them. Shea is the most popular and the closest in composition to cocoa butter, so this European rule is also a market rule for the Sahel’s shea.",
+          "tag": "LAW",
+          "note": "ANCHOR (book read): Chalfin, Shea Butter Republic: State Power, Global Markets, and the Making of an Indigenous Commodity (Routledge, 2004) chapter 4 ‘Chocolate Wars and Cosmetic Contests’ pp.156–165 (the 1973 directive and derogations, the 1990s debate, the ‘Outcomes’ section quoting Directive 2000/36/EC, L 197/19–25). The directive’s text is known here only as Chalfin quotes it, and whether it was later amended or replaced was not checked. Compare fats-1900-1960::ec18 and fats-600-1000::ec7 for shea at home.",
+          "xlinks": [
+            "fats-1900-1960::ec18",
+            "fats-600-1000::ec7"
+          ],
+          "keywords": ["Brussels","European Union","European Chocolate War"]
         }
       ]
     },
@@ -204,7 +223,24 @@
       "color": "#0B4F2E",
       "accent": "#1E8449",
       "subtitle": "",
-      "entries": []
+      "entries": [
+        {
+          "id": "b1",
+          "group": "Islam",
+          "label": "Is it still pork? Islamic law of istihala meets soap fat, shortening and emulsifiers",
+          "date": "medieval juristic doctrine; applied to manufactured foods since the late twentieth century",
+          "loc": "Muslim-majority countries and Muslim diaspora markets",
+          "coords": [
+            25.0,
+            45.0
+          ],
+          "hint": "Medieval Muslim jurists allowed istihala, the transformation of an impure (najis) substance into a pure (tahir) one, in a few cases: wine that turns to vinegar, a carrion hide tanned into leather and, in some opinions, soap made from the fat of carrion or najis animals. The schools disagreed on how far the idea reaches, and on whether human action may bring the change about. Armanios and Ergene show industrial food reviving the old argument: since the late twentieth century, certifiers and jurists have disputed whether additives made from animal sources can be ‘transformed’ out of their origin, mostly gelatin but also fat-based emulsifiers. Lecithin, which may come from soy, egg yolk or animal parts, and the mono- and diglycerides found in shortening, baked goods and peanut butter, are on their list, with margarines among the products that contain emulsifiers. The strictest certifier named, IFANCA, advises avoiding anything doubtful (mashbuh) and using only products of known halal origin. In 2007 a London firm, Ummah Foods, launched chocolates free of animal fats and alcohol, down to the glue on the wrappers.",
+          "tag": "LAW",
+          "note": "ANCHOR (book read): Armanios and Ergene, Halal Food: A History (Oxford University Press, 2018), chapter 7 ‘Manufactured Products’ — the section on istihala (soap made from the fat of carrion or najis animals), the section on gelatin and animal-derived additives (lecithin, mono- and diglycerides, the IFANCA position) and the chocolate section (Ummah Foods, 2007). The text read has no printed page numbers. The book’s main additive case is gelatin, a protein and not a fat, so this entry takes only its fat-related passages; the jurists’ own texts and any fat-specific fatwa were not read. Compare fats-300bc-600ad::b3 and fats-1200bc-300bc::b8 for the Jewish fat laws.",
+          "xlinks": [],
+          "keywords": ["Muslim-majority","Islamic","Medieval Muslim","Ummah Foods"]
+        }
+      ]
     },
     {
       "id": "expression",
@@ -463,7 +499,7 @@
           "tag": "EVIDENCE",
           "note": "ANCHOR (book read): Stephens’s ‘Camels’ chapter in Kiple & Ornelas, eds., The Cambridge World History of Food (2000), PDF pp.509–511, citing Fratkin & Roth (1990), Sato (1980), Yagil (1982) and Jabbur (1995). These are late-twentieth-century field figures, not historical rates; the date is the period of the studies. Compare th6 and fats-8000bc-1200bc::ec10 for the Saharan herders’ dairy fat.",
           "keywords": ["Northern Kenya","Sudan","Arabia","Kazakhstan","Milk","Rendille"],
-          "xlinks": ["fats-8000bc-1200bc::ec10"]
+          "xlinks": ["fats-8000bc-1200bc::ec10", "fats-1900-1960::ec20"]
         },
         {
           "id": "ec5",
@@ -816,6 +852,24 @@
           "y": 2013,
           "l": "The FDA moves to ban partially hydrogenated oils; the WHO plans to end",
           "entryId": "o3"
+        },
+        {
+          "y": 2000,
+          "l": "The EU lets chocolate carry 5% shea and other tropical fats",
+          "entryId": "o9"
+        }
+      ]
+    },
+    {
+      "id": "belief",
+      "icon": "🙏",
+      "accent": "#1E8449",
+      "label": "Belief",
+      "events": [
+        {
+          "y": 2000,
+          "l": "Is it still pork? Halal law meets soap fat and emulsifiers",
+          "entryId": "b1"
         }
       ]
     },

@@ -296,6 +296,22 @@
       "label": "Cuello’s unfattened dogs",
       "full": "Isotopes show Preclassic Maya dogs scavenged and were eaten young — not deliberately fattened on maize, unlike later times.",
       "src": "van der Merwe, Tykot, Hammond & Oakberg (2000)"
+    },
+    {
+      "id": "b8",
+      "lane": "belief",
+      "year": -800,
+      "label": "Suet is the Lord’s",
+      "full": "Leviticus reserves the altar fat and forbids eating it.",
+      "src": "Milgrom pp.203, 213–215"
+    },
+    {
+      "id": "b9",
+      "lane": "belief",
+      "year": -300,
+      "label": "Zhou fat on the fire",
+      "full": "The Zhou rite burns the victim’s fat and suet with southernwood and grain.",
+      "src": "Sterckx pp.92–93"
     }
   ],
   "edges": [
@@ -502,6 +518,24 @@
       "te6",
       "loose",
       "Cuello’s unfattened dogs and the Arctic lamp tradition are two very different Americas fat stories of roughly the same centuries."
+    ],
+    [
+      "b8",
+      "b5",
+      "loose",
+      "Both are Judah’s fat laws seen from the Temple: the suet reserved for the altar and the oil of Tekoa for the Temple’s lamp."
+    ],
+    [
+      "b9",
+      "b8",
+      "loose",
+      "A parallel, not a link: in Israel and in the Zhou canon alike the animal’s fat is set aside to be burned for the unseen."
+    ],
+    [
+      "b9",
+      "e2",
+      "loose",
+      "The Liji that sends the victim’s fat to the spirits also describes the court’s own table, where fat is the frying medium."
     ]
   ]
 }
