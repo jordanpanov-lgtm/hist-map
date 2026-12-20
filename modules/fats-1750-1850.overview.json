@@ -1,6 +1,6 @@
 {
   "question": "How do candles, lamps and soap become industries — and what replaces slaves with palm oil on the African coast?",
-  "thesis": "Between 1750 and 1850 fat becomes a chemical, industrial and imperial matter. Whale oil and spermaceti reach their peak and spread to every ocean; West African palm oil takes the place of the slave trade in Liverpool and Bristol and greases the machines; soap consumption doubles under the new chemistry of fats; and light moves from the oil lamp to gas.",
+  "thesis": "Between 1750 and 1850 fat becomes a chemical, industrial and imperial matter, as the library records it, from a mostly British and American point of view. Whale oil and spermaceti reach their peak and spread to every ocean; West African palm oil takes the place of the slave trade in Liverpool and Bristol and greases the machines; soap consumption doubles under the new chemistry of fats; and light moves from the oil lamp to gas. Africa’s producers, Palestine’s soap makers and a few small fats appear at the edges; India, China and Japan have almost no entry here.",
   "big_ideas": [
     {
       "title": "Whaling peaks and goes round the world",
@@ -28,20 +28,28 @@
       ]
     },
     {
+      "title": "African producers run fat economies of their own",
+      "text": "Gondar is fed by Agaw caravans of a thousand carrying butter, Cameroon’s Grassfields chiefdoms run a palm-oil tribute economy, and the Bight of Biafra’s oil comes from tended groves, not plantations. Each shows the production side of an African fat economy, not an export statistic.",
+      "entries": [
+        "ec15",
+        "ec14",
+        "x3"
+      ]
+    },
+    {
       "title": "Chemistry and machines make soap and light industrial",
-      "text": "Chevreul shows what a fat is, Leblanc soda and steam power remake soap making, soap consumption more than doubles, and the Marseille kettles of olive oil face imported seed oils. At the same time the Argand lamp and gaslight change what a lamp burns.",
+      "text": "Chevreul shows what a fat is, Leblanc soda and steam power remake soap making, soap consumption more than doubles, and the Marseille kettles of olive oil face imported seed oils. At the same time the Argand lamp and gaslight change what a lamp burns. At Nablus the craft side of soap is run by factories whose wells serve as banks.",
       "entries": [
         "th1",
         "te3",
         "ec6",
         "ec5",
-        "te1",
-        "te2"
+        "ec16"
       ]
     },
     {
-      "title": "Small fats with large futures",
-      "text": "Cod liver oil is a medicine before vitamins, the Russian sunflower escapes the Lenten list of forbidden oils, Franciscans plant olives in California, and a Malayan superintendent plants coconuts: four fats on the margins that will matter later.",
+      "title": "Four fats on the way up",
+      "text": "Cod liver oil is a medicine before vitamins, the Russian sunflower escapes the Lenten list of forbidden oils, Franciscans plant olives in California, and a Malayan superintendent plants coconuts: four fats at the edge that will matter later.",
       "entries": [
         "th2",
         "b1",
@@ -141,9 +149,31 @@
       ]
     },
     {
+      "key": "africa",
+      "title": "African producers and their own fat economies",
+      "claim": "Away from the export statistics, African producers run fat economies of their own: palm groves, tribute and caravans.",
+      "beats": [
+        {
+          "date": "1769–1771",
+          "text": "In Ethiopia James Bruce finds Gondar fed by Agaw caravans of a thousand carrying cattle, honey and butter preserved with moqmoqo root.",
+          "entry": "ec15"
+        },
+        {
+          "date": "c.1800–1900",
+          "text": "Cameroon’s Grassfields chiefdoms raid their lowland producers for palm oil and ration the iron they traded back.",
+          "entry": "ec14"
+        },
+        {
+          "date": "1830–1850",
+          "text": "On the Bight of Biafra palm oil is made from natural groves of 200 to 300 palms to the hectare, tended by local farmers.",
+          "entry": "x3"
+        }
+      ]
+    },
+    {
       "key": "chemistry",
-      "title": "Soap and light become industrial",
-      "claim": "Taxed soap can be counted, and chemistry and machinery change how it and its light are made.",
+      "title": "Soap and light: chemistry, craft and counting",
+      "claim": "Taxed soap can be counted, and chemistry and machinery change how soap and its light are made, while the Nablus factories show the craft side.",
       "beats": [
         {
           "date": "c.1711–1853",
@@ -171,6 +201,11 @@
           "entry": "ec5"
         },
         {
+          "date": "c.1800–1860",
+          "text": "Nablus’s soap factories turn Palestine’s olive oil into soap for Egypt, and the factories’ wells serve as banks.",
+          "entry": "ec16"
+        },
+        {
           "date": "1810",
           "text": "Gaslight, ‘a light without a wick’, is put before a Commons committee.",
           "entry": "te2"
@@ -184,8 +219,8 @@
     },
     {
       "key": "margins",
-      "title": "Small fats with large futures",
-      "claim": "Four fats that stay marginal in this period become important in the next.",
+      "title": "Four fats on the way up",
+      "claim": "Four fats that stay at the edge of this period, in medicine, in a Lenten list, on a mission and on an estate, become important in the next.",
       "beats": [
         {
           "date": "1750–1836",
@@ -218,10 +253,10 @@
       "thread": "whale"
     },
     {
-      "date": "1769",
-      "text": "Franciscans plant olives at San Diego.",
-      "entry": "x2",
-      "thread": "margins"
+      "date": "1769–1771",
+      "text": "The Agaw feed Gondar with caravans of cattle, honey and preserved butter.",
+      "entry": "ec15",
+      "thread": "africa"
     },
     {
       "date": "1783",
@@ -234,6 +269,12 @@
       "text": "Yankee whalers reach Walvis Bay as Dutch whaling ends.",
       "entry": "ec11",
       "thread": "whale"
+    },
+    {
+      "date": "c.1800–1860",
+      "text": "Nablus’s soap factories turn Palestine’s olive oil into soap for Egypt.",
+      "entry": "ec16",
+      "thread": "chemistry"
     },
     {
       "date": "1807",
@@ -266,12 +307,6 @@
       "thread": "palm"
     },
     {
-      "date": "1819",
-      "text": "Honolulu becomes the Pacific whalers’ port.",
-      "entry": "ec12",
-      "thread": "whale"
-    },
-    {
       "date": "1820–1850",
       "text": "Soap demand drives slavery inside West Africa.",
       "entry": "l1",
@@ -288,7 +323,7 @@
     {
       "region": "Europe",
       "text": [
-        "Fifteen entries around Britain, Paris, Marseille and Russia: soap excise and abolition, Chevreul, Argand and gas, Liverpool and Bristol houses, palm oil in Britain, the Dutch whale fishery’s collapse, the Russian sunflower’s Lenten loophole and cod liver oil as a medicine ([[o2]], [[o1]], [[th1]], [[te1]], [[te2]], [[ec4]], [[ec8]], [[ec3]], [[w1]], [[b1]], [[th2]])."
+        "Fifteen entries around Britain, Paris, Marseille and Russia: soap excise and abolition, Chevreul, Argand and gas, Liverpool and Bristol houses, palm oil in Britain, the Dutch whale fishery’s collapse, the Russian sunflower’s Lenten loophole and cod liver oil as a medicine ([[o2]], [[o1]], [[th1]], [[te1]], [[te2]], [[ec4]], [[ec8]], [[ec3]], [[w1]], [[b1]], [[th2]]). That is over half of the 29 entries, nearly all British, French or Russian: the industry is told from its European end because the sources are, not because Europe held most of the world’s fat economy."
       ],
       "entries": [
         "o1",
@@ -380,7 +415,8 @@
       "Dolin for the Hawaiian ports ([[ec12]]); Lees for Penang’s estates ([[ec13]]).",
       "Kiple (Heiser) for the Russian sunflower ([[b1]]); Kiple (O’Keefe) for cod liver oil ([[th2]]).",
       "Pankhurst, citing Bruce, for the Agaw butter caravans ([[ec15]]).",
-      "Doumani, *Rediscovering Palestine*, for Nablus ([[ec16]])."
+      "Doumani, *Rediscovering Palestine*, for Nablus ([[ec16]]).",
+      "Rowlands & Warnier, in Shaw et al. (eds.), *The Archaeology of Africa*, for the Grassfields ([[ec14]])."
     ],
     "contested": [
       "Dolin gives the fleet's peak as both 1846 and 1854 ([[ec2]]).",
@@ -391,14 +427,15 @@
     ],
     "gaps": [
       "Tallow imports from Russia, rapeseed and colza lamp oil, and Marseille’s own records were not read.",
-      "India, China and Japan are absent from this folio, and the Near East has one entry, for Palestine only; Oceania appears only as a whale coast, with no Maori or Pacific Islander producer’s voice beyond Ellis’s mention of ‘toungers’."
+      "India, China and Japan are absent from this folio, and the Near East has one entry, for Palestine only; Oceania appears only as a whale coast, with no Maori or Pacific Islander producer’s voice beyond Ellis’s mention of ‘toungers’.",
+      "The folio does not add more British or European entries to fill Asia’s gap: India, China and Japan need sources of their own (Anderson, Chang and Ishige on China and Japan are in the library but not yet read for this period)."
     ]
   },
-  "reviewed": "2026-10-25",
+  "reviewed": "2026-12-20",
   "how_to_read": [
     "Read the thesis and the big ideas first, then the threads: each runs in date order and points to the entries that carry it. Entries that no thread needs are still reached through the regional picture and the lists.",
     "*Economy* has the quantities; *Technology* the lamp, gas and the soap chemistry; *Order* and *Lives* the abolition and its limits.",
     "The Nexus connects the industrial soap chain to the palm-oil boom.",
-    "The *picture by region* counts the 29 entries: Europe 15, Near East 1, Far East 1, Africa 6, Americas 3, Oceania 3; none in Worldwide. It is a British-led story with two edges: African producers and southern-hemisphere whale coasts."
+    "The *picture by region* counts the 29 entries: Europe 15, Near East 1, Far East 1, Africa 6, Americas 3, Oceania 3; none in Worldwide. It is a British-led story with two edges: African producers and southern-hemisphere whale coasts; the weight on Europe is the library’s, not the world’s."
   ]
 }

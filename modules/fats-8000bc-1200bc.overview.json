@@ -1,6 +1,6 @@
 {
   "question": "Before anyone presses an oil, what do people cook, burn and anoint with — and where do the first oil crops come from?",
-  "thesis": "From 8000 to 1200 BC fat splits into two stories: an animal story of rendering, milk and the first butter across the herding world, and a plant story of the olive, sesame and flax pressed into oil from the Levant to the Indus. The plant evidence is firmer, the animal evidence mostly textual, and Africa, the Americas, China and the Pacific enter only at the margins.",
+  "thesis": "From 8000 to 1200 BC fat splits into two stories: an animal story of rendering, milk and the first butter across the herding world, and a plant story of the olive, sesame and flax pressed into oil from the Levant to the Indus. The plant evidence is firmer and the animal evidence mostly textual; the Levant and Egypt are the best documented, while the Indus, China, Africa, the Americas and the Pacific each bring their own fats, from thinner evidence.",
   "big_ideas": [
     {
       "title": "Milk gives the first manufactured fat",
@@ -37,7 +37,7 @@
     },
     {
       "title": "Many peoples press seeds of their own",
-      "text": "Flax, mustard and rape, poppy, Camelina, soy, sunflower and peanut each enter the record in a different place, often as a seed whose oil use is inferred. The Fertile Crescent’s olive and sesame story is the best documented, not the only one.",
+      "text": "Flax, mustard and rape, poppy, Camelina and soy in Eurasia, and the sunflower and peanut in the Americas, each enter the record in a different place, often as a seed whose oil use is inferred. The Fertile Crescent’s olive and sesame story is the best documented, not the only one.",
       "entries": [
         "ec3",
         "ec27",
@@ -48,14 +48,15 @@
       ]
     },
     {
-      "title": "Climate and herds decide which fat",
-      "text": "Animal fat in the cool north and plant oil in the warm south is the baseline; where the tsetse fly or the lack of domesticates left few herds, tree fats such as the avocado, the oil palm and Pacific nuts take their place, and northern foragers keep burning and cooking marine fat.",
+      "title": "Where herds were few, trees and seeds carried the fat",
+      "text": "Animal fat in the cool north and plant oil in the warm south is the baseline. Where the tsetse fly or the lack of domesticates left few herds, tree fats such as the avocado, the oil palm and Pacific nuts, and seeds such as the sunflower and peanut, took their place; Coe adds that the Americas also lacked the press. Northern and coastal foragers kept burning and cooking marine fat.",
       "entries": [
         "w1",
         "th6",
         "ec23",
         "ec11",
         "ec18",
+        "te5",
         "te4"
       ]
     }
@@ -63,8 +64,8 @@
   "threads": [
     {
       "key": "milk",
-      "title": "Milk, butter and animal fat",
-      "claim": "Butter is invented by Neolithic herders, but the record is patchy and who milked, and when, is argued.",
+      "title": "Animal fat: rendering, milk, butter and soap",
+      "claim": "Fat from animals is rendered, milked and churned long before it is pressed, but who milked, and when, is argued; beeswax and the soap lead show what else was boiled and burned.",
       "beats": [
         {
           "date": "c.9000–6000 BC",
@@ -75,6 +76,11 @@
           "date": "c.8000 BC",
           "text": "Rendering, heating tissue until the fat separates, is the oldest way to extract fat.",
           "entry": "te1"
+        },
+        {
+          "date": "c.6500–6000 BC",
+          "text": "Beeswax, a wax rather than a fat, is found in Neolithic pots at Çayönü Tepesi: farmers used the honeybee’s products, though not necessarily beekeeping.",
+          "entry": "ec16"
         },
         {
           "date": "c.5000–4000 BC",
@@ -92,6 +98,11 @@
           "entry": "th4"
         },
         {
+          "date": "c.4000–2000 BC",
+          "text": "On the high puna around Lake Junín, camelid hunting rises and broken bone grows more common, read as marrow and grease extraction.",
+          "entry": "ec29"
+        },
+        {
           "date": "c.2600–1900 BC",
           "text": "Fuller notes that archaeologists often assume cattle mean milk, but cattle are not universally milked.",
           "entry": "th3"
@@ -100,6 +111,11 @@
           "date": "c.2600–1900 BC",
           "text": "Indus pots hold degraded animal fat, with little sign of dairy.",
           "entry": "ec17"
+        },
+        {
+          "date": "c.2500 BC",
+          "text": "Popular histories date the first soap, fat boiled with ash, to Sumer and Babylonia; no source in the library supports the claim.",
+          "entry": "te3"
         },
         {
           "date": "c.2000 BC",
@@ -184,7 +200,7 @@
     },
     {
       "key": "egypt",
-      "title": "Egypt’s fats, as Lucas read them",
+      "title": "Egypt: native oils, imported olive, and no palm fat",
       "claim": "Egypt pressed its own native oils, imported its olive oil, and has been wrongly credited with palm fat.",
       "beats": [
         {
@@ -216,8 +232,8 @@
     },
     {
       "key": "seeds",
-      "title": "Other oil seeds, in other places",
-      "claim": "Seeds for oil are domesticated or collected in many places, and most of the evidence shows the seed, not the pressing.",
+      "title": "Oilseeds of Eurasia: seeds seen, pressing rarely proved",
+      "claim": "Flax, brassicas, poppy, Camelina, mustard and soy enter the record from the Levant to China and Europe, and most of the evidence shows the seed, not the pressing.",
       "beats": [
         {
           "date": "c.8000 BC",
@@ -253,23 +269,13 @@
           "date": "c.2700–1000 BC",
           "text": "The soybean is domesticated in north-east China, by a date argued between 2700 and 1000 BC.",
           "entry": "ec14"
-        },
-        {
-          "date": "c.2300–500 BC",
-          "text": "The sunflower is domesticated in eastern North America.",
-          "entry": "ec13"
-        },
-        {
-          "date": "c.2000 BC",
-          "text": "Peanuts are grown in Peru.",
-          "entry": "ec12"
         }
       ]
     },
     {
-      "key": "margins",
-      "title": "Beyond the Fertile Crescent: sea, climate and tree fats",
-      "claim": "Where herds or oilseeds were missing, people used fruit trees, nuts and the sea.",
+      "key": "fewherds",
+      "title": "Where herds were few: tree, nut and seed fats",
+      "claim": "In the tsetse belt, the Americas and Near Oceania tree nuts and seeds carry the fat; the evidence shows the plants, rarely any pressing, and Coe argues the Americas lacked the press.",
       "beats": [
         {
           "date": "c.8000–1200 BC",
@@ -282,6 +288,43 @@
           "entry": "ec23"
         },
         {
+          "date": "c.3800–2100 BC",
+          "text": "Canarium almond, coconut and candlenut are preserved in waterlogged sites of Near Oceania.",
+          "entry": "ec18"
+        },
+        {
+          "date": "c.3000 BC",
+          "text": "Oil-palm shells are found in Ghanaian rock shelters from about 3000 BC (Bosumpra, Kintampo K6) and Liberian ones by about 1500 BC.",
+          "entry": "ec11"
+        },
+        {
+          "date": "c.2600 BC",
+          "text": "A second, disputed sunflower domestication is argued from achenes at San Andrés, Tabasco.",
+          "entry": "ec31"
+        },
+        {
+          "date": "c.2300–500 BC",
+          "text": "The sunflower is domesticated in eastern North America.",
+          "entry": "ec13"
+        },
+        {
+          "date": "c.2000 BC",
+          "text": "Peanuts are grown in Peru.",
+          "entry": "ec12"
+        },
+        {
+          "date": "c.8000–1200 BC",
+          "text": "Coe argues the New World had neither press nor rotary quern, so it could only boil its oil seeds, and rarely cooked with the result.",
+          "entry": "te5"
+        }
+      ]
+    },
+    {
+      "key": "sea",
+      "title": "Sea fat: the Baltic, Peru and the Pacific North-west",
+      "claim": "Coastal foragers lived on fish, shellfish and sea mammals, and burned blubber; the evidence shows the fishery more often than any rendering.",
+      "beats": [
+        {
           "date": "c.5400–4000 BC",
           "text": "Late Mesolithic hunters of the Ertebølle culture burn blubber in small lamps.",
           "entry": "te4"
@@ -292,19 +335,14 @@
           "entry": "ec15"
         },
         {
-          "date": "c.4000 BC",
-          "text": "Climate sets the fat: animal fat in the north, plant oil in the south.",
-          "entry": "w1"
+          "date": "c.3000–1800 BC",
+          "text": "On Peru’s central coast marine foods carry the diet, but sea lion remains are rare; fish, shellfish and birds are the sea’s gift, and fat is the folio’s own inference.",
+          "entry": "ec28"
         },
         {
-          "date": "c.3800–2100 BC",
-          "text": "Canarium almond, coconut and candlenut are preserved in waterlogged sites of Near Oceania.",
-          "entry": "ec18"
-        },
-        {
-          "date": "c.3000 BC",
-          "text": "Oil-palm shells are found in Ghanaian rock shelters from about 3000 BC (Bosumpra, Kintampo K6) and Liberian ones by about 1500 BC.",
-          "entry": "ec11"
+          "date": "c.3000–1000 BC",
+          "text": "Eulachon bones at Prince Rupert Harbour and the Nass push the Tsimshian fishery back 2,500 to perhaps 5,000 years; whether the fish were rendered is not shown.",
+          "entry": "ec30"
         }
       ]
     }
@@ -335,6 +373,18 @@
       "thread": "milk"
     },
     {
+      "date": "c.3000 BC",
+      "text": "Oil-palm shells at West and Central African sites: a tree fat where herds were scarce.",
+      "entry": "ec11",
+      "thread": "fewherds"
+    },
+    {
+      "date": "c.2700 BC",
+      "text": "The soybean is domesticated in north-east China, by a date argued between 2700 and 1000 BC.",
+      "entry": "ec14",
+      "thread": "seeds"
+    },
+    {
       "date": "c.2600 BC",
       "text": "Sesame is an established crop of the Indus.",
       "entry": "ec4",
@@ -353,22 +403,16 @@
       "thread": "olive"
     },
     {
-      "date": "c.2000 BC",
-      "text": "Mesopotamian butter is always clarified.",
-      "entry": "ec6",
-      "thread": "milk"
+      "date": "c.2300 BC",
+      "text": "The sunflower is domesticated in eastern North America.",
+      "entry": "ec13",
+      "thread": "fewherds"
     },
     {
       "date": "c.1600 BC",
       "text": "Cyprus and Crete press olives at scale.",
       "entry": "te2",
       "thread": "olive"
-    },
-    {
-      "date": "c.1600 BC",
-      "text": "The Yale tablets set fat in the pot of the oldest recipes.",
-      "entry": "e1",
-      "thread": "milk"
     },
     {
       "date": "c.1330 BC",
@@ -449,7 +493,7 @@
     {
       "region": "Americas",
       "text": [
-        "Eight entries: the managed avocado at El Gigante, peanuts grown in Peru by 2000 BC with Kiple’s note that the New World had few fat animals, the sunflower domesticated in eastern North America and a second, disputed sunflower domestication in Tabasco around the same time, Moseley’s own finding that preceramic Peru’s coast lived mainly on marine protein — though sea lion itself was rare, the sea’s main gift was fish, shellfish and birds — the high puna around Lake Junín, where camelid hunting rose as deer fell and broken bone grew more common, read as marrow and grease extraction, until domestication appears by about 2000 BC, Coe’s wider argument that without a press or a quern the New World could only boil its oil seeds, and rarely ate what it got, and the Northern Tsimshian eulachon fishery of the Pacific Northwest Coast, radiocarbon-dated back 2,500 to perhaps 5,000 years ([[ec23]], [[ec12]], [[ec28]], [[ec13]], [[ec31]], [[ec29]], [[te5]], [[ec30]])."
+        "Eight entries, in three groups. Plants: the managed avocado at El Gigante, peanuts grown in Peru by 2000 BC, the sunflower domesticated in eastern North America and a second, disputed domestication in Tabasco about the same time ([[ec23]], [[ec12]], [[ec13]], [[ec31]]). Sea and highland: Moseley’s preceramic Peruvian coast, which lived mainly on marine protein though sea lion itself was rare; the Northern Tsimshian eulachon fishery of the Pacific North-west, radiocarbon-dated back 2,500 to perhaps 5,000 years; and the high puna around Lake Junín, where camelid hunting rose and broken bone grew more common, read as marrow and grease extraction ([[ec28]], [[ec30]], [[ec29]]). Technology: Coe’s argument that without a press or a quern the New World could only boil its oil seeds, and rarely ate what it got ([[te5]]). Most of this is plants and fish, not pressed oil; the fat is mostly the folio’s inference."
       ],
       "entries": [
         "ec12",
@@ -495,31 +539,33 @@
       "Lucas for Egypt’s fats and oils, read from a scanned copy by OCR ([[ec19]], [[ec20]], [[ec21]], [[ec7]]); Chang and Anderson for China ([[ec22]], [[th5]]); Suryanarayan 2021 and Fuller 2006 for the Indus ([[ec17]], [[th3]]); Sherratt 1983 for milking ([[th4]]); Kirch for Near Oceania ([[ec18]]); VanDerwarker 2025 for the avocado ([[ec23]]).",
       "Bray (SCC 6.2) and Chang for the Banpo brassica seeds and the doubted early peanut ([[ec24]], [[th5]]).",
       "Kiple’s editors for the missing herds of the tsetse belt and the Americas ([[th6]]).",
-      "Zohary, Hopf & Weiss for poppy, Camelina and the cruciferous oil seeds ([[ec26]], [[ec25]], [[ec27]])."
+      "Zohary, Hopf & Weiss for poppy, Camelina and the cruciferous oil seeds ([[ec26]], [[ec25]], [[ec27]]).",
+      "Moseley, *The Maritime Foundations of Andean Civilization* (read from an OCR’d copy), for the Peruvian coast ([[ec28]]); Raymond’s chapter in *The Oxford Handbook of the Archaeology of Diet* for the Lake Junín puna ([[ec29]]); Patton et al. 2019 for the eulachon ([[ec30]]); Lentz et al. 2008 for the Tabasco sunflower ([[ec31]]); Coe, *America’s First Cuisines*, for the New World’s lack of a press ([[te5]])."
     ],
     "contested": [
       "The Akkadian 'oil-plant' as sesame rather than flax ([[th1]]); older statements that no sesame came from Mesopotamia are corrected by later finds ([[x1]]).",
       "Palm fat at Abydos rests on one analysis of 1897 ([[ec7]]).",
       "Palace oil stores at Ebla, Mari and Ugarit come from a journalist's summary ([[ec9]]).",
-      "The soybean's Chinese dating ([[ec14]]) and the Babylonian soap claim ([[te3]]) are unsettled.",
       "Saharan dairy fat rests on an abstract and press coverage, not the paper ([[ec10]]); the Central African part of the oil-palm claim on one abstract ([[ec11]]); the identity of nhh is argued ([[th2]]).",
       "The blubber lamps are known here only by an article title and context ([[te4]]); the Baltic lipid study only by its abstract ([[ec15]]).",
       "Beeswax shows use of the honeybee, not beekeeping, and is a wax rather than a fat ([[ec16]]).",
       "The Abydos palm fat is rejected by Lucas ([[ec7]]); the Chekiang sesame and peanuts are doubted by Chang and Anderson ([[th5]]); the Indus lipid result is hard to read without local reference fats ([[ec17]]).",
       "‘An absence of animal fats’ is the editors’ general phrase and the folio’s own Saharan and hunter entries are exceptions ([[th6]]).",
-      "The Camelina dating in Zohary is internally inconsistent, ‘ca. 4,000 BC’ against the fifth and fourth millennia BP ([[ec25]]); the poppy, Camelina and brassica entries show seeds, not pressed oil ([[ec26]], [[ec25]], [[ec27]])."
+      "The Camelina dating in Zohary is internally inconsistent, ‘ca. 4,000 BC’ against the fifth and fourth millennia BP ([[ec25]]); the poppy, Camelina and brassica entries show seeds, not pressed oil ([[ec26]], [[ec25]], [[ec27]]).",
+      "The soybean’s Chinese dating is unsettled ([[ec14]]); the Babylonian soap claim has no source in the library ([[te3]]).",
+      "The identification of the San Andrés sunflower achenes is challenged ([[ec31]]); the eulachon bones show a fishery, not rendering ([[ec30]]); the fat in the Peruvian coastal diet is the folio’s inference from Moseley’s ‘protein’ ([[ec28]])."
     ],
     "gaps": [
       "Chinese oils before 1200 BC appear only as pig fat, a doubted find and a conjecture about brassica seeds ([[ec22]], [[th5]], [[ec24]]); Bray’s account of the oil crops is read for this, but not Wagner or the Chinese archaeological reports. Bray notes that the Chinese oil press is not described before the Sung.",
-      "Marine fats beyond the Baltic and Japan — the Arctic, the Pacific coasts, the Indian Ocean fish-eaters, Moseley’s Andean coast — are not covered; African fats other than the palm and Saharan milk (shea, Ethiopian oilseeds) are missing.",
+      "Marine fats beyond the Baltic, the Peruvian coast and the Pacific North-west — the Arctic, the Indian Ocean fish-eaters — are not covered, and Moseley and Patton show the diet or the fishery rather than any rendering of fat; African fats other than the palm and Saharan milk (shea, Ethiopian oilseeds) are missing.",
       "The Egyptian entries rest on Lucas, who wrote in the 1920s–60s; later work on Egyptian oils (Serpico & White) is not held."
     ]
   },
-  "reviewed": "2026-10-25",
+  "reviewed": "2026-12-20",
   "how_to_read": [
     "Read the thesis and the big ideas first, then the threads: each runs in date order and points to the entries that carry it. Entries that no thread needs are still reached through the regional picture and the lists.",
     "Start with *Economy* and *Exchange*, where the crops are, then *Technology* for the presses and for rendering. The fat groups run through the folio (Olive Oil, Oilseeds, Butter & Ghee, Palm & Coconut), so a reader can follow one substance across periods.",
     "Most lanes are empty by design: there is almost no evidence for law, belief or conflict about fats before 1200 BC. The next folio is where the olive and sesame get states, gods and laws.",
-    "The *picture by region* counts the 44 entries: Europe 6, Near East 19, Far East 9, Africa 2, Americas 4, Oceania 1, Worldwide 3. Egypt, China, India, the Americas and Oceania each now have entries drawn from books or papers read, though the Near East still carries most and Africa has only two."
+    "The *picture by region* counts the 48 entries: Europe 6, Near East 19, Far East 9, Africa 2, Americas 8, Oceania 1, Worldwide 3. The Near East’s 19 include six from Egypt, which the atlas files there although it is African; the evidence for the earliest oil crops is also densest there. Africa south of the Sahara, the Americas and the Pacific each have entries drawn from books or papers read, though many show a plant or a diet rather than pressed oil."
   ]
 }
