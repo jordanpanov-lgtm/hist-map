@@ -70,6 +70,14 @@ for (const file of files) {
   total += count;
 }
 
+// Sort link keys and target lists so the file does not depend on the order in which
+// xlinks happen to appear in entries (apply-xlinks.js can reorder them without
+// changing the set), which previously left the committed index stale in CI.
+const sortedXlinks = {};
+for (const k of Object.keys(xlinks).sort()) sortedXlinks[k] = xlinks[k].slice().sort();
+for (const k of Object.keys(xlinks)) delete xlinks[k];
+Object.assign(xlinks, sortedXlinks);
+
 const xlinkCount   = Object.values(xlinks).reduce((n, arr) => n + arr.length, 0) / 2;
 const keywordCount = Object.keys(keywordIndex).length;
 
