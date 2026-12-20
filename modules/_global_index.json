@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "total_entries": 11130,
+    "total_entries": 11135,
     "folio_count": 234,
-    "xlink_pairs": 3277,
-    "keyword_terms": 16917,
+    "xlink_pairs": 3282,
+    "keyword_terms": 16928,
     "folios": [
       {
         "id": "achaemenid-550bc-330bc",
@@ -393,17 +393,17 @@
       {
         "id": "fats-1900-1960",
         "title": "Fats & Oils",
-        "entries": 40
+        "entries": 41
       },
       {
         "id": "fats-1960-today",
         "title": "Fats & Oils",
-        "entries": 45
+        "entries": 48
       },
       {
         "id": "fats-300bc-600ad",
         "title": "Fats & Oils",
-        "entries": 30
+        "entries": 31
       },
       {
         "id": "fats-600-1000",
@@ -5094,6 +5094,7 @@
     "fats-1900-1960::th1": "Ancel Keys’s diet–heart hypothesis",
     "fats-1900-1960::th2": "Kummerow studies trans fats in rats: the first warnings",
     "fats-1900-1960::th3": "The AHA recommends a low-fat, low-cholesterol diet",
+    "fats-1900-1960::th4": "Keys launches the Seven Countries Study: heart-attack deaths track blood cholesterol and saturated fat",
     "fats-1900-1960::ec6": "The first oil-palm plantations: Sumatra, 1911, and Malaya",
     "fats-1900-1960::ec5": "Soy in America: from Wesson’s oil to the Decatur crushing plant",
     "fats-1900-1960::ec13": "Lever buys the Solomon Islands: a 999-year lease for coconut plantations, 1901–1907",
@@ -5137,6 +5138,8 @@
     "fats-1960-today::e2": "Newspaper advertisements against “tropical oils”",
     "fats-1960-today::th1": "Mensink and Katan, then Willett: trans fats named as a danger",
     "fats-1960-today::th2": "The Women’s Health Initiative finds no benefit from a low-fat diet",
+    "fats-1960-today::th3": "The National Diet-Heart Study tests the cholesterol-lowering diet and is never scaled up",
+    "fats-1960-today::th4": "Ludwig, Willett and colleagues ask in Science whether dietary fat has been misjudged",
     "fats-1960-today::ec16": "Eulachon grease: the Nuxalk Nation’s fermenting and cooking-box tradition on the Bella Coola River",
     "fats-1960-today::ec1": "Soybean oil becomes the world’s most-used oil — and America’s hydrogenated one",
     "fats-1960-today::ec6": "Whale oil ends: the last whaling for profit",
@@ -5163,7 +5166,8 @@
     "fats-1960-today::x2": "Tunisian oil into Puglia: allegations of non-EU oil passed off as Italian",
     "fats-1960-today::x1": "A global supply chain: Wilmar, Cargill and the palm refiners",
     "fats-1960-today::w1": "The 2015 fires: six million acres of forest burn",
-    "fats-1960-today::l3": "The toxic oil syndrome: rapeseed oil sold as olive oil kills 800 in Spain",
+    "fats-1960-today::w2": "Xylella fastidiosa reaches Italy’s olive groves: a model projects billions in losses",
+    "fats-1960-today::l3": "The toxic oil syndrome: aniline-denatured rapeseed oil sold as olive oil harms 20,000 in Spain",
     "fats-1960-today::l1": "Plantation workers and villagers: from Sumatra to Cameroon and Honduras",
     "fats-1960-today::l2": "Fred Kummerow, aged 98, petitions the FDA",
     "fats-300bc-600ad::o1": "Ptolemy II taxes five oils, castor among them",
@@ -5188,6 +5192,7 @@
     "fats-300bc-600ad::ec4": "Ten thousand piculs of hemp oil in one warehouse",
     "fats-300bc-600ad::ec5": "Oil in the Arthaśāstra meat shop",
     "fats-300bc-600ad::ec10": "Noog and linseed: Aksum presses its own oil, as the king imports a little more",
+    "fats-300bc-600ad::ec11": "The Belus massif of north Syria grows rich on olive monoculture and exports oil through Antioch",
     "fats-300bc-600ad::te1": "The Roman beam press, the screw press and the olive mill",
     "fats-300bc-600ad::te2": "China learns to press oil from seeds",
     "fats-300bc-600ad::te3": "Soap is known, as a cosmetic and a medicine",
@@ -17341,6 +17346,9 @@
     "fats-1000-1500::ec15": [
       "fats-8000bc-1200bc::ec29"
     ],
+    "fats-1000-1500::ec17": [
+      "fats-300bc-600ad::ec11"
+    ],
     "fats-1000-1500::ec2": [
       "sugar-1000-1500::l1"
     ],
@@ -17656,7 +17664,12 @@
     ],
     "fats-1900-1960::th3": [
       "fats-1960-today::th2",
+      "fats-1960-today::th3",
+      "fats-1960-today::th4",
       "sugar-1900-1970::t4"
+    ],
+    "fats-1900-1960::th4": [
+      "fats-1960-today::th3"
     ],
     "fats-1900-1960::x1": [
       "fats-1960-today::ec17"
@@ -17709,6 +17722,9 @@
     "fats-1960-today::l2": [
       "fats-1900-1960::th2"
     ],
+    "fats-1960-today::l3": [
+      "fats-1960-today::w2"
+    ],
     "fats-1960-today::o1": [
       "fats-1900-1960::th1",
       "sugar-1970-today::t8"
@@ -17732,6 +17748,16 @@
     "fats-1960-today::th2": [
       "fats-1900-1960::th3"
     ],
+    "fats-1960-today::th3": [
+      "fats-1900-1960::th3",
+      "fats-1900-1960::th4"
+    ],
+    "fats-1960-today::th4": [
+      "fats-1900-1960::th3"
+    ],
+    "fats-1960-today::w2": [
+      "fats-1960-today::l3"
+    ],
     "fats-300bc-600ad::b1": [
       "fats-1200bc-300bc::b1",
       "sugar-1200bc-300bc::b3",
@@ -17745,6 +17771,9 @@
     ],
     "fats-300bc-600ad::ec1": [
       "hispania-300bc-27bc::s2"
+    ],
+    "fats-300bc-600ad::ec11": [
+      "fats-1000-1500::ec17"
     ],
     "fats-300bc-600ad::ec2": [
       "fats-1200bc-300bc::ec1"
@@ -49659,6 +49688,13 @@
       "Dietary Fat",
       "Heart Attacks"
     ],
+    "fats-1900-1960::th4": [
+      "Japan",
+      "Seven Countries Study",
+      "Ancel Keys",
+      "University of Minnesota",
+      "East Finland"
+    ],
     "fats-1900-1960::ec6": [
       "Bangun Bandar",
       "Deli",
@@ -49933,6 +49969,21 @@
       "United States",
       "Women Health Initiative"
     ],
+    "fats-1960-today::th3": [
+      "United States",
+      "National Diet-Heart Study",
+      "National Heart Institute",
+      "Irvine Page",
+      "Ancel Keys",
+      "Jeremiah Stamler"
+    ],
+    "fats-1960-today::th4": [
+      "Boston",
+      "United States",
+      "Science",
+      "David Ludwig",
+      "Walter Willett"
+    ],
     "fats-1960-today::ec16": [
       "Nuxalk",
       "eulachon",
@@ -50092,6 +50143,12 @@
       "European Union",
       "Sustainable Palm Oil"
     ],
+    "fats-1960-today::w2": [
+      "Apulia",
+      "Italy",
+      "Mediterranean",
+      "Xylella"
+    ],
     "fats-1960-today::l3": [
       "Spain"
     ],
@@ -50231,6 +50288,12 @@
       "Ethiopia",
       "Eritrea",
       "olive oil"
+    ],
+    "fats-300bc-600ad::ec11": [
+      "Belus",
+      "Aleppo",
+      "Antioch",
+      "Syria"
     ],
     "fats-300bc-600ad::te1": [
       "Italy",
@@ -98256,6 +98319,7 @@
       "fats-1000-1500::ec17",
       "fats-1000-1500::x2",
       "fats-1850-1900::ec12",
+      "fats-300bc-600ad::ec11",
       "fats-8000bc-1200bc::o1",
       "fats-8000bc-1200bc::ec27",
       "fats-8000bc-1200bc::ec21",
@@ -100407,6 +100471,7 @@
       "cilician-armenia-1080-1375::c5",
       "crusader-states-1099-1291::p3",
       "fatimids-909-1171::x4",
+      "fats-300bc-600ad::ec11",
       "ghassanid-420-638::a1",
       "great-seljuk-empire-1037-1194::p8",
       "great-seljuk-empire-1037-1194::o5",
@@ -101231,6 +101296,8 @@
       "fats-1960-today::o1",
       "fats-1960-today::e1",
       "fats-1960-today::th2",
+      "fats-1960-today::th3",
+      "fats-1960-today::th4",
       "fats-1960-today::ec1",
       "fats-1960-today::ec4",
       "fats-1960-today::ec17",
@@ -101879,6 +101946,7 @@
       "fatimids-909-1171::x6",
       "fats-1200bc-300bc::x1",
       "fats-130000bc-8000bc::ec3",
+      "fats-1960-today::w2",
       "fats-300bc-600ad::ec3",
       "fats-300bc-600ad::te1",
       "fats-300bc-600ad::x1",
@@ -104203,6 +104271,7 @@
       "byzantine-empire-867-1204::x4",
       "fats-1200bc-300bc::x1",
       "fats-1500-1750::ec7",
+      "fats-1960-today::w2",
       "fats-300bc-600ad::te1",
       "fats-600-1000::ec4",
       "fats-8000bc-1200bc::ec26",
@@ -108818,6 +108887,7 @@
       "caliphate-945-1258::c4",
       "crusader-states-1099-1291::b2",
       "crusader-states-1099-1291::x1",
+      "fats-300bc-600ad::ec11",
       "ghassanid-420-638::c4",
       "great-seljuk-empire-1037-1194::c9",
       "hasmonean-332bc-63bc::w1",
@@ -127392,7 +127462,8 @@
       "rome-400-500::w11"
     ],
     "Apulia": [
-      "fats-1000-1500::ec17"
+      "fats-1000-1500::ec17",
+      "fats-1960-today::w2"
     ],
     "Provence": [
       "fats-1000-1500::ec17",
@@ -128022,6 +128093,7 @@
     "Japan": [
       "fats-1500-1750::e3",
       "fats-1850-1900::e4",
+      "fats-1900-1960::th4",
       "fats-1900-1960::x1",
       "fats-1960-today::ec6",
       "fats-1960-today::ec8",
@@ -128505,7 +128577,8 @@
     ],
     "Boston": [
       "fats-1750-1850::ec1",
-      "fats-1960-today::th1"
+      "fats-1960-today::th1",
+      "fats-1960-today::th4"
     ],
     "United Company of Spermaceti Chandlers": [
       "fats-1750-1850::ec1"
@@ -129132,6 +129205,8 @@
     ],
     "Ancel Keys": [
       "fats-1900-1960::th1",
+      "fats-1900-1960::th4",
+      "fats-1960-today::th3",
       "sugar-1900-1970::t2"
     ],
     "Journal of Mount Sinai Hospital": [
@@ -129178,6 +129253,15 @@
     ],
     "Heart Attacks": [
       "fats-1900-1960::th3"
+    ],
+    "Seven Countries Study": [
+      "fats-1900-1960::th4"
+    ],
+    "University of Minnesota": [
+      "fats-1900-1960::th4"
+    ],
+    "East Finland": [
+      "fats-1900-1960::th4"
     ],
     "Bangun Bandar": [
       "fats-1900-1960::ec6"
@@ -129569,6 +129653,28 @@
     "Women Health Initiative": [
       "fats-1960-today::th2"
     ],
+    "National Diet-Heart Study": [
+      "fats-1960-today::th3"
+    ],
+    "National Heart Institute": [
+      "fats-1960-today::th3"
+    ],
+    "Irvine Page": [
+      "fats-1960-today::th3"
+    ],
+    "Jeremiah Stamler": [
+      "fats-1960-today::th3"
+    ],
+    "Science": [
+      "fats-1960-today::th4",
+      "iraq-1534-1831::t4"
+    ],
+    "David Ludwig": [
+      "fats-1960-today::th4"
+    ],
+    "Walter Willett": [
+      "fats-1960-today::th4"
+    ],
     "Nuxalk": [
       "fats-1960-today::ec16"
     ],
@@ -129752,6 +129858,9 @@
     ],
     "Sustainable Palm Oil": [
       "fats-1960-today::w1"
+    ],
+    "Xylella": [
+      "fats-1960-today::w2"
     ],
     "Liberia": [
       "fats-1960-today::l1"
@@ -129943,6 +130052,9 @@
     ],
     "olive oil": [
       "fats-300bc-600ad::ec10"
+    ],
+    "Belus": [
+      "fats-300bc-600ad::ec11"
     ],
     "House of the Vettii": [
       "fats-300bc-600ad::te1"
@@ -139770,9 +139882,6 @@
     ],
     "Transmission": [
       "iraq-1534-1831::t3"
-    ],
-    "Science": [
-      "iraq-1534-1831::t4"
     ],
     "Residency": [
       "iraq-1534-1831::t4",

@@ -304,6 +304,14 @@
       "label": "China’s five oilseeds",
       "full": "Soybean, rapeseed, peanut, cottonseed and sesame, each strong in different provinces.",
       "src": "Simoons, Food in China p.286"
+    },
+    {
+      "id": "th4",
+      "lane": "thought",
+      "year": 1955,
+      "label": "Seven Countries Study",
+      "full": "Keys’s study across Finland to Japan: heart-attack deaths track blood cholesterol and saturated fat.",
+      "src": "Steinberg ch.3"
     }
   ],
   "edges": [
@@ -534,6 +542,18 @@
       "x1",
       "loose",
       "The soy that was north China’s common cooking oil is the same crop that Manchuria shipped to Europe."
+    ],
+    [
+      "th1",
+      "th4",
+      "strong",
+      "Keys’s hypothesis of 1952–53 is the idea that the Seven Countries Study, begun about 1955, was designed to test across populations."
+    ],
+    [
+      "th4",
+      "th3",
+      "loose",
+      "The AHA’s 1961 advice to cut fat and swap saturated for polyunsaturated fat rested on correlations like Keys’s, which Steinberg concedes were not direct proof."
     ]
   ]
 }

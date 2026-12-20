@@ -232,11 +232,13 @@
             40.79,
             -73.95
           ],
-          "hint": "In 1952, at a presentation at Mount Sinai in New York, the physiologist Ancel Keys formally introduced his ‘diet-heart hypothesis’, tracing a line from dietary fat to blood cholesterol to heart disease, on a graph of fat intake against death rates from degenerative heart disease in six countries. His 1953 paper in the Journal of Mount Sinai Hospital published it. Teicholz calls this ‘the acorn’ from which mistrust of fat grew; the Berkeley biostatistician Jacob Yerushalmy, who heard Keys at a WHO conference in Geneva in 1955, thought the data looked ‘fishy’, since Geneva’s population ate a great deal of animal fat without dying of heart disease at high rates.",
+          "hint": "In 1952, at a presentation at Mount Sinai in New York, the physiologist Ancel Keys formally introduced his ‘diet-heart hypothesis’, tracing a line from dietary fat to blood cholesterol to heart disease, on a graph of fat intake against death rates from degenerative heart disease in six countries. His 1953 paper in the Journal of Mount Sinai Hospital published it. Teicholz calls this ‘the acorn’ from which mistrust of fat grew; the Berkeley biostatistician Jacob Yerushalmy, who heard Keys at a WHO conference in Geneva in 1955, thought the data looked ‘fishy’, since Geneva’s population ate a great deal of animal fat without dying of heart disease at high rates. Steinberg, a lipid researcher who defends the hypothesis, makes a distinction the argument turns on: the ‘diet-heart’ link is the indirect one, from dietary fat to disease, while the direct one runs from blood cholesterol to disease, and failing to separate the two has been a frequent source of confusion.",
           "tag": "TEXT",
-          "note": "SECONDARY (journalistic account read): Teicholz, The Big Fat Surprise (2014) ch.2 (Keys’s chart, ‘Atherosclerosis: A Problem in Newer Public Health’, Journal of Mount Sinai Hospital 20(2) (July–August 1953) p.134). Yerushalmy’s doubts are from Teicholz’s account of the Geneva meeting, not checked against his own papers; Teicholz is a polemical source on this subject, and the diet–heart hypothesis is contested; see fats-1960-today.",
+          "note": "SECONDARY (two books read, from opposite sides): Teicholz, The Big Fat Surprise (2014) ch.2 (Keys’s chart, ‘Atherosclerosis: A Problem in Newer Public Health’, Journal of Mount Sinai Hospital 20(2) (July–August 1953) p.134), a polemical source on this subject; Steinberg, The Cholesterol Wars (Academic Press, 2007), the passage distinguishing the indirect ‘diet-heart’ connection from the direct ‘blood lipid–heart’ one (chapter 1, ‘Overview’, where he defines the lipid hypothesis; the scan’s page numbers are not reliable). Yerushalmy’s doubts are from Teicholz’s account of the Geneva meeting, not checked against his own papers. The diet–heart hypothesis is contested; see th4 for Keys’s Seven Countries Study and fats-1960-today::th3 and th4 for the later trial and the 2018 review.",
           "keywords": ["New York","Ancel Keys","Journal of Mount Sinai Hospital","Jacob Yerushalmy"],
-          "xlinks": ["fats-1960-today::o1","sugar-1900-1970::t2","sugar-1900-1970::t3"]
+          "xlinks": [
+          "fats-1960-today::o1","sugar-1900-1970::t2","sugar-1900-1970::t3"
+        ]
         },
         {
           "id": "th2",
@@ -264,11 +266,32 @@
             32.78,
             -96.8
           ],
-          "hint": "In 1961 the American Heart Association’s Central Committee published its report ‘Dietary Fat and Its Relation to Heart Attacks and Strokes’ (JAMA, 4 February 1961), the first time a low-fat, low-cholesterol diet was officially recommended to the public. About one adult American in seven was then obese; Teicholz says forty years later it was one in three, with vegetable oils grown from zero to nearly 8 per cent of all calories consumed.",
+          "hint": "In 1961 the American Heart Association’s Central Committee published its report ‘Dietary Fat and Its Relation to Heart Attacks and Strokes’ (JAMA, 4 February 1961), the first time a low-fat, low-cholesterol diet was officially recommended to the public. About one adult American in seven was then obese; Teicholz says forty years later it was one in three, with vegetable oils grown from zero to nearly 8 per cent of all calories consumed. Steinberg, who defends the lipid hypothesis, describes the advice more cautiously: reduce dietary fat to no more than 25–35 percent of calories, reduce total calories and substitute polyunsaturated for saturated fats, and the report guardedly said that people who had had atherosclerotic heart attacks or strokes ‘may reduce the possibility of recurrences by such a change in diet.’ He concedes that direct evidence that lowering total fat would reduce heart disease was not available then, but argues that most Americans ate so much saturated fat that cutting total fat would almost always lower their blood cholesterol.",
           "tag": "TEXT",
-          "note": "SECONDARY (journalistic account read; scholarly sources corroborate the setting): Teicholz (2014) introduction and ch.2, and her bibliography (‘Central Committee for Medical and Community Program, American Heart Association, JAMA 175 (4 February 1961) pp.389–391’). Schleifer, Technology and Culture 53 (2012) p.108, has Ancel Keys on the cover of Time in 1961 warning that saturated fats raise cholesterol, and Nestle, Food Politics (2013 ed.) says the American Heart Association advised people to reduce calories from fat in the 1960s; neither names the 1961 report. Whether the rise in obesity follows from the advice is Teicholz’s argument, not an established fact.",
+          "note": "SECONDARY (two books read, from opposite sides): Teicholz (2014) introduction and ch.2, and her bibliography (‘Central Committee for Medical and Community Program, American Heart Association, JAMA 175 (4 February 1961) pp.389–391’); Steinberg, The Cholesterol Wars (2007), the chapter on the case for the lipid hypothesis (printed pp.55–56 in the copy read) and his references (the 1961 report as Circulation 23:133–136). Steinberg footnotes the 1961 sentence to a 1965 council statement (JAMA 194:1149–1150), so the quoted wording may be the later one; the 1961 report was not read. Schleifer, Technology and Culture 53 (2012) p.108, has Ancel Keys on the cover of Time in 1961 warning that saturated fats raise cholesterol, and Nestle, Food Politics (2013 ed.) says the American Heart Association advised people to reduce calories from fat in the 1960s. Whether the rise in obesity follows from the advice is Teicholz’s argument, not an established fact.",
           "keywords": ["Dallas","New York","AHA","Heart Association Central Committee","Dietary Fat","Heart Attacks"],
-          "xlinks": ["fats-1960-today::th2","sugar-1900-1970::t4"]
+          "xlinks": [
+          "fats-1960-today::th2","sugar-1900-1970::t4",
+          "fats-1960-today::th3"
+        ]
+        },
+        {
+          "id": "th4",
+          "group": "Medicine & Dietetics",
+          "label": "Keys launches the Seven Countries Study: heart-attack deaths track blood cholesterol and saturated fat",
+          "date": "launched c.1955; results published 1970 and 1980",
+          "loc": "Seven countries, from Finland to Japan; Minnesota",
+          "coords": [
+            44.97,
+            -93.23
+          ],
+          "hint": "By 1955 Ancel Keys, a pioneer of nutrition research at the University of Minnesota, was convinced that dietary fat determined blood cholesterol, and he decided to test whether populations with higher cholesterol had more heart attacks, in what he called geographic epidemiology. He chose seven countries that spanned the full range of blood cholesterol, from Japan, the lowest, to Finland, the highest, drew blood and measured diet by questionnaire in several communities in each, and set coronary death rates against the two. East Finland’s average blood cholesterol was over 260 mg/dl against a little over 160 in Japan, and fatal heart attacks over ten years were about 70 per thousand men in Finland against a little under 5 in Japan. The points fell roughly along a straight line, and risk also rose with saturated fat, which gave over 20 percent of Finnish men’s calories and about 2.5 percent of the Japanese. Steinberg stresses what it did not show: the correlation was strong and supported the lipid hypothesis, but it did not establish saturated fat or cholesterol as the cause, since genetics or other habits could explain it, a limit Keys and his colleagues knew.",
+          "tag": "EVIDENCE",
+          "note": "ANCHOR (book read): Steinberg, The Cholesterol Wars: The Skeptics vs the Preponderance of Evidence (Academic Press, 2007), chapter 3, the section ‘The Seven Countries Study of Ancel Keys’ Group’ and Figures 3.4 and 3.5 (printed pp.33–35 in the copy read), citing Keys, ed., Circulation 41 (Suppl. 1) (1970), and Keys, Seven Countries (Harvard University Press, 1980). CONTESTED: Steinberg is a lipid researcher arguing for the lipid hypothesis, and the study’s methods, including diet by questionnaire in each community and the choice of countries, are criticised by others in a literature that was not read; Teicholz’s critique is in th1. The start year is Steinberg’s ‘by 1955’, not a recorded start of fieldwork.",
+          "xlinks": [
+          "fats-1960-today::th3"
+        ],
+          "keywords": ["Japan","Seven Countries Study","Ancel Keys","University of Minnesota","East Finland"]
         }
       ]
     },
@@ -839,6 +862,11 @@
           "y": 1952,
           "l": "Ancel Keys’s diet–heart hypothesis",
           "entryId": "th1"
+        },
+        {
+          "y": 1955,
+          "l": "Keys launches the Seven Countries Study",
+          "entryId": "th4"
         },
         {
           "y": 1957,
