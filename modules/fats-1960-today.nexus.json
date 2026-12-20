@@ -102,8 +102,8 @@
       "lane": "lives",
       "year": 1981,
       "label": "Toxic oil syndrome",
-      "full": "Adulterated rapeseed oil kills 800 in Spain in 1981.",
-      "src": "Mueller"
+      "full": "Aniline-denatured rapeseed oil sold as olive oil harms 20,000 in Spain in 1981; about 300 die early.",
+      "src": "Gelpí et al. 2002"
     },
     {
       "id": "ec3",
@@ -336,6 +336,30 @@
       "label": "Palm smallholders",
       "full": "Smallholders hold 44% of Indonesia’s palm area against 13% in Malaysia.",
       "src": "Cramb & McCarthy pp.28–30, 62"
+    },
+    {
+      "id": "th3",
+      "lane": "thought",
+      "year": 1962,
+      "label": "National Diet-Heart Study",
+      "full": "The planned 50,000-man trial shrinks to a 1968 feasibility study of about 1,000 men.",
+      "src": "Steinberg ch.3"
+    },
+    {
+      "id": "th4",
+      "lane": "thought",
+      "year": 2018,
+      "label": "Ludwig et al. 2018",
+      "full": "A Science review lists what the diet–fat debate now agrees on and what is open.",
+      "src": "Ludwig et al. Science 362"
+    },
+    {
+      "id": "w2",
+      "lane": "world",
+      "year": 2013,
+      "label": "Xylella in Italy",
+      "full": "Xylella fastidiosa found in Apulia in 2013; a 2020 model projects billions in lost olive oil.",
+      "src": "Schneider et al. PNAS 2020"
     }
   ],
   "edges": [
@@ -602,6 +626,48 @@
       "ec17",
       "loose",
       "Palm oil passed soybean oil in 2003 as the world’s most consumed vegetable oil, while soy’s imports to China swelled in the same years."
+    ],
+    [
+      "th3",
+      "th2",
+      "loose",
+      "The Women’s Health Initiative of 1993 was the large low-fat trial that the 1960s planning had not delivered."
+    ],
+    [
+      "o1",
+      "th3",
+      "loose",
+      "The McGovern goals of 1977 were issued without the full-scale trial that the 1962 planning had called for."
+    ],
+    [
+      "th4",
+      "th2",
+      "strong",
+      "Ludwig and colleagues reread the Women’s Health Initiative as showing a narrower result than ‘failed’."
+    ],
+    [
+      "th1",
+      "th4",
+      "loose",
+      "Mensink and Katan’s trans-fat result of 2003 is the kind of finding behind the review’s point that industrial trans fats should be eliminated."
+    ],
+    [
+      "th3",
+      "th4",
+      "loose",
+      "The review reports the state of an argument that the trial planned in the 1960s was meant to settle."
+    ],
+    [
+      "w2",
+      "w1",
+      "loose",
+      "Both are environmental threats to a fat crop, one a bacterial disease of olive and the other the fires linked to oil-palm plantations."
+    ],
+    [
+      "l3",
+      "w2",
+      "loose",
+      "Spain’s toxic oil syndrome and Italy’s olive disease are both European olive-oil crises, one of adulteration and one of plant health."
     ]
   ]
 }
