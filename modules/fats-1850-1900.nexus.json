@@ -208,6 +208,46 @@
       "label": "Korea’s sesame oil",
       "full": "A British traveller finds sesame oil largely used in Korean cooking.",
       "src": "Pettid 2008"
+    },
+    {
+      "id": "ec13",
+      "lane": "economy",
+      "year": 1851,
+      "label": "Jaba’s oil pledged ahead",
+      "full": "A village sells two years’ oil crops to one merchant to pay its taxes, at a falling price per jar.",
+      "src": "Doumani 1995"
+    },
+    {
+      "id": "ec14",
+      "lane": "economy",
+      "year": 1851,
+      "label": "A Jaffa merchant’s sesame",
+      "full": "A Jaffa merchant advances money for Nablus sesame, as French imports of Palestinian sesame rise from 1852.",
+      "src": "Doumani 1995"
+    },
+    {
+      "id": "te3",
+      "lane": "technology",
+      "year": 1890,
+      "label": "Persia’s lamps turn to kerosene",
+      "full": "After 1890 kerosene takes Persia’s lamps from seed oil, suet and tallow candles.",
+      "src": "Floor 2005"
+    },
+    {
+      "id": "w3",
+      "lane": "world",
+      "year": 1861,
+      "label": "Oils and fats cheapen together",
+      "full": "Palm oil falls from £37 to £20 a ton between 1861–65 and 1886–90, as petroleum, Indian groundnuts and Australian tallow arrive.",
+      "src": "Hopkins 2020; Fieldhouse 1978"
+    },
+    {
+      "id": "w4",
+      "lane": "world",
+      "year": 1880,
+      "label": "Hamburg: kernels, margarine, cake",
+      "full": "West African kernels go to Hamburg, where German farmers buy cattle cake and the Dutch make margarine.",
+      "src": "Hopkins 2020; Stuijvenberg 1969"
     }
   ],
   "edges": [
@@ -348,6 +388,60 @@
       "e4",
       "loose",
       "A contrast in East Asian kitchens: Meiji Japan is learning to fry in fat from Western restaurants while Korea, in a traveller’s account, already cooks with sesame oil."
+    ],
+    [
+      "ec13",
+      "ec6",
+      "loose",
+      "Both show a village crop committed to a merchant before it was harvested: Jabal Nablus’s oil by salam contract, and Gambian and Senegalese groundnuts on the credit Hopkins and Swindell and Jeng describe."
+    ],
+    [
+      "ec14",
+      "ec13",
+      "strong",
+      "Both are salam contracts of 1851 from Doumani’s chapter: the Jaffa merchant sweetens his, the oil merchants’ contracts at Jaba carry a hidden interest."
+    ],
+    [
+      "ec14",
+      "ec12",
+      "loose",
+      "Palestinian sesame went to France from 1852; the grocers’ manual of about 1892 describes how Syrian sesame oil was made."
+    ],
+    [
+      "te3",
+      "te1",
+      "strong",
+      "te1 follows kerosene ending whale-oil lighting in the United States; te3 shows the same oil taking the lamp from seed oil and tallow in Persia."
+    ],
+    [
+      "w3",
+      "ec11",
+      "strong",
+      "India’s groundnut, one of the supplies Hopkins names, enters the market after the Suez Canal opens in 1869."
+    ],
+    [
+      "w3",
+      "te1",
+      "loose",
+      "Hopkins counts American petroleum, the same oil boom that ended whale-oil lighting in te1, among the causes of the fall."
+    ],
+    [
+      "w3",
+      "ec10",
+      "loose",
+      "Lever’s Sydney buying of Pacific copra and Australian tallow from 1888 is the cheap supply Fieldhouse describes."
+    ],
+    [
+      "w4",
+      "ec5",
+      "strong",
+      "ec5 gives Lynn’s count of British kernel imports; w4 gives Hopkins’s account of why kernels found a market at Hamburg."
+    ],
+    [
+      "w4",
+      "ec1",
+      "loose",
+      "The Dutch margarine makers who bought Mège-Mouriès’s patent in 1871–72 are the ‘largest manufacturers’ of Hopkins’s kernel market."
     ]
   ]
 }

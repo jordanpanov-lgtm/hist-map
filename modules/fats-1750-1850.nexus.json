@@ -224,6 +224,46 @@
       "label": "Nablus soap",
       "full": "Nablus factories make about 100 tabkhas a year around 1800, three-quarters of it for Cairo.",
       "src": "Doumani, ch. on soap and App.3"
+    },
+    {
+      "id": "ec17",
+      "lane": "economy",
+      "year": 1795,
+      "label": "Esma Sultan’s kitchen",
+      "full": "A princess’s steward orders butter and olive oil for her kitchen, within a ration series that adds olive oil from the 1690s.",
+      "src": "Artan 2000"
+    },
+    {
+      "id": "ec18",
+      "lane": "economy",
+      "year": 1822,
+      "label": "Müridoğlu of Edremit",
+      "full": "A tax collector owns 19,209 olive trees, presses and soap workshops, and sells on credit.",
+      "src": "Faroqhi 2018"
+    },
+    {
+      "id": "o3",
+      "lane": "order",
+      "year": 1818,
+      "label": "Istanbul’s oil office",
+      "full": "The sultan declares Istanbul’s olive-oil need and sets up an office to run the trade.",
+      "src": "Faroqhi 2018"
+    },
+    {
+      "id": "ec19",
+      "lane": "economy",
+      "year": 1828,
+      "label": "A Nablus salam contract",
+      "full": "A soap factory pays 10.25 piasters a jar for next harvest’s oil that sells at about 23.",
+      "src": "Doumani 1995"
+    },
+    {
+      "id": "w2",
+      "lane": "world",
+      "year": 1816,
+      "label": "World whaling passes to America",
+      "full": "Britain’s fleet of 130 northern vessels in 1816 shrinks to under 34 by 1843, against America’s 675.",
+      "src": "Davis et al. 1997"
     }
   ],
   "edges": [
@@ -394,6 +434,42 @@
       "te3",
       "loose",
       "While Leblanc soda and steam remade soap in France and England, Nablus still cooked its batches from olive oil and the ash of desert plants (qilw) in an eight-day boil."
+    ],
+    [
+      "ec17",
+      "ec18",
+      "loose",
+      "The 80 kıyye of olive oil ordered for the princess in 1795 came from Edremid, where Müridoğlu held 19,209 olive trees in 1822–23."
+    ],
+    [
+      "ec18",
+      "ec16",
+      "loose",
+      "Both show olive oil made into soap by one merchant-landowner’s workshops on credit: Müridoğlu at Edremit, the Nablus soap families in Palestine."
+    ],
+    [
+      "o3",
+      "ec18",
+      "loose",
+      "Faroqhi suggests the elimination of big cultivators like Müridoğlu may have added to the deficits that the oil office did not cure."
+    ],
+    [
+      "ec19",
+      "ec16",
+      "strong",
+      "The advance contracts are how olive oil reached the Nablus soap factories whose wells and exports ec16 describes."
+    ],
+    [
+      "w2",
+      "ec2",
+      "strong",
+      "ec2 counts the American fleet at its peak; w2 shows the British fleet it replaced."
+    ],
+    [
+      "w2",
+      "w1",
+      "loose",
+      "Dutch whaling’s collapse in 1795–1804 and the British decline of 1817–43 are two of the changes of leader in world whaling."
     ]
   ]
 }

@@ -1,10 +1,10 @@
 {
   "question": "How do candles, lamps and soap become industries — and what replaces slaves with palm oil on the African coast?",
-  "thesis": "Between 1750 and 1850 fat becomes a chemical, industrial and imperial matter, as the library records it, from a mostly British and American point of view. Whale oil and spermaceti reach their peak and spread to every ocean; West African palm oil takes the place of the slave trade in Liverpool and Bristol and greases the machines; soap consumption doubles under the new chemistry of fats; and light moves from the oil lamp to gas. Africa’s producers, Palestine’s soap makers and a few small fats appear at the edges; India, China and Japan have almost no entry here.",
+  "thesis": "Between 1750 and 1850 fat becomes a chemical, industrial and imperial matter, as the library records it, from a mostly British and American point of view. Whale oil and spermaceti reach their peak and spread to every ocean; West African palm oil takes the place of the slave trade in Liverpool and Bristol and greases the machines; soap consumption doubles under the new chemistry of fats; and light moves from the oil lamp to gas. Africa’s producers and a few small fats appear at the edges; the Ottoman lands enter through Istanbul’s anxious hunt for olive oil and the credit that financed Palestine’s oil crop; and the whale fishery’s leadership passes from Britain to America. India, China and Japan have almost no entry here.",
   "big_ideas": [
     {
       "title": "Whaling peaks and goes round the world",
-      "text": "Spermaceti gives the brightest candle, the American fleet reaches 735 ships, and as the Dutch fishery collapses the hunt spreads to Walvis Bay, the Derwent, Cook Strait and Honolulu. Whale oil is a global industry, and it runs on shore stations and ports as much as on ships.",
+      "text": "Spermaceti gives the brightest candle, the American fleet reaches 735 ships, and as the Dutch fishery collapses the hunt spreads to Walvis Bay, the Derwent, Cook Strait and Honolulu. Whale oil is a global industry, and it runs on shore stations and ports as much as on ships. The lead in world whaling passes from Britain, which sent 130 vessels north in 1816, to America, by 1843.",
       "entries": [
         "ec1",
         "ec2",
@@ -12,7 +12,8 @@
         "ec11",
         "ec9",
         "ec10",
-        "ec12"
+        "ec12",
+        "w2"
       ]
     },
     {
@@ -56,6 +57,17 @@
         "x2",
         "ec13"
       ]
+    },
+    {
+      "title": "The Ottoman lands: butter at court, olive oil hunted and bought on credit",
+      "text": "A princess’s steward orders butter by the thousand kıyye and olive oil by the eighty, an Aegean tax collector owns 19,209 olive trees and his own soap workshops, and the sultan declares that Istanbul needs 5,632,000 kg of olive oil a year and sets up an office to find it. In Nablus a soap factory buys next harvest’s oil at less than half the market price, and its soap goes to Egypt.",
+      "entries": [
+        "ec17",
+        "ec18",
+        "o3",
+        "ec19",
+        "ec16"
+      ]
     }
   ],
   "threads": [
@@ -88,6 +100,11 @@
           "date": "1815–1857",
           "text": "American whaling grows from 25 ships at Nantucket in 1815 to a fleet of 735.",
           "entry": "ec2"
+        },
+        {
+          "date": "1816–1846",
+          "text": "The lead in world whaling passes from Britain to America.",
+          "entry": "w2"
         },
         {
           "date": "1819–1846",
@@ -243,6 +260,38 @@
           "entry": "ec13"
         }
       ]
+    },
+    {
+      "key": "ottoman",
+      "title": "The Ottoman lands: butter, olive oil and credit",
+      "claim": "The sultan’s capital, its palaces and the Palestinian hills show an empire that eats butter at court, hunts for olive oil in a crisis, and finances its oil crop by advance contract.",
+      "beats": [
+        {
+          "date": "1795",
+          "text": "A princess’s steward orders butter and olive oil for her kitchen.",
+          "entry": "ec17"
+        },
+        {
+          "date": "c.1800–1860",
+          "text": "Nablus’s soap factories turn Palestine’s olive oil into soap for Egypt.",
+          "entry": "ec16"
+        },
+        {
+          "date": "1818–1830",
+          "text": "Mahmud II declares Istanbul’s olive-oil need and sets up an oil office.",
+          "entry": "o3"
+        },
+        {
+          "date": "1822–23",
+          "text": "Müridoğlu of Edremit owns 19,209 olive trees, presses and soap workshops.",
+          "entry": "ec18"
+        },
+        {
+          "date": "1828",
+          "text": "A Nablus soap factory buys next harvest’s oil at 10.25 piasters a jar.",
+          "entry": "ec19"
+        }
+      ]
     }
   ],
   "turning_points": [
@@ -323,7 +372,7 @@
     {
       "region": "Europe",
       "text": [
-        "Fifteen entries around Britain, Paris, Marseille and Russia: soap excise and abolition, Chevreul, Argand and gas, Liverpool and Bristol houses, palm oil in Britain, the Dutch whale fishery’s collapse, the Russian sunflower’s Lenten loophole and cod liver oil as a medicine ([[o2]], [[o1]], [[th1]], [[te1]], [[te2]], [[ec4]], [[ec8]], [[ec3]], [[w1]], [[b1]], [[th2]]). That is over half of the 29 entries, nearly all British, French or Russian: the industry is told from its European end because the sources are, not because Europe held most of the world’s fat economy."
+        "Fifteen entries around Britain, Paris, Marseille and Russia: soap excise and abolition, Chevreul, Argand and gas, Liverpool and Bristol houses, palm oil in Britain, the Dutch whale fishery’s collapse, the Russian sunflower’s Lenten loophole and cod liver oil as a medicine ([[o2]], [[o1]], [[th1]], [[te1]], [[te2]], [[ec4]], [[ec8]], [[ec3]], [[w1]], [[b1]], [[th2]]). That is 15 of the 34 entries, the largest share, nearly all British, French or Russian: the industry is told from its European end because the sources are, not because Europe held most of the world’s fat economy."
       ],
       "entries": [
         "o1",
@@ -346,10 +395,14 @@
     {
       "region": "Near East",
       "text": [
-        "One entry: Nablus’s soap factories, where Palestine’s olive oil became soap for Cairo and the factories’ wells served as banks ([[ec16]])."
+        "Five entries. Four come from Faroqhi’s and Artan’s studies of Istanbul and the Aegean coast: a princess’s kitchen orders in 1795, Müridoğlu’s 19,209 olive trees at Edremit, and Mahmud II’s declared need for olive oil and his oil office ([[ec17]], [[ec18]], [[o3]]). Doumani’s Nablus supplies the other two: the soap factories, where Palestine’s olive oil became soap for Cairo, and a salam contract of 1828 that financed the oil crop ([[ec16]], [[ec19]]). Egypt, Syria beyond Palestine, Iraq and Persia are missing in these decades."
       ],
       "entries": [
-        "ec16"
+        "ec16",
+        "ec17",
+        "ec18",
+        "o3",
+        "ec19"
       ]
     },
     {
@@ -400,13 +453,15 @@
     {
       "region": "Worldwide",
       "text": [
-        "No entry."
+        "One entry: the change of leader in world whaling, from Britain’s fleet to America’s between 1816 and 1846, in Davis, Gallman and Gleiter’s economic history ([[w2]]). The American fleet’s own peak is [[ec2]], under the Americas, and the Dutch collapse [[w1]], under Europe."
       ],
-      "entries": []
+      "entries": [
+        "w2"
+      ]
     }
   ],
   "sources": {
-    "intro": "Dolin and Davis et al. for American whaling; Schivelbusch for light; Ward and Lowengard for soap and chemistry; Law, Lynn, Hopkins and Kiple for palm oil; Doumani for Nablus’s soap.",
+    "intro": "Dolin and Davis et al. for American whaling; Schivelbusch for light; Ward and Lowengard for soap and chemistry; Law, Lynn, Hopkins and Kiple for palm oil; Doumani for Nablus’s soap; Faroqhi and Artan for the Ottoman lands.",
     "main": [
       "Dolin and Davis, Gallman & Gleiter ([[ec1]], [[ec2]]); Ellis ([[w1]]).",
       "Schivelbusch ([[te1]], [[te2]]); Ward and Lowengard ([[th1]], [[te3]], [[ec6]], [[o2]], [[ec5]]).",
@@ -417,18 +472,21 @@
       "Pankhurst, citing Bruce, for the Agaw butter caravans ([[ec15]]).",
       "Doumani, *Rediscovering Palestine*, for Nablus ([[ec16]]).",
       "Rowlands & Warnier, in Shaw et al. (eds.), *The Archaeology of Africa*, for the Grassfields ([[ec14]]).",
-      "Heiser’s 1955 article in the *American Biology Teacher* repeats the Lenten loophole with the same wording as his Kiple chapter, and dates the sunflower’s arrival in Russia before the nineteenth century ([[b1]])."
+      "Heiser’s 1955 article in the *American Biology Teacher* repeats the Lenten loophole with the same wording as his Kiple chapter, and dates the sunflower’s arrival in Russia before the nineteenth century ([[b1]]).",
+      "Faroqhi and Artan for the Ottoman lands ([[ec17]], [[ec18]], [[o3]]); Doumani for the Nablus contract ([[ec19]]).",
+      "Davis, Gallman and Gleiter for the change of leader in world whaling ([[w2]])."
     ],
     "contested": [
       "Dolin gives the fleet's peak as both 1846 and 1854 ([[ec2]]).",
       "Law's argument that the oil boom increased slavery in Africa is a thesis ([[l1]]).",
       "Ward does not name the imported oils that challenged the olive ([[ec5]]).",
       "The Lenten sunflower story is Heiser’s, from Gilmore (1931), with ‘perhaps unknown to the church authorities’ his guess ([[b1]]); cod liver oil’s eighteenth-century medical use is ‘reportedly’ so ([[th2]]).",
-      "Doumani’s soap volumes are estimates, and he calls the 1842–43 tax list low ([[ec16]])."
+      "Doumani’s soap volumes are estimates, and he calls the 1842–43 tax list low ([[ec16]]).",
+      "The 1818 figure for Istanbul’s olive oil is a declared need and Müridoğlu’s lending is ‘likely, but not proven’ ([[o3]], [[ec18]]); Artan’s pages are read from a garbled scan ([[ec17]]); Doumani’s ‘hidden interest’ is his reading of the contract ([[ec19]]); the world whaling counts are contemporary estimates that differ between sources ([[w2]])."
     ],
     "gaps": [
       "Tallow imports from Russia, rapeseed and colza lamp oil, and Marseille’s own records were not read.",
-      "India, China and Japan are absent from this folio, and the Near East has one entry, for Palestine only; Oceania appears only as a whale coast, with no Maori or Pacific Islander producer’s voice beyond Ellis’s mention of ‘toungers’.",
+      "India, China and Japan are absent from this folio; the Near East has five entries, drawn from three scholarly studies, and Egypt, Syria beyond Palestine and Persia have none; Oceania appears only as a whale coast, with no Maori or Pacific Islander producer’s voice beyond Ellis’s mention of ‘toungers’.",
       "The folio does not add more British or European entries to fill Asia’s gap: India, China and Japan need sources of their own (Anderson, Chang and Ishige on China and Japan are in the library but not yet read for this period)."
     ]
   },
@@ -437,6 +495,6 @@
     "Read the thesis and the big ideas first, then the threads: each runs in date order and points to the entries that carry it. Entries that no thread needs are still reached through the regional picture and the lists.",
     "*Economy* has the quantities; *Technology* the lamp, gas and the soap chemistry; *Order* and *Lives* the abolition and its limits.",
     "The Nexus connects the industrial soap chain to the palm-oil boom.",
-    "The *picture by region* counts the 29 entries: Europe 15, Near East 1, Far East 1, Africa 6, Americas 3, Oceania 3; none in Worldwide. It is a British-led story with two edges: African producers and southern-hemisphere whale coasts; the weight on Europe is the library’s, not the world’s."
+    "The *picture by region* counts the 34 entries: Europe 15, Near East 5, Far East 1, Africa 6, Americas 3, Oceania 3, Worldwide 1. It is a British-led story with three edges: African producers, southern-hemisphere whale coasts and the Ottoman lands; the weight on Europe is the library’s, not the world’s."
   ]
 }
