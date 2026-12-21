@@ -7,7 +7,16 @@ const ATLAS_NAME = "Area Studies Atlas";
 // Folios not listed are untouched. Special-topic folios (Fats & Oils, Sugar) always use the new style.
 // Roll out in batches, running `node modules/check-views.js` on each batch first (see its header).
 const NEW_VIEW_FOLIOS = [
-  "spain-1900-1975", "egypt-3000bc-2100bc", "arabia-paleolithic-500000bc-8000bc",
+  "spain-1900-1975", "egypt-3000bc-2100bc", "arabia-paleolithic-500000bc-8000bc", "hispania-300bc-27bc",
+  "hispania-27bc-409ad", "visigoths-589-711", "al-andalus-711-1031", "spain-718-1230", "al-andalus-1031-1492",
+  "spain-1230-1492", "rome-200-300", "rome-300-400", "rome-400-500", "france-1494-1610", "france-1610-1715",
+  "france-1715-1789", "france-1789-1815", "france-1815-1900", "spain-1516-1700", "spain-1700-1808",
+  "spain-1808-1900", "spain-1975-today", "egypt-6000bc-3000bc", "egypt-2100bc-1550bc", "egypt-1550bc-1200bc",
+  "egypt-1200bc-664bc", "egypt-664bc-332bc", "egypt-332bc-30bc", "egypt-30bc-300ad", "egypt-300-641",
+  "nabataean-312bc-106ce", "nw-arabia-106-632", "levant-neolithic-10000bc-2000bc", "canaan-2000bc-1200bc",
+  "phoenicia-1200bc-539bc", "israel-judah-1200bc-586bc", "aram-damascus-1200bc-732bc", "philistia-1200bc-604bc",
+  "north-syria-1200bc-717bc", "levant-539bc-332bc", "hasmonean-332bc-63bc", "herod-judea-63bc-135ce",
+  "decapolis-63bc-106ce", "roman-byzantine-levant-135-638", "levant-634-750",
 ];
 
 // ── MODULE REGISTRY ───────────────────────────────────────────────────────────
