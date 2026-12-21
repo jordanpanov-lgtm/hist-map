@@ -489,6 +489,7 @@ function catAccent(cat) { return (CAT_COLORS[cat.id] && CAT_COLORS[cat.id].accen
 // ── MODULE LOADING ────────────────────────────────────────────────────────────
 function loadModule(file) {
   currentCorpus = null;
+  if (window.RL) RL.classic = false; // the new-style/classic switch starts on the new style for each folio
   document.getElementById('corpus-view').style.display = 'none';
   document.getElementById('corpus-frame').src = ''; // stop the iframe's JS/canvas work while hidden
   document.getElementById('header').style.display = '';

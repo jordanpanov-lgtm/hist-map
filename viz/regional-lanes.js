@@ -1,4 +1,14 @@
-/* Regional-lane Timeline + Nexus — PROTOTYPE.
+/* Lane-style Timeline + Nexus (rings, labels, duration bars, curved links).
+ *
+ * Two modes share one renderer:
+ *  - 'region' (special-topic folios: Fats & Oils, Sugar, i.e. an Overview with a `regions` block):
+ *    lanes are the regions, as described below. Unchanged.
+ *  - 'lanes' (regional folios listed in NEW_VIEW_FOLIOS in config/registry.js): the Timeline keeps the
+ *    folio's OWN lanes (the `timeline` array: Wars, Governments, The Sultans, ...), the Nexus keeps the
+ *    category lanes it always had. A "Classic view" button switches back to the original views; a folio
+ *    not in the list never reaches this file's code paths.
+ *
+ * (original header, region mode)
  *
  * For the special-topic folios (Fats & Oils, Sugar — the folios whose Overview carries a `regions`
  * block) the Timeline and Nexus tabs lay their lanes out by REGION (Europe, Near East, Far East,
@@ -20,6 +30,8 @@
   const REGCOL = {'Europe':'#2E6F8E','Near East':'#B7770D','Far East':'#A0200A','Africa':'#1E8449',
     'Americas':'#7B4FA6','Oceania':'#148080','Worldwide':'#8a8060','External forces':'#8a8060','Unplaced':'#b0a890'};
   const HUBCOL = {1:'#b8860b', 2:'#8a94a6', 3:'#a3672b'};
+  let LANECOL = {};                         // lane name -> colour, set by each build (falls back to REGCOL)
+  const laneCol = name => LANECOL[name] || REGCOL[name] || '#8a8060';
   const RL = window.RL = { hidden: new Set() };
 
   const $ = id => document.getElementById(id);
@@ -42,7 +54,18 @@
 
   // ── data helpers ───────────────────────────────────────────────────────────
   RL.available = () => !!(typeof OVERVIEW_DATA !== 'undefined' && OVERVIEW_DATA && (OVERVIEW_DATA.regions || []).some(r => (r.entries || []).length));
-  RL.active = () => RL.available();
+  // a regional folio opted in through NEW_VIEW_FOLIOS (config/registry.js); never true for a folio with regions
+  RL.optedIn = () => !RL.available() && !!(typeof NEW_VIEW_FOLIOS !== 'undefined' && MOD && NEW_VIEW_FOLIOS.indexOf(MOD.id) >= 0);
+  RL.classic = false;                       // the "Classic view" switch (opted-in folios only)
+  RL.mode = () => RL.available() ? 'region' : 'lanes';
+  RL.active = () => RL.available() || (RL.optedIn() && !RL.classic);
+  RL.report = {};                           // last build's findings, read by modules/check-views.js
+  RL.setClassic = function (on) {
+    RL.classic = !!on;
+    NEXUS_BUILT_FOR = null;                 // the Nexus is drawn again by whichever style is now on
+    $('btn-nexus').style.display = (RL.active() || !NEXUS_DATA) ? 'none' : '';
+    setView(currentView);
+  };
 
   function regionMap() {
     const m = {};
@@ -57,6 +80,8 @@
   function parseSpan(date) {
     const m = (date || '').match(/^\s*(?:c\.|AD\s)?\s*([\d,]{1,7})\s*(cal\s+BC|BCE|BC|AD|CE)?\s*[–-]\s*(?:c\.)?\s*([\d,]{1,7})\s*(cal\s+BC|BCE|BC|AD|CE)?/i);
     if (!m) return null;
+    // "17–18 Jul 1936" is a day range inside one year, not the years AD 17 to 18
+    if (!m[2] && !m[4] && /^\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/i.test(date.slice(m[0].length))) return null;
     const era = s => !s ? null : /bc/i.test(s) ? 'BC' : 'AD';
     let a = +m[1].replace(/,/g, ''), b = +m[3].replace(/,/g, ''), ea = era(m[2]), eb = era(m[4]);
     if (!ea && eb === 'BC') ea = 'BC';
@@ -102,8 +127,13 @@
     }
     const oldToggle = $('nx-toggle-all');
     if (!RL.active()) {
-      bar.style.display = 'none'; if (oldToggle) oldToggle.style.display = '';
-      ['tl-svg', 'nx-svg'].forEach(i => { const v = $(i); if (v) { v.classList.remove('rl-svg', 'focus', 'rl-hover'); } });
+      ['tl-svg', 'nx-svg'].forEach(i => { const v = $(i); if (v) { v.classList.remove('rl-svg', 'rl-lanes', 'focus', 'rl-hover'); } });
+      if (oldToggle) oldToggle.style.display = '';
+      if (RL.optedIn()) {   // classic view of an opted-in folio: just the way back
+        bar.style.display = '';
+        bar.innerHTML = '<div class="rl-grp"><span class="rl-grp-k">Classic view</span><button class="rl-switch">Try the new style</button></div>';
+        bar.querySelector('.rl-switch').onclick = () => RL.setClassic(false);
+      } else bar.style.display = 'none';
       return;
     }
     bar.style.display = '';
@@ -114,7 +144,9 @@
     if (NEXUS_DATA) h += `<div class="rl-grp">${seg('view', [['timeline', '◫ Timeline'], ['nexus', '🕸 Nexus']], currentView === 'nexus' ? 'nexus' : 'timeline')}</div>`;
     const cats = MOD.categories.filter(c => c.entries.length);
     h += `<div class="rl-grp"><span class="rl-grp-k">Colour = category</span>${cats.map(c => `<span class="rl-chip${RL.hidden.has(c.id) ? ' off' : ''}" data-cat="${c.id}" style="--c:${catAccent(c)}" title="Click to hide or show"><i></i>${esc(c.label)} <small>${c.entries.length}</small></span>`).join('')}${kind === 'nx' ? '<span class="rl-chip ext" title="Not an entry in this folio"><i></i>External force</span>' : ''}</div>`;
+    if (RL.optedIn()) h += '<div class="rl-grp rl-right"><button class="rl-switch" title="Go back to the original Timeline and Nexus">Classic view</button></div>';
     bar.innerHTML = h;
+    const sw = bar.querySelector('.rl-switch'); if (sw) sw.onclick = () => RL.setClassic(true);
     bar.querySelectorAll('.rl-seg button').forEach(b => b.onclick = () => setView(b.dataset.v));
     bar.querySelectorAll('.rl-chip[data-cat]').forEach(c => c.onclick = () => {
       const id = c.dataset.cat;
@@ -130,6 +162,21 @@
     });
   }
   // ── lane scaffolding shared by both views ──────────────────────────────────
+  // lane names are free text (Dynasty 5–6 Kings, The Abbasid Caliphs): wrap to at most 3 lines in the label column
+  function wrapName(text, maxW) {
+    const words = String(text).split(/\s+/), lines = [];
+    let cur = '';
+    words.forEach(w => {
+      const t = cur ? cur + ' ' + w : w;
+      if (cur && tw(t, '600 13px Georgia, serif') > maxW) { lines.push(cur); cur = w; } else cur = t;
+    });
+    if (cur) lines.push(cur);
+    if (lines.length > 3) { lines.length = 3; lines[2] = clip(lines[2] + ' …', 18); }
+    return lines;
+  }
+  const NAME_W = 106;
+  const nameH = text => 14 + wrapName(text, NAME_W).length * 15 + 16;   // room a lane needs for its own name + count
+
   function laneBackdrop(svg, lanes, W, LW, top, bottom, xOf, lo, hi, axisNote) {
     // grid + axis (top and bottom)
     ticks(lo, hi).forEach(y => {
@@ -138,11 +185,12 @@
       [top - 8, bottom + 14].forEach(ty => { const t = el('text', {x, y: ty, 'text-anchor': 'middle', class: 'rl-axis'}, svg); t.textContent = nxYear(y); });
     });
     lanes.forEach((l, i) => {
-      el('rect', {x: 0, y: l.top, width: W, height: l.h, fill: REGCOL[l.name] || '#8a8060', 'fill-opacity': i % 2 ? .035 : .07}, svg);
-      el('rect', {x: 0, y: l.top, width: 5, height: l.h, fill: REGCOL[l.name] || '#8a8060'}, svg);
+      el('rect', {x: 0, y: l.top, width: W, height: l.h, fill: laneCol(l.name), 'fill-opacity': i % 2 ? .035 : .07}, svg);
+      el('rect', {x: 0, y: l.top, width: 5, height: l.h, fill: laneCol(l.name)}, svg);
       el('line', {x1: 0, y1: l.top + l.h, x2: W, y2: l.top + l.h, class: 'rl-sep'}, svg);
-      const nm = el('text', {x: 16, y: l.top + 22, class: 'rl-lane-name', fill: REGCOL[l.name] || '#8a8060'}, svg); nm.textContent = l.name;
-      const sub = el('text', {x: 16, y: l.top + 37, class: 'rl-lane-sub'}, svg);
+      const lines = wrapName(l.label || l.name, NAME_W);
+      lines.forEach((ln, k) => { const nm = el('text', {x: 16, y: l.top + 22 + k * 15, class: 'rl-lane-name', fill: laneCol(l.name)}, svg); nm.textContent = ln; });
+      const sub = el('text', {x: 16, y: l.top + 22 + lines.length * 15, class: 'rl-lane-sub'}, svg);
       sub.textContent = l.n ? (l.n + (l.n === 1 ? ' entry' : ' entries')) : 'no entries';
     });
   }
@@ -150,25 +198,49 @@
   // ── TIMELINE ───────────────────────────────────────────────────────────────
   RL.buildTimeline = function () {
     const svg = $('tl-svg'), wrap = $('timeline-scroll');
-    const regionOf = regionMap(), ents = new Map(allEntries().map(e => [e.id, e]));
+    const lanesMode = RL.mode() === 'lanes';
+    const regionOf = lanesMode ? {} : regionMap(), ents = new Map(allEntries().map(e => [e.id, e]));
     const W = Math.max(820, (wrap.clientWidth || 1160) - 40), LW = 128;
     const items = [];
     const fixed = [];
+    // lanes mode: the folio's own lanes, a name and a colour each (same fallbacks as the classic Timeline)
+    const catLabel = id => ((MOD.categories.find(c => c.id === id) || {}).label);
+    const laneName = lane => lane.label || catLabel(lane.id) || lane.id.replace(/-/g, ' ').toUpperCase();
+    const lanesSeen = new Set(), repeats = [], inTimeline = new Set();
+    const tlo = MOD.period.start - (MOD.period.end - MOD.period.start) * .1, thi = MOD.period.end + (MOD.period.end - MOD.period.start) * .1;
     MOD.timeline.forEach(lane => lane.events.forEach(ev => {
+      if (lanesMode) {  // an entry listed twice in one lane is drawn once; in two lanes (Wars + Conflict) it stays in both
+        const k = lane.id + '|' + ev.entryId;
+        if (lanesSeen.has(k)) { repeats.push(k); return; }
+        lanesSeen.add(k);
+      }
       const e = ev.entryId ? ents.get(ev.entryId) : null;
+      if (e) inTimeline.add(e.id);
       const span = e ? parseSpan(e.date) : null;
       let y = ev.y, y2 = ev.y2 || null;
+      if (lanesMode) {  // the event year is often a mid-point; a dated range draws from its own date text
+        if (span) { y = span[0]; y2 = span[1]; }
+        y = Math.max(tlo, Math.min(thi, y)); if (y2) y2 = Math.max(tlo, Math.min(thi, y2));
+      }
       // a handful of BC entries carry a positive year in the timeline sidecar; the entry's own date text
       // says BC, so draw it there (display only — the data is not edited) and report it in the console.
-      if (span && y > 0 && span[0] < 0 && Math.abs(y + span[0]) < 1) { fixed.push(e.id); y = span[0]; }
-      if (span && !y2) y2 = span[1];
+      if (!lanesMode && span && y > 0 && span[0] < 0 && Math.abs(y + span[0]) < 1) { fixed.push(e.id); y = span[0]; }
+      if (!lanesMode && span && !y2) y2 = span[1];
       if (y2 && y2 - y < 1) y2 = null;
       const cat = e ? e.catId : lane.id;
       items.push({id: e ? e.id : null, e, label: e ? e.label : ev.l, date: e ? shortDate(e.date) : '', fullDate: e ? e.date : String(ev.y),
-        y, y2, cat, color: e ? e.accent : lane.accent, region: (e && regionOf[e.id]) || 'Unplaced'});
+        y, y2, cat, color: e ? e.accent : lane.accent, region: lanesMode ? lane.id : ((e && regionOf[e.id]) || 'Unplaced')});
     }));
+    if (lanesMode) {
+      LANECOL = {}; const laneLabel = {};
+      MOD.timeline.forEach(l => { LANECOL[l.id] = l.accent || '#8a8060'; laneLabel[l.id] = laneName(l); });
+      RL.laneLabel = laneLabel;
+      const missing = allEntries().filter(e => !inTimeline.has(e.id)).map(e => e.id);
+      RL.report.timeline = {mode: 'lanes', items: items.length, ids: [...new Set(items.map(i => i.id))], lanes: MOD.timeline.map(l => l.id),
+        repeatsDropped: repeats, entriesWithoutTimelineEvent: missing};
+    } else { LANECOL = {}; RL.laneLabel = null; }
     if (fixed.length) console.warn('[regional timeline] BC entries stored with a positive year in the timeline data, drawn at their BC date:', fixed.join(', '));
-    const unplaced = items.filter(i => i.region === 'Unplaced');
+    const unplaced = lanesMode ? [] : items.filter(i => i.region === 'Unplaced');
     if (unplaced.length) console.warn('[regional timeline] entries with no region in the overview:', unplaced.map(i => i.id).join(', '));
 
     let lo = Math.min(MOD.period.start, ...items.map(i => i.y)), hi = Math.max(MOD.period.end, ...items.map(i => i.y2 || i.y));
@@ -177,7 +249,7 @@
     const xOf = y => X0 + (y - lo) / (hi - lo) * (X1 - X0);
 
     // measure + pack each lane
-    const names = regionOrder(); if (unplaced.length) names.push('Unplaced');
+    const names = lanesMode ? MOD.timeline.map(l => l.id) : regionOrder(); if (unplaced.length) names.push('Unplaced');
     const ROW = 25, TOP = 26, PADV = 10;
     let cur = TOP;
     const lanes = names.map(name => {
@@ -197,8 +269,9 @@
         else { it.x0 = it.x - 8; it.x1 = right + tot; }
       });
       const rows = its.length ? pack(its, 8) : 0;
-      const h = its.length ? rows * ROW + PADV * 2 + 4 : 44;
-      const lane = {name, top: cur, h, its, n: its.length};
+      const label = RL.laneLabel ? RL.laneLabel[name] : name;
+      const h = Math.max(its.length ? rows * ROW + PADV * 2 + 4 : 44, nameH(label));
+      const lane = {name, label, top: cur, h, its, n: its.length};
       cur += h;
       return lane;
     });
@@ -238,7 +311,7 @@
             d.textContent = '· ' + it.date;
           }
         }
-        const reg = it.region === 'Unplaced' ? '' : ' · ' + it.region;
+        const reg = it.region === 'Unplaced' ? '' : ' · ' + (RL.laneLabel ? RL.laneLabel[it.region] : it.region);
         const catLabel = (MOD.categories.find(c => c.id === it.cat) || {}).label || '';
         g.addEventListener('mouseenter', ev => showTip(`${it.label} — ${it.fullDate}${reg} · ${catLabel}`, ev));
         g.addEventListener('mousemove', ev => showTip(`${it.label} — ${it.fullDate}${reg} · ${catLabel}`, ev));
@@ -252,8 +325,10 @@
   // ── NEXUS ──────────────────────────────────────────────────────────────────
   RL.buildNexus = function () {
     const stage = $('nx-stage'), svg = $('nx-svg');
-    svg.innerHTML = ''; svg.setAttribute('class', 'rl-svg');
-    const regionOf = regionMap();
+    const lanesMode = RL.mode() === 'lanes';
+    svg.innerHTML = ''; svg.setAttribute('class', 'rl-svg' + (lanesMode ? ' rl-lanes' : ''));
+    const regionOf = lanesMode ? {} : regionMap();
+    const catLabelOf = id => ((MOD.categories.find(c => c.id === id) || {}).label || id);
     const nodes = NEXUS_DATA.nodes.map(n => ({...n}));
     const edges = NEXUS_DATA.edges;
     const nodeById = Object.fromEntries(nodes.map(n => [n.id, n]));
@@ -264,10 +339,10 @@
 
     nodes.forEach(n => {
       n.orphan = !connected.has(n.id) && !n.external;
-      n.region = n.external ? 'External forces' : (regionOf[n.id] || 'Unplaced');
+      n.region = n.external ? 'External forces' : lanesMode ? catLabelOf(n.lane) : (regionOf[n.id] || 'Unplaced');
       n.color = n.external ? '#8a8060' : (() => { const c = MOD.categories.find(c => c.id === n.lane); return c ? catAccent(c) : '#888'; })();
     });
-    const unplaced = nodes.filter(n => n.region === 'Unplaced');
+    const unplaced = lanesMode ? [] : nodes.filter(n => n.region === 'Unplaced');
     if (unplaced.length) console.warn('[regional nexus] nodes with no region in the overview:', unplaced.map(n => n.id).join(', '));
 
     const W = Math.max(1000, (stage.clientWidth || 1000) - 2), LW = 128, LABEL_RESERVE = 250;
@@ -276,7 +351,10 @@
     const X0 = LW + 16, X1 = W - LABEL_RESERVE;
     const xOf = y => X0 + (y - lo) / (hi - lo) * (X1 - X0);
 
-    const names = ['External forces', ...regionOrder(), 'Unplaced'].filter(nm => nodes.some(n => n.region === nm));
+    // lanes mode: the category lanes the Nexus has always had, each in its own category colour
+    LANECOL = {};
+    if (lanesMode) MOD.categories.forEach(c => { LANECOL[catLabelOf(c.id)] = catAccent(c); });
+    const names = ['External forces', ...(lanesMode ? MOD.categories.map(c => catLabelOf(c.id)) : regionOrder()), 'Unplaced'].filter(nm => nodes.some(n => n.region === nm));
     const ROW = 29, TOP = 26, PADV = 10;
     let cur = TOP;
     const lanes = names.map(name => {
@@ -288,7 +366,7 @@
         n.x0 = n.cx - 9; n.x1 = n.cx + 12 + n.lw + n.dw;
       });
       const rows = pack(its, 6);
-      const h = rows * ROW + PADV * 2 + 4;
+      const h = Math.max(rows * ROW + PADV * 2 + 4, nameH(name));
       const lane = {name, top: cur, h, its, n: its.filter(n => !n.external).length};
       if (name === 'External forces') lane.n = its.length;
       its.forEach(n => { n.cy = lane.top + PADV + n.row * ROW + ROW / 2 + 1; });
@@ -355,6 +433,7 @@
     // popup compatibility: showNexusNode() reads NX.LANES/laneIndex by *category* lane
     const LANES = [{id: 'external', label: 'External forces', color: '#8a8060'},
       ...MOD.categories.map(c => ({id: c.id, label: c.label, color: catAccent(c)}))];
+    if (lanesMode) RL.report.nexus = {mode: 'lanes', nodes: nodes.map(n => n.id), edges: edges.length};
     NX = {LANES, laneIndex: Object.fromEntries(LANES.map((l, i) => [l.id, i])), nodeById, edges, edgeEls, nodeEls, hubRank};
 
     const area = $('nexus-area');

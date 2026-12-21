@@ -129,6 +129,24 @@ changes.
 
 ---
 
+## New Timeline / Nexus style — opt-in rollout for regional folios
+
+Special-topic folios (Fats & Oils, Sugar) always draw the Timeline and Nexus in the new style (rings with labels,
+duration bars, curved links, Nexus as a switch inside the Timeline tab; code in `viz/regional-lanes.js`).
+Regional folios get the same style **only if listed in `NEW_VIEW_FOLIOS` in `config/registry.js`**; they keep their
+own Timeline lanes (Wars, Governments, …) and the category lanes of the Nexus, and a "Classic view" button goes back
+to the original views. Unlisted folios never touch the new code.
+
+Before adding folios to the list (batches of about 40, one PR each):
+```
+node modules/check-views.js                  # the folios in NEW_VIEW_FOLIOS (needs Playwright, see its header)
+node modules/check-views.js --all --compare <snapshot.json>   # every folio; snapshot taken BEFORE the change with --snapshot
+```
+It checks that nodes, links, popup text and every Timeline entry survive, and lists entries that have no Timeline
+event (106 in 26 folios; a data gap, not drawn on the classic Timeline either, to be fixed in the folios' `timeline`).
+
+---
+
 ## Validate before every commit
 
 ```
