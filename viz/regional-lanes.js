@@ -1,13 +1,13 @@
 /* Regional-lane Timeline + Nexus — PROTOTYPE.
  *
- * For folios that carry an Overview with a `regions` block (the Fats & Oils and Sugar programs), the
- * Timeline and Nexus tabs can lay their lanes out by REGION (Europe, Near East, Far East, Africa,
- * Americas, Oceania, Worldwide) instead of by category. Category stays as the colour of each dot.
+ * For the special-topic folios (Fats & Oils, Sugar — the folios whose Overview carries a `regions`
+ * block) the Timeline and Nexus tabs lay their lanes out by REGION (Europe, Near East, Far East,
+ * Africa, Americas, Oceania, Worldwide). Category stays as the colour of each dot.
  *
  * Nothing here changes data. An entry's region is read from the folio's own overview.json
  * (`regions[].entries`), the same assignment the Overview tab already shows; the labels are used
- * exactly as written there. Folios without one fall straight through to the original views in
- * index.html, and the "By category" switch brings those views back for any folio.
+ * exactly as written there. Every other folio falls straight through to the original category-lane
+ * views in index.html, unchanged.
  *
  * Hooks in index.html: buildTimeline() and buildNexus() call RL.renderBar()/RL.active() first, and
  * showNexusNode()/closeNexusPopup() toggle the `focus` class on #nx-svg. Everything else lives here.
@@ -20,7 +20,7 @@
   const REGCOL = {'Europe':'#2E6F8E','Near East':'#B7770D','Far East':'#A0200A','Africa':'#1E8449',
     'Americas':'#7B4FA6','Oceania':'#148080','Worldwide':'#8a8060','External forces':'#8a8060','Unplaced':'#b0a890'};
   const HUBCOL = {1:'#b8860b', 2:'#8a94a6', 3:'#a3672b'};
-  const RL = window.RL = { mode: 'region', show: 'hubs', density: 'full', link: 'curve', hidden: new Set() };
+  const RL = window.RL = { show: 'hubs', hidden: new Set() };
 
   const $ = id => document.getElementById(id);
   function el(tag, attrs, parent) {
@@ -42,7 +42,7 @@
 
   // ── data helpers ───────────────────────────────────────────────────────────
   RL.available = () => !!(typeof OVERVIEW_DATA !== 'undefined' && OVERVIEW_DATA && (OVERVIEW_DATA.regions || []).some(r => (r.entries || []).length));
-  RL.active = () => RL.mode === 'region' && RL.available();
+  RL.active = () => RL.available();
 
   function regionMap() {
     const m = {};
@@ -101,26 +101,20 @@
       host.insertBefore(bar, $(kind === 'tl' ? 'tl-svg' : 'nx-legend'));
     }
     const oldToggle = $('nx-toggle-all');
-    if (!RL.active()) ['tl-svg', 'nx-svg'].forEach(i => { const v = $(i); if (v) { v.removeAttribute('data-show'); v.classList.remove('rl-svg', 'focus', 'rl-hover'); } });
-    if (!RL.available()) { bar.style.display = 'none'; if (oldToggle) oldToggle.style.display = ''; return; }
-    bar.style.display = '';
-    if (oldToggle) oldToggle.style.display = RL.active() ? 'none' : '';
-    const seg = (key, opts, cur) => `<span class="rl-seg" data-key="${key}">${opts.map(([v, t]) => `<button data-v="${v}" class="${cur === v ? 'on' : ''}">${t}</button>`).join('')}</span>`;
-    let h = `<div class="rl-grp"><span class="rl-grp-k">Lanes</span>${seg('mode', [['region', 'By region'], ['category', 'By category']], RL.mode)}</div>`;
-    if (RL.active()) {
-      if (kind === 'tl') h += `<div class="rl-grp"><span class="rl-grp-k">Detail</span>${seg('density', [['full', 'Labelled'], ['compact', 'Compact']], RL.density)}</div>`;
-      if (kind === 'nx') h += `<div class="rl-grp"><span class="rl-grp-k">Links</span>${seg('show', [['hubs', 'Top hubs'], ['all', 'Every link'], ['cross', 'Across regions'], ['within', 'Within a region']], RL.show)}</div><div class="rl-grp"><span class="rl-grp-k">Line style</span>${seg('link', [['curve', 'Curved'], ['elbow', 'Elbow']], RL.link)}</div>`;
-      const cats = MOD.categories.filter(c => c.entries.length);
-      h += `<div class="rl-grp"><span class="rl-grp-k">Colour = category</span>${cats.map(c => `<span class="rl-chip${RL.hidden.has(c.id) ? ' off' : ''}" data-cat="${c.id}" style="--c:${catAccent(c)}" title="Click to hide or show"><i></i>${esc(c.label)} <small>${c.entries.length}</small></span>`).join('')}${kind === 'nx' ? '<span class="rl-chip ext" title="Not an entry in this folio"><i></i>External force</span>' : ''}</div>`;
+    if (!RL.active()) {
+      bar.style.display = 'none'; if (oldToggle) oldToggle.style.display = '';
+      ['tl-svg', 'nx-svg'].forEach(i => { const v = $(i); if (v) { v.removeAttribute('data-show'); v.classList.remove('rl-svg', 'focus', 'rl-hover'); } });
+      return;
     }
+    bar.style.display = '';
+    if (oldToggle) oldToggle.style.display = 'none';
+    const seg = (key, opts, cur) => `<span class="rl-seg" data-key="${key}">${opts.map(([v, t]) => `<button data-v="${v}" class="${cur === v ? 'on' : ''}">${t}</button>`).join('')}</span>`;
+    let h = '';
+    if (kind === 'nx') h += `<div class="rl-grp"><span class="rl-grp-k">Links</span>${seg('show', [['hubs', 'Top hubs'], ['all', 'Every link'], ['cross', 'Across regions'], ['within', 'Within a region']], RL.show)}</div>`;
+    const cats = MOD.categories.filter(c => c.entries.length);
+    h += `<div class="rl-grp"><span class="rl-grp-k">Colour = category</span>${cats.map(c => `<span class="rl-chip${RL.hidden.has(c.id) ? ' off' : ''}" data-cat="${c.id}" style="--c:${catAccent(c)}" title="Click to hide or show"><i></i>${esc(c.label)} <small>${c.entries.length}</small></span>`).join('')}${kind === 'nx' ? '<span class="rl-chip ext" title="Not an entry in this folio"><i></i>External force</span>' : ''}</div>`;
     bar.innerHTML = h;
-    bar.querySelectorAll('.rl-seg button').forEach(b => b.onclick = () => {
-      const key = b.parentElement.dataset.key;
-      if (key === 'mode') RL.setMode(b.dataset.v);
-      else if (key === 'density') { RL.density = b.dataset.v; RL.renderBar('tl'); buildTimeline(); }
-      else if (key === 'link') { RL.link = b.dataset.v; RL.renderBar('nx'); buildNexus(); NEXUS_BUILT_FOR = MOD.id; closeNexusPopup(); }
-      else RL.setShow(b.dataset.v);
-    });
+    bar.querySelectorAll('.rl-seg button').forEach(b => b.onclick = () => RL.setShow(b.dataset.v));
     bar.querySelectorAll('.rl-chip[data-cat]').forEach(c => c.onclick = () => {
       const id = c.dataset.cat;
       RL.hidden.has(id) ? RL.hidden.delete(id) : RL.hidden.add(id);
@@ -134,14 +128,6 @@
       svg.querySelectorAll('.rl-edge').forEach(p => p.classList.toggle('off', RL.hidden.has(p.dataset.ca) || RL.hidden.has(p.dataset.cb)));
     });
   }
-  RL.setMode = function (m) {
-    RL.mode = m;
-    RL.renderBar('tl'); RL.renderBar('nx');
-    buildTimeline();
-    NEXUS_BUILT_FOR = null;
-    if (currentView === 'nexus') { buildNexus(); NEXUS_BUILT_FOR = MOD.id; }
-    closeNexusPopup();
-  };
   RL.setShow = function (s) {
     RL.show = s;
     const svg = $('nx-svg'); if (svg) svg.setAttribute('data-show', s);
@@ -197,8 +183,7 @@
 
     // measure + pack each lane
     const names = regionOrder(); if (unplaced.length) names.push('Unplaced');
-    const compact = RL.density === 'compact';
-    const ROW = compact ? 19 : 25, TOP = 26, PADV = compact ? 9 : 10;
+    const ROW = 25, TOP = 26, PADV = 10;
     let cur = TOP;
     const lanes = names.map(name => {
       const its = items.filter(i => i.region === name);
@@ -207,17 +192,16 @@
         const lw = tw(it.label2, LBL_FONT), dw = it.date ? tw(it.date, DATE_FONT) + 8 : 0;
         it.x = xOf(it.y);
         const x2 = it.y2 ? Math.max(xOf(it.y2), it.x + 16) : it.x;
-        const inside = !compact && it.y2 && (x2 - it.x) >= lw + 16;
+        const inside = it.y2 && (x2 - it.x) >= lw + 16;
         const tot = lw + (it.y2 ? 0 : dw) + 8;
         it.inside = inside; it.xe = x2; it.lw = lw; it.dw = dw;
         let right = x2 + (it.y2 ? 6 : 10);
         it.flip = !inside && right + tot > W - 8;
-        if (compact) { it.x0 = it.x - 8; it.x1 = x2 + 8; it.flip = false; }
-        else if (inside) { it.x0 = it.x - 8; it.x1 = x2 + 8; }
+        if (inside) { it.x0 = it.x - 8; it.x1 = x2 + 8; }
         else if (it.flip) { it.x0 = it.x - 10 - tot; it.x1 = x2 + 8; }
         else { it.x0 = it.x - 8; it.x1 = right + tot; }
       });
-      const rows = its.length ? pack(its, compact ? 2 : 8) : 0;
+      const rows = its.length ? pack(its, 8) : 0;
       const h = its.length ? rows * ROW + PADV * 2 + 4 : 44;
       const lane = {name, top: cur, h, its, n: its.length};
       cur += h;
@@ -241,16 +225,16 @@
         el('rect', {x: it.x0, y: cy - ROW / 2 + 1, width: it.x1 - it.x0, height: ROW - 2, fill: 'transparent'}, g);
         let tx, anchor = 'start';
         if (it.y2) {
-          el('rect', {x: it.x, y: cy - (compact ? 5 : 8), width: it.xe - it.x, height: compact ? 10 : 16, rx: compact ? 5 : 8, class: 'rl-span', fill: it.color, 'fill-opacity': .16, stroke: it.color}, g);
+          el('rect', {x: it.x, y: cy - 8, width: it.xe - it.x, height: 16, rx: 8, class: 'rl-span', fill: it.color, 'fill-opacity': .16, stroke: it.color}, g);
           if (it.inside) {
             const t = el('text', {x: it.x + 9, y: cy + 3.8, class: 'rl-in'}, g); t.textContent = it.label2;
           }
           tx = it.flip ? it.x - 8 : it.xe + 8;
         } else {
-          el('circle', {cx: it.x, cy, r: compact ? 4.5 : 6, class: 'rl-ring', stroke: it.color}, g);
+          el('circle', {cx: it.x, cy, r: 6, class: 'rl-ring', stroke: it.color}, g);
           tx = it.flip ? it.x - 11 : it.x + 11;
         }
-        if (!it.inside && !compact) {
+        if (!it.inside) {
           if (it.flip) anchor = 'end';
           const t = el('text', {x: tx, y: cy + 4, class: 'rl-lbl', 'text-anchor': anchor, stroke: halo}, g);
           t.textContent = it.label2;
@@ -329,23 +313,13 @@
     [1, 2, 3].forEach(r => marker('rlm-hub' + r, HUBCOL[r]));
 
     const edgeGroup = el('g', {}, svg), edgeEls = [];
-    edges.forEach(([a, b, tier, why], ei) => {
+    edges.forEach(([a, b, tier, why]) => {
       const na = nodeById[a], nb = nodeById[b]; if (!na || !nb) return;
       const hubs = [hubRank[a], hubRank[b]].filter(Boolean), hub = hubs.length ? Math.min(...hubs) : 0;
       const x1 = na.cx + 8, y1 = na.cy, x2 = nb.cx - 9, y2 = nb.cy;
       const col = hub ? HUBCOL[hub] : na.color;
-      let d;
-      if (RL.link === 'elbow') {
-        // out of the source, one vertical run in a channel between the two, into the target; the channel
-        // position is nudged per edge so parallel links don't sit exactly on top of each other
-        const nudge = ((ei * 7) % 13 - 6) * 1.6;
-        if (Math.abs(y2 - y1) < 1) d = `M${x1},${y1} H${x2}`;
-        else if (x2 - x1 > 34) { const xm = x1 + (x2 - x1) * .5 + nudge; d = `M${x1},${y1} H${xm} V${y2} H${x2}`; }
-        else { const xa = x1 + 10 + Math.abs(nudge), xb = x2 - 12 - Math.abs(nudge), ym = (y1 + y2) / 2; d = `M${x1},${y1} H${xa} V${ym} H${xb} V${y2} H${x2}`; }
-      } else {
-        const dx = Math.max(26, Math.min(190, Math.max(Math.abs(x2 - x1) * .5, Math.abs(y2 - y1) * .3)));
-        d = `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`;
-      }
+      const dx = Math.max(26, Math.min(190, Math.max(Math.abs(x2 - x1) * .5, Math.abs(y2 - y1) * .3)));
+      const d = `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`;
       const p = el('path', {d,
         class: 'rl-edge ' + (tier === 'strong' ? 'strong' : 'loose') + (hub ? ' hub' : ''), stroke: col,
         'marker-end': `url(#${hub ? 'rlm-hub' + hub : 'rlm-' + na.color.slice(1)})`,
