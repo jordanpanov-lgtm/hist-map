@@ -1,6 +1,15 @@
 // ── ATLAS BRANDING ────────────────────────────────────────────────────────────
 const ATLAS_NAME = "Area Studies Atlas";
 
+// ── NEW TIMELINE / NEXUS STYLE (opt-in per regional folio) ─────────────────────
+// A folio listed here draws its Timeline and Nexus in the new style (rings, labels, duration bars, curved
+// links; the folio keeps its own Timeline lanes), with a "Classic view" button back to the original views.
+// Folios not listed are untouched. Special-topic folios (Fats & Oils, Sugar) always use the new style.
+// Roll out in batches, running `node modules/check-views.js` on each batch first (see its header).
+const NEW_VIEW_FOLIOS = [
+  "spain-1900-1975", "egypt-3000bc-2100bc", "arabia-paleolithic-500000bc-8000bc",
+];
+
 // ── MODULE REGISTRY ───────────────────────────────────────────────────────────
 const MODULES = [
   // ── EUROPE ─────────────────────────────────────────────────────────────────

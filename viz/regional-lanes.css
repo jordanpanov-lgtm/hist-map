@@ -1,4 +1,4 @@
-/* Regional-lane Timeline + Nexus (prototype) — styles for viz/regional-lanes.js.
+/* Lane-style Timeline + Nexus — styles for viz/regional-lanes.js.
    Everything here is namespaced rl-* so it cannot touch the original category-lane views. */
 
 .rl-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 10px;padding:8px 12px;background:#fff;border:1px solid #e8e0d0;border-radius:6px;font-size:11px;color:#666}
@@ -53,3 +53,17 @@
 #nx-svg.focus .rl-edge{opacity:.03 !important}
 #nx-svg .rl-edge.on{opacity:1 !important;stroke-width:2.6;stroke-dasharray:none}
 #nx-svg.rl-hover .rl-edge:not(.on){opacity:.04 !important}
+
+/* ---- lanes mode (opted-in regional folios): minor links a little fainter so the hubs and strong links lead ---- */
+#nx-svg.rl-lanes .rl-edge{opacity:.3}
+#nx-svg.rl-lanes .rl-edge.hub{opacity:.7}
+#nx-svg.rl-lanes .rl-edge.strong{opacity:.42}
+#nx-svg.rl-lanes .rl-edge.strong.hub{opacity:.7}
+#nx-svg.rl-lanes.focus .rl-edge{opacity:.03 !important}
+#nx-svg.rl-lanes .rl-edge.on{opacity:1 !important}
+#nx-svg.rl-lanes.rl-hover .rl-edge:not(.on){opacity:.04 !important}
+
+/* "Classic view" switch */
+.rl-right{margin-left:auto}
+.rl-switch{font:10px 'Courier New',monospace;letter-spacing:.04em;padding:4px 10px;border:1px solid #cfc6b2;border-radius:4px;background:#fff;color:#777;cursor:pointer}
+.rl-switch:hover{background:#f3eedf}
