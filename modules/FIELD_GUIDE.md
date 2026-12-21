@@ -18,6 +18,11 @@ GROUPING_GUIDE.md's "Modern Period Folios" section for the evidence-anchor hiera
 century, where sourcing gets more complex (state gazettes, electoral results, declassified
 documents, journalism, academic synthesis, each with different reliability).
 
+**Subject folios are the stated exception.** For commodity folios (Sugar, Fats & Oils, …) the topic is
+too meta for primary texts to be the standard: academic secondary sources are, and a note's opening
+tier says exactly what was read (`ANCHOR` = a scholarly work was read; not "a primary text"). The
+tier vocabulary, locator rule and weak-source rules are in `SUBJECT_FOLIO_GUIDE.md` §1.
+
 ---
 
 ## Folio-level fields
@@ -52,7 +57,10 @@ this file instead).
 
 For a subject (commodity) folio such as `sugar-300bc-600ad`, `region` is the commodity's zone id from the
 `History of Food` block in `config/regions.js` (`"Sugar"`), and `mapZoom` is 3 or lower. Nothing else in the
-schema changes. See GROUPING_GUIDE.md's "Subject folios" section for placement, group, dating and evidence rules.
+schema changes. See GROUPING_GUIDE.md's "Subject folios" section for placement, group, dating and evidence rules,
+and SUBJECT_FOLIO_GUIDE.md for the program method. A subject folio also carries sidecars `<id>.overview.json`
+(OVERVIEW_GUIDE.md, v2, with a `regions` block) and `<id>.nexus.json`; its `timeline` needs an event for every
+entry that should appear on the regional Timeline.
 
 ### `mapCenter` for `region`, at any TAXONOMY tier
 

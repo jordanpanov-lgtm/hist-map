@@ -614,9 +614,18 @@ instance: `sugar-300bc-600ad`.
   Persia is a late-6th-century entry); the compilation date goes in `note`. A report preserved in a later
   author belongs to the period of the report (Strabo preserving Nearchus's 325 BC report belongs to the
   Ancient folio).
-- **Evidence tiers.** Begin every `note` with its tier — `ANCHOR` (edition read or cited), `SECONDARY`
-  (primary not read), `CONTESTED`, `UNVERIFIED` (thin lead) — followed by the exact pages used. Thin leads are
-  welcome in a young research field, but only labelled as such.
+- **Evidence tiers.** Begin every `note` with its tier — `ANCHOR` (a scholarly book, paper, translation or
+  thesis *was read*), `SECONDARY` (the claim reached the author through another work, an abstract or a review),
+  `CONTEXT`, `CONTESTED`, `UNVERIFIED` (thin lead), `LEGEND` — then a parenthetical saying what was read, then
+  the exact pages or chapter. Academic secondary sources are the standard for subject folios; a primary text
+  not having been read is not a defect. Popular, journalistic, advocacy, Wikipedia and web-only sources are
+  weak tiers and are upgraded from the library. Thin leads are welcome in a young research field, but only
+  labelled as such. Full rules: SUBJECT_FOLIO_GUIDE.md §1.
+- **Regions of the Overview.** Subject folios are read through seven region labels (Europe, Near East, Far
+  East, Africa, Americas, Oceania, Worldwide; Egypt under the Near East). The labels are a fixed mnemonic;
+  content is weighed by real size and Worldwide is covered in every period. See SUBJECT_FOLIO_GUIDE.md §3.
+- **Dating checks.** The date must lie in the folio's period, the BC/AD sign must be re-read against the note,
+  and a calibrated date keeps its `cal BC` marker; where a paper's text and table disagree, say so in the note.
 - **Contested identity.** Where the thing itself is in doubt (ancient *saccharon*: cane sugar or bamboo
   tabasheer), use the tag `IDENTITY CONTESTED` and state the dispute in `note`.
 - **Absence.** An absence may be an entry only when it is a *document*: a price edict or tariff list that omits
