@@ -22,6 +22,28 @@ one place — the first is `sugar-300bc-600ad`, filed under `History of Food ›
 region folio; only placement differs (`region` is the commodity's zone id, `mapZoom` ≤ 3). See
 GROUPING_GUIDE.md's "Subject folios" section.
 
+**Subject-folio programs follow their own method — read `modules/SUBJECT_FOLIO_GUIDE.md` before any
+subject-folio work** (Fats & Oils, Sugar, any new commodity). Its core, so it is never missed:
+
+- **Evidence policy (owner's standing decision):** academic secondary sources are the standard for subject
+  folios, not primary texts. Do not report "no primary text read" as a defect. Every note opens with a tier
+  (`ANCHOR` = a scholarly work *was read*, not "primary"), says what was read, and carries a page or
+  chapter locator. Popular, journalistic, Wikipedia and web-only sources stay weak-tiered and are upgraded
+  from the library. Never cite a work that was not read.
+- **Regions:** the labels (Europe, Near East, Far East, Africa, Americas, Oceania, Worldwide; Egypt under
+  Near East) are the owner's mnemonic and stay, but content is weighed by real size: never add Europe-weighted
+  material to fix a count, state plainly in the Overview where one region or the library dominates, and cover
+  Worldwide in every period.
+- **Overview v2** with a complete `regions` block is part of every subject folio: every entry reachable from a
+  big idea or thread beat (`validate.js` warns), at most seven big ideas. The `regions` block also drives the
+  regional Timeline and Nexus views.
+- **Editing:** change main folio JSON by line-level text insertion (a `json.dumps` round trip is not
+  byte-identical); Nexus and Overview sidecars round-trip with `indent=2, ensure_ascii=False` plus a newline.
+- **Workflow:** audit (`python3 -I modules/audit-subject-program.py --prefix <program>-`) → source upgrade map,
+  coverage matrix, reading list → batches of sources, **one PR per batch** with Overview, Nexus, keywords,
+  global index and `validate.js` (0 errors, 0 warnings) kept in step. Commands: `.claude/commands/`
+  `new-subject-folio.md`, `add-subject-batch.md`, `audit-subject-program.md`.
+
 ---
 
 ## For any folio work — read these first, every time
@@ -37,6 +59,8 @@ modules/NEXUS_GUIDE.md          ← building a folio's "Nexus" causal-web view �
                                    every folio (new-folio.md Step 9), not optional
 modules/OVERVIEW_GUIDE.md       ← the optional "Overview" tab (editorial executive summary, default view);
                                    standard for subject-folio programs (Sugar, Fats & Oils, …)
+modules/SUBJECT_FOLIO_GUIDE.md  ← subject-folio PROGRAM method (evidence policy, source library, regions,
+                                   audit, batches, PRs) — read for any commodity-folio work
 ```
 
 Do **not** infer the schema from existing JSON files — a few predate the current conventions.
@@ -117,8 +141,10 @@ that way; if a check starts producing noise, fix the check or the data, don't le
 
 ## Source library (NOT in this repo — set up separately on any machine)
 
-The books and papers mined for Fats & Oils, Sugar, and other subject-folio entries live in
-`C:\Users\josol\Downloads\02. area studies\Global\Food History` (~9 GB of PDFs/epubs: Pankhurst,
+The books and papers mined for Fats & Oils, Sugar, and other subject-folio entries live in the Food
+History folder (as of 2026-12: `C:\Users\josolo\Downloads\Area Studies & History\Global\Food History`; the
+earlier location was `C:\Users\josol\Downloads\02. area studies\Global\Food History`; the owner supplies new
+sources there; keep all Claude files under `Downloads\[]AI Projects\`, never `Documents`) (~9 GB of PDFs/epubs: Pankhurst,
 Goody, Coe, Moody's eulachon thesis, Patton et al., White's Maya diet volume, Walshaw, Phillipson,
 etc.). This folder is **never** committed here — it's far too large and much of it is
 copyrighted library material, not something to put on GitHub. On a new machine, recreate the folder
@@ -137,6 +163,12 @@ For epub: `zipfile.ZipFile(path)`, read every `*.html`/`*.xhtml` entry, strip ta
 with an `[[EPUBFILE name]]` marker per file. Write extracted text to the session scratchpad, grep/find
 passages there, cite the printed book with its own page numbers (not the PDF page index) in each
 entry's `note` field.
+
+Library quirks (details in SUBJECT_FOLIO_GUIDE.md §2): a garbled text layer often reads cleanly with plain
+`pdftotext` (non-layout) or from a different copy of the same book; a scan with no text layer needs OCR
+(`pip install rapidocr-onnxruntime pymupdf`, render at about 130 dpi, about 3 s a page, only the chapters
+needed, page numbers ±1); some library files are the wrong paper entirely, so read the title page first;
+youtube.com is blocked in the cloud sandbox (ask for a pasted transcript).
 
 **Before adding an entry about a primary source likely cited elsewhere** (the Periplus, Ibn Battuta,
 any widely-translated traveller's account), `grep` the target generator/JSON for the source's name

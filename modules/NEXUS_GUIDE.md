@@ -321,6 +321,25 @@ and debug it if something regresses, not as a to-do list.
   reader see every edge at once at reduced opacity instead of only the top-3 hubs' edges standing out
   by default.
 
+### Subject folios: regional lanes (`viz/regional-lanes.js`)
+
+For a folio whose `<id>.overview.json` carries a `regions` block (the Fats & Oils program; any subject
+folio with a v2 Overview), the Timeline and Nexus tabs do **not** use the category lanes described
+above. They lay out one lane per Overview region in the Overview's own order (Europe, Near East, Far East,
+Africa, Americas, Oceania, Worldwide), with the entry's category as the dot or node colour, and an
+"External forces" lane for external nodes. Nothing in the sidecar changes: the Nexus sidecar schema is the same
+and `lane` values stay the folio's category ids. What this means for the author:
+
+- The region of each node comes from the Overview, not from the Nexus file. An entry in no Overview region
+  appears in an **Unplaced** lane; fix it in the `regions` block, never in the Nexus.
+- Edges between regions are the interesting ones (spread, trade, imitation); a region with no node says so
+  on its lane, as a gap in the sources.
+- Link filters (top hubs, every link, across regions, within a region) replace the category-lane toggle.
+  Hubs are still computed from `edges[]`, so the honesty rules above are unchanged.
+- Region labels are the owner's fixed mnemonic; do not rename or reorder them to improve a layout.
+- Folios without a `regions` block (every region folio, the Sugar folios until converted) keep the
+  category-lane views exactly as described in this guide.
+
 If you need to change any of this behavior for a specific folio, that's a sign the generic mechanism
 needs to change (edit `buildNexus()` in `index.html`, which every folio's Nexus shares), not that the
 sidecar format should grow a per-folio escape hatch — keep the sidecar schema uniform across folios.

@@ -1,4 +1,6 @@
-You are about to author a new hist-map folio. Before writing a single line of JSON, read both
+You are about to author a new hist-map **region** folio (one polity or era). If the folio follows one
+*thing* across the world (a commodity: sugar, fats and oils, …) use `new-subject-folio.md` instead, and
+`add-subject-batch.md` to add sources to an existing one. Before writing a single line of JSON, read the
 authoritative references:
 
 ```

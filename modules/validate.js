@@ -251,6 +251,15 @@ for (const file of overviewFiles) {
       if (missing.length) warn(file, `regions: ${missing.length} entr${missing.length === 1 ? 'y is' : 'ies are'} in no region (${missing.slice(0, 8).join(', ')}${missing.length > 8 ? ', …' : ''})`);
     }
   }
+  // v2 rule (OVERVIEW_GUIDE.md): every entry must be reachable from the editorial layer — named in a big idea
+  // or as a thread beat. An entry in neither is an orphan (found by hand in all 11 Fats & Oils Overviews, 2026-12).
+  if (v2) {
+    const used = new Set();
+    for (const b of (ov.big_ideas || [])) for (const id of textOf(b.entries)) used.add(id);
+    for (const t of (ov.threads || [])) for (const b of (t.beats || [])) if (b.entry) used.add(b.entry);
+    const orphans = [...ids].filter(id => !used.has(id));
+    if (orphans.length) warn(file, `${orphans.length} entr${orphans.length === 1 ? 'y is' : 'ies are'} in no big idea and no thread beat (${orphans.slice(0, 8).join(', ')}${orphans.length > 8 ? ', …' : ''})`);
+  }
   checkRefs('how_to_read', ov.how_to_read);
   if (!ov.sources || typeof ov.sources !== 'object') warn(file, 'no "sources" section — the overview should comment on the evidence');
   else {
