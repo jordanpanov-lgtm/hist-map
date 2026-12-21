@@ -11,6 +11,8 @@
 <script src="config/regions.js"></script>
 <script src="config/style.js"></script>
 <script src="config/corpora.js"></script>
+<link rel="stylesheet" href="viz/regional-lanes.css">
+<script src="viz/regional-lanes.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#f4f1eb;font-family:Georgia,serif;color:#222;min-height:100vh}
@@ -717,6 +719,7 @@ const nxYear = yr => {
 };
 
 function buildNexus() {
+  if (window.RL) { RL.renderBar('nx'); if (RL.active()) return RL.buildNexus(); }
   const stageEl = document.getElementById('nx-stage');
   const svg = document.getElementById('nx-svg');
   svg.innerHTML = '';
@@ -871,6 +874,7 @@ function buildNexus() {
 
 function closeNexusPopup(){
   if (!NX) return;
+  const _s = document.getElementById('nx-svg'); if (_s) _s.classList.remove('focus', 'rl-hover');
   Object.values(NX.nodeEls).forEach(g=>g.classList.remove('dim','hi'));
   NX.edgeEls.forEach(e=>e.path.classList.remove('on'));
   document.getElementById('nx-popup').classList.remove('open');
@@ -879,6 +883,7 @@ function closeNexusPopup(){
 function showNexusNode(id){
   if (!NX) return;
   const n = NX.nodeById[id]; if (!n) return;
+  const _s = document.getElementById('nx-svg'); if (_s && _s.classList.contains('rl-svg')) _s.classList.add('focus'); // regional lanes: fade the other links
   Object.values(NX.nodeEls).forEach(g=>g.classList.remove('dim','hi'));
   NX.edgeEls.forEach(e=>e.path.classList.remove('on'));
 
@@ -1490,6 +1495,8 @@ function filterList() {
 // ── TIMELINE ──────────────────────────────────────────────────────────────────
 function buildTimeline() {
   if (!MOD) return;
+  // regional lanes (viz/regional-lanes.js) — for folios whose Overview assigns every entry a region
+  if (window.RL) { RL.renderBar('tl'); if (RL.active()) return RL.buildTimeline(); }
   const svg  = document.getElementById('tl-svg');
   const wrap = document.getElementById('timeline-scroll');
   const W = 1200;  // wider logical space gives labels more room
