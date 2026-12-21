@@ -530,6 +530,8 @@ function loadModule(file) {
           if (MOD !== data) return; // a different folio loaded while this was in flight
           NEXUS_DATA = nx;
           document.getElementById('btn-nexus').style.display = '';
+          // special-topic folios: the Nexus is a switch inside the Timeline tab, not a tab of its own
+          if (window.RL && RL.active()) { document.getElementById('btn-nexus').style.display = 'none'; RL.renderBar('tl'); RL.renderBar('nx'); }
           // a deep link that named the nexus tab before the probe resolved
           if (location.hash.replace(/^#/, '').split('/')[1] === 'nexus') setView('nexus');
         })
@@ -936,6 +938,11 @@ function setView(v) {
   document.getElementById('btn-timeline').classList.toggle('active', v==='timeline');
   document.getElementById('btn-map').classList.toggle('active',      v==='map');
   document.getElementById('btn-nexus').classList.toggle('active',    v==='nexus');
+  if (window.RL && RL.active()) { // regional folios: Nexus is reached from the Timeline tab
+    document.getElementById('btn-timeline').classList.toggle('active', v==='timeline' || v==='nexus');
+    document.getElementById('btn-nexus').style.display = 'none';
+    RL.renderBar('tl'); RL.renderBar('nx');
+  }
   if (v==='overview' && OVERVIEW_BUILT_FOR !== MOD.id) { buildOverview(); OVERVIEW_BUILT_FOR = MOD.id; }
   if (v==='map' && !leafMap) initMap();
   if (v==='timeline') setTimeout(buildTimeline, 40);

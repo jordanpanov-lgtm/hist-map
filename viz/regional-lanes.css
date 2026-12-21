@@ -47,14 +47,9 @@
 .rl-edge{fill:none;stroke-width:1.3;stroke-linejoin:round;transition:opacity .15s}
 .rl-edge.loose{stroke-dasharray:1.6 3.2;stroke-width:1.4}
 .rl-edge.off{display:none}
-#nx-svg[data-show="hubs"] .rl-edge{opacity:.13}
-#nx-svg[data-show="hubs"] .rl-edge.hub{opacity:.7;stroke-width:1.8}
-#nx-svg[data-show="all"] .rl-edge{opacity:.42}
-#nx-svg[data-show="all"] .rl-edge.hub{opacity:.7;stroke-width:1.8}
-#nx-svg[data-show="cross"] .rl-edge{opacity:.03}
-#nx-svg[data-show="cross"] .rl-edge[data-x="1"]{opacity:.5}
-#nx-svg[data-show="within"] .rl-edge{opacity:.03}
-#nx-svg[data-show="within"] .rl-edge[data-x="0"]{opacity:.5}
+/* every link visible by default; hub links (gold / silver / bronze) a little stronger */
+#nx-svg .rl-edge{opacity:.42}
+#nx-svg .rl-edge.hub{opacity:.7;stroke-width:1.8}
 #nx-svg.focus .rl-edge{opacity:.03 !important}
 #nx-svg .rl-edge.on{opacity:1 !important;stroke-width:2.6;stroke-dasharray:none}
 #nx-svg.rl-hover .rl-edge:not(.on){opacity:.04 !important}

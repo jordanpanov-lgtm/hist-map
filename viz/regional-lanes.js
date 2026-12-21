@@ -20,7 +20,7 @@
   const REGCOL = {'Europe':'#2E6F8E','Near East':'#B7770D','Far East':'#A0200A','Africa':'#1E8449',
     'Americas':'#7B4FA6','Oceania':'#148080','Worldwide':'#8a8060','External forces':'#8a8060','Unplaced':'#b0a890'};
   const HUBCOL = {1:'#b8860b', 2:'#8a94a6', 3:'#a3672b'};
-  const RL = window.RL = { show: 'hubs', hidden: new Set() };
+  const RL = window.RL = { hidden: new Set() };
 
   const $ = id => document.getElementById(id);
   function el(tag, attrs, parent) {
@@ -103,18 +103,19 @@
     const oldToggle = $('nx-toggle-all');
     if (!RL.active()) {
       bar.style.display = 'none'; if (oldToggle) oldToggle.style.display = '';
-      ['tl-svg', 'nx-svg'].forEach(i => { const v = $(i); if (v) { v.removeAttribute('data-show'); v.classList.remove('rl-svg', 'focus', 'rl-hover'); } });
+      ['tl-svg', 'nx-svg'].forEach(i => { const v = $(i); if (v) { v.classList.remove('rl-svg', 'focus', 'rl-hover'); } });
       return;
     }
     bar.style.display = '';
     if (oldToggle) oldToggle.style.display = 'none';
     const seg = (key, opts, cur) => `<span class="rl-seg" data-key="${key}">${opts.map(([v, t]) => `<button data-v="${v}" class="${cur === v ? 'on' : ''}">${t}</button>`).join('')}</span>`;
     let h = '';
-    if (kind === 'nx') h += `<div class="rl-grp"><span class="rl-grp-k">Links</span>${seg('show', [['hubs', 'Top hubs'], ['all', 'Every link'], ['cross', 'Across regions'], ['within', 'Within a region']], RL.show)}</div>`;
+    // Timeline | Nexus: the Nexus lives inside the Timeline tab for these folios
+    if (NEXUS_DATA) h += `<div class="rl-grp">${seg('view', [['timeline', '◫ Timeline'], ['nexus', '🕸 Nexus']], currentView === 'nexus' ? 'nexus' : 'timeline')}</div>`;
     const cats = MOD.categories.filter(c => c.entries.length);
     h += `<div class="rl-grp"><span class="rl-grp-k">Colour = category</span>${cats.map(c => `<span class="rl-chip${RL.hidden.has(c.id) ? ' off' : ''}" data-cat="${c.id}" style="--c:${catAccent(c)}" title="Click to hide or show"><i></i>${esc(c.label)} <small>${c.entries.length}</small></span>`).join('')}${kind === 'nx' ? '<span class="rl-chip ext" title="Not an entry in this folio"><i></i>External force</span>' : ''}</div>`;
     bar.innerHTML = h;
-    bar.querySelectorAll('.rl-seg button').forEach(b => b.onclick = () => RL.setShow(b.dataset.v));
+    bar.querySelectorAll('.rl-seg button').forEach(b => b.onclick = () => setView(b.dataset.v));
     bar.querySelectorAll('.rl-chip[data-cat]').forEach(c => c.onclick = () => {
       const id = c.dataset.cat;
       RL.hidden.has(id) ? RL.hidden.delete(id) : RL.hidden.add(id);
@@ -128,12 +129,6 @@
       svg.querySelectorAll('.rl-edge').forEach(p => p.classList.toggle('off', RL.hidden.has(p.dataset.ca) || RL.hidden.has(p.dataset.cb)));
     });
   }
-  RL.setShow = function (s) {
-    RL.show = s;
-    const svg = $('nx-svg'); if (svg) svg.setAttribute('data-show', s);
-    RL.renderBar('nx');
-  };
-
   // ── lane scaffolding shared by both views ──────────────────────────────────
   function laneBackdrop(svg, lanes, W, LW, top, bottom, xOf, lo, hi, axisNote) {
     // grid + axis (top and bottom)
@@ -210,7 +205,7 @@
     const H = cur + 26;
 
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('preserveAspectRatio', 'xMinYMin meet');
-    svg.removeAttribute('width'); svg.removeAttribute('height'); svg.removeAttribute('data-show');
+    svg.removeAttribute('width'); svg.removeAttribute('height');
     svg.setAttribute('class', 'rl-svg'); svg.innerHTML = '';
     laneBackdrop(svg, lanes, W, LW, TOP, cur, xOf, lo, hi);
     if (MOD.period.start <= 476 && 476 <= MOD.period.end) el('line', {x1: xOf(476), y1: TOP, x2: xOf(476), y2: cur, stroke: '#B22222', 'stroke-opacity': .3}, svg);
@@ -301,7 +296,7 @@
     });
     const H = cur + 28;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('width', W); svg.setAttribute('height', H);
-    svg.setAttribute('data-show', RL.show); svg.classList.remove('focus', 'rl-hover');
+    svg.classList.remove('focus', 'rl-hover');
     laneBackdrop(svg, lanes, W, LW, TOP, cur, xOf, lo, hi);
     // 'External forces' lane count reads as forces, not entries
     svg.querySelectorAll('.rl-lane-sub').forEach((t, i) => { if (lanes[i].name === 'External forces') t.textContent = lanes[i].n + ' named forces'; });
