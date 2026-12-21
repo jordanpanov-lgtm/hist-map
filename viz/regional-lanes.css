@@ -1,0 +1,60 @@
+/* Regional-lane Timeline + Nexus (prototype) — styles for viz/regional-lanes.js.
+   Everything here is namespaced rl-* so it cannot touch the original category-lane views. */
+
+.rl-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 10px;padding:8px 12px;background:#fff;border:1px solid #e8e0d0;border-radius:6px;font-size:11px;color:#666}
+.rl-grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.rl-grp-k{font-family:'Courier New',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#aaa}
+.rl-seg{display:inline-flex;border:1px solid #cfc6b2;border-radius:4px;overflow:hidden}
+.rl-seg button{font:10px 'Courier New',monospace;letter-spacing:.04em;padding:4px 10px;border:0;background:#fff;color:#777;cursor:pointer}
+.rl-seg button+button{border-left:1px solid #cfc6b2}
+.rl-seg button.on{background:#3a3220;color:#fff}
+.rl-seg button:not(.on):hover{background:#f3eedf}
+.rl-chip{display:inline-flex;align-items:center;gap:5px;padding:2px 9px 2px 6px;border:1px solid #e3dccb;border-radius:11px;background:#fff;font-size:11px;color:#555;cursor:pointer;user-select:none}
+.rl-chip i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2.4px solid var(--c);box-sizing:border-box;background:#fff}
+.rl-chip.ext i{border-style:dashed;border-color:#8a8060}
+.rl-chip small{color:#aaa;font-family:'Courier New',monospace;font-size:9.5px}
+.rl-chip.off{opacity:.38;text-decoration:line-through}
+.rl-chip:hover{border-color:#a89a70}
+
+/* ---- shared SVG parts ---- */
+.rl-svg text{font-family:Georgia,serif}
+.rl-axis{font:9.5px 'Courier New',monospace;fill:#b3a98f}
+.rl-grid{stroke:#e9e3d6;stroke-width:1}
+.rl-sep{stroke:#e4dccb;stroke-width:1}
+.rl-lane-name{font:600 13px Georgia,serif}
+.rl-lane-sub{font:10px 'Courier New',monospace;fill:#a89f88}
+.rl-lane-empty{font:italic 11px Georgia,serif;fill:#b9b09a}
+.rl-lbl{font-size:12px;fill:#2b2519;paint-order:stroke;stroke-linejoin:round;stroke-width:3.5px}
+.rl-date{font:10.5px 'Courier New',monospace;fill:#9b9279;paint-order:stroke;stroke-linejoin:round;stroke-width:3.5px}
+.rl-in{font-size:11px;fill:#2b2519}
+.rl-item{cursor:pointer;transition:opacity .15s}
+.rl-item .rl-ring{fill:#fff;stroke-width:2.6;transition:stroke-width .12s}
+.rl-item:hover .rl-ring{stroke-width:4}
+.rl-item:hover .rl-lbl{font-weight:700}
+.rl-item .rl-span{stroke-width:2;transition:stroke-width .12s}
+.rl-item:hover .rl-span{stroke-width:3}
+.rl-item.off{opacity:.1;pointer-events:none}
+.rl-item.dim{opacity:.22}
+.rl-item.orphan .rl-ring{stroke-dasharray:2.5 2.5}
+.rl-item.orphan .rl-lbl{fill:#8f8774}
+.rl-item.ext .rl-ring{stroke-dasharray:2.5 2.5;stroke:#8a8060}
+.rl-item.ext .rl-lbl{fill:#7a7258;font-style:italic}
+.rl-item.hi .rl-ring{stroke-width:4.2}
+.rl-item.hi .rl-lbl{font-weight:700}
+.rl-hubring{fill:none;stroke-width:2.2}
+
+/* ---- Nexus edges ---- */
+.rl-edge{fill:none;stroke-width:1.3;stroke-linejoin:round;transition:opacity .15s}
+.rl-edge.loose{stroke-dasharray:1.6 3.2;stroke-width:1.4}
+.rl-edge.off{display:none}
+#nx-svg[data-show="hubs"] .rl-edge{opacity:.13}
+#nx-svg[data-show="hubs"] .rl-edge.hub{opacity:.7;stroke-width:1.8}
+#nx-svg[data-show="all"] .rl-edge{opacity:.42}
+#nx-svg[data-show="all"] .rl-edge.hub{opacity:.7;stroke-width:1.8}
+#nx-svg[data-show="cross"] .rl-edge{opacity:.03}
+#nx-svg[data-show="cross"] .rl-edge[data-x="1"]{opacity:.5}
+#nx-svg[data-show="within"] .rl-edge{opacity:.03}
+#nx-svg[data-show="within"] .rl-edge[data-x="0"]{opacity:.5}
+#nx-svg.focus .rl-edge{opacity:.03 !important}
+#nx-svg .rl-edge.on{opacity:1 !important;stroke-width:2.6;stroke-dasharray:none}
+#nx-svg.rl-hover .rl-edge:not(.on){opacity:.04 !important}
